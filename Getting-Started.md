@@ -1,4 +1,4 @@
-#Getting Started
+# Getting Started
 
 If you're new around here, welcome! We thought we'd put a few links together to springboard your foray into the fabulous (and sometimes frustrating!) world of 3D printing. :)|
 :--:|
@@ -7,7 +7,7 @@ If you are contributing to this wiki please keep this page incredibly concise an
 
 *****
 
-##Why 3D Printing?  
+## Why 3D Printing?  
 3D printing (a.k.a Additive Manufacturing) is now pretty well established in industry as a prototyping tool, and is becoming more common as a process for creating finished custom or low-run parts. 
 
 In the home, printers can be a marvelous tool for solving practical household problems for example by repairing items, or creating new items that are fully customised for their position or use case. They also can be used for fun, and are popular for making tabletop gaming minis, and toys. 
@@ -16,7 +16,7 @@ For inspiration browse the [top posts](https://www.reddit.com/r/3Dprinting/top/?
 
 ***** 
 
-##Getting started with 3D Printing
+## Getting started with 3D Printing
 
 The various [types](https://en.wikipedia.org/wiki/3D_printing) of 3D printing technologies all create real-world three-dimensional objects from digital models via the addition of material. These processes are able to produce novel structures that other manufacturing techniques cannot. Usually the 3D printing process looks like this:
 
@@ -30,7 +30,7 @@ The various [types](https://en.wikipedia.org/wiki/3D_printing) of 3D printing te
 
 *****
 
-##Where to get a model printed
+## Where to get a model printed
 
 If you don't want to buy a printer (and you just want to have something printed), you can engage the help of a 3D printing service. Some popular choices include:  
 
@@ -46,7 +46,7 @@ For a full list of service-providers (including design and model hosting service
 
 ***** 
 
-##What printer to get
+## What printer to get
  
 If you're totally new to printing, the best place to ask for help when deciding what  printer is right for you is our stickied [monthly Purchase Advice Megathread](https://www.reddit.com/r/3Dprinting/hot/).  
  
@@ -61,7 +61,7 @@ There are, however, many other types of 3D printing technologies, which are [exp
 
 ***** 
 
-##Where to find models  
+## Where to find models  
 If you don't want to make your own models to print, there are many sites that host models for download. The more popular ones are: 
 
 * [Thingiverse](https://www.thingiverse.com/): biggest model host, often buggy
@@ -88,7 +88,7 @@ When selecting a model you need to ensure they are manifold, here's an [explanat
 
 ***** 
 
-##Material Choices 
+## Material Choices 
 
 When you are just starting out with FDM 3D printing PLA is the recommended choice. It's very easy to work, relatively strong, with and comes without many of the safety concerns of other materials. A deeper discussion of materials can be found [here](http://www.reddit.com/r/3DPrinting/wiki/Materials).
 
@@ -96,7 +96,7 @@ If you are starting on a resin printer, check out our [Resin Info](http://www.re
 
 ***** 
 
-##Slicers
+## Slicers
 
 Slicing software takes a 3d model and turns it into instructions for the 3D printer. The instructions are generally exported in GCode which essentially is a list of locations to move to, amount of filament to extrude, etc. 
 
@@ -112,7 +112,7 @@ Be sure to check the layer preview to see if it makes sense in your slicer befor
 
 ***** 
 
-##Printing and Troubleshooting
+## Printing and Troubleshooting
 
 Follow your manufacturer's instructions in setting up your printer and starting your first print. It's a good idea to print a test print first (usually printers come with one). 
 
@@ -171,7 +171,7 @@ This [visual reference](https://www.reddit.com/r/3dprinting/comments/bb60k9/_/),
 
 *****
 
-##Post Processing
+## Post Processing
 
 Most prints need some work after they come off the printer to turn them into a finished part. Supports need to be removed, and surfaced may need to be smoothed. Here are some tutorials:
 
@@ -181,7 +181,7 @@ More info on the [Post Processing](http://www.reddit.com/r/3DPrinting/wiki/PostP
 
 ***** 
 
-##How to make models 
+## How to make models 
 
 Can't find what you want online? Why not design and make it? Model-making software is split into 4 main categories, depending on your goal: 
 
@@ -194,7 +194,7 @@ These are just the top picks, model making is discussed in more depth on the [Ma
 
 *****
 
-##Further Info
+## Further Info
 
 More communities: 
 
