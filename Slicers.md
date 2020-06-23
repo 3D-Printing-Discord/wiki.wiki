@@ -1,10 +1,3 @@
-This page is incomplete. You can help by expanding upon it.|
-:--:|
-If you've not contributed to this wiki before, some guidance and help can be found on this page: [How to contribute to this wiki](http://www.reddit.com/r/3DPrinting/wiki/HowToContribute).|
-
-*****
-
- 
 Slicing software takes a 3d model and turns it into instructions for the 3D printer. The instructions are generally exported in GCode which essentially is a list of locations to move to, amount of filament to extrude, etc. 
 
 The popular choices for slicing software are: 
