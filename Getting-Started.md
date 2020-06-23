@@ -84,8 +84,7 @@ A community-curated list of model host services can also be found on [the servic
 
 The [RepRap foundation](https://reprap.org/wiki/Printable_part_sources) also keeps a list of printable model-host services [here](https://reprap.org/wiki/Printable_part_sources).
 
-When selecting a model you need to ensure they are manifold, here's an [explanation](https://www.instructables.com/id/Non-manifolds-Your-Worst-3D-Printing-Nightmare/) of what that means and [guide](https://www.sculpteo.com/blog/2017/10/18/how-to-fix-non-manifold-geometry/) on fixing them. You can also try these free, automated services; [Netfab](https://service.netfabb.com/), and Microsoft's [tool](https://tools3d.azurewebsites.net/)
-
+When selecting a model you need to ensure they are manifold, here's an [explanation](https://www.instructables.com/id/Non-manifolds-Your-Worst-3D-Printing-Nightmare/) of what that means and [guide](https://www.sculpteo.com/blog/2017/10/18/how-to-fix-non-manifold-geometry/) on fixing them. You can also try free, automated services such as [Netfabb](https://service.netfabb.com/)
 ***** 
 
 ## Material Choices 
