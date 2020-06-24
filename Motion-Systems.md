@@ -44,7 +44,7 @@ A distinction should be made between a printer's construction style and its *kin
 
 As with printer styles, many other kinematic systems exist such as Polar, SCARA, and even extensions of these common systems such as Delteron or CoreXYZ. Unlike printer styles, most of these uncommon kinematic systems are novelty systems only because they require unusual construction methods, and have little practical value. 
 
-###Resin
+### Resin
 The resin style machines build an object by selectively curing resin using light, and build the object (usually up in layers) in this way. 
 
 Generally these printers are best suited to detailed, organic shapes such as tabletop minis.
@@ -55,7 +55,7 @@ Some examples of printer styles in this category are:
 
 * **SLA** [(Stereolothiography)](https://en.wikipedia.org/wiki/Stereolithography) also uses light to cure resin in layers, but uses a laser which moves around to make up the image of each layer. 
 
-##Industry Style Machines
+## Industry Style Machines
 
 Industry style machines are even more diverse. [Wikipedia](https://en.wikipedia.org/wiki/3D_printing_processes) has a good run through of them, and a few are spoken about below:
 
@@ -67,6 +67,6 @@ Industry style machines are even more diverse. [Wikipedia](https://en.wikipedia.
 
 *****
 
-##WHAT IS REPRAP?
+## WHAT IS REPRAP?
 
 [RepRap](https://reprap.org/wiki/RepRap) stands for replicating rapid prototyper and is all about making self-replicating machines; 3D printers that print 3D printers. It's an open source community of makers developing printing technology. RepRap is a cornerstone of the 3D printing community and their wiki and forums are a great source of information.
