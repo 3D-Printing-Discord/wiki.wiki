@@ -1,7 +1,7 @@
 The hotend is the part of an [FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff) 3D printer which melts down the [filament](https://github.com/3DprinterDiscord/wiki/wiki/Filaments#filament-is-the-material-used-in-fdm-printers-and-comes-in-a-range-of-different-materials-colours-and-sizes) to be [extruded](https://github.com/3DprinterDiscord/wiki/wiki/Extruders) and is intended to maintain a consistent, accurate temperature for successful prints.
 
 # Anatomy
-A hotend is made up of many separate components.
+A hotend is made up of several separate components.
 
 ## Heatsink
 *For additional details see: [Heatsink](https://github.com/3DprinterDiscord/wiki/wiki/Heatsink)*
@@ -16,7 +16,10 @@ This end of the hotend must remain cool. If heat works its way up to this area, 
 The [Heatbreak](https://github.com/3DprinterDiscord/wiki/wiki/Heatbreak/) is a thin tube of metal, usually steel or titanium, which connects the Heatsink and  Heater Block. It creates a sharp transition between them, transferring as little heat as possible from the Heater Block to the Heat Sink
 
 ### PTFE Liners
-While some hotends have a bare metal heatbreak (known as All Metal Hotends), others have a tube of PTFE lining the heatbreak. PTFE lined hotends have a few advantages: The low friction nature of PTFE can allows for smoother extrusion, and they are cheaper to manufacture well than all metal hotends. However a PTFE lined hotend severely limits your maximum achievable temperatures.
+
+_For additional details on temperatures with a PTFE lined heatbreak see [PTFE Temperatures](https://github.com/3DprinterDiscord/wiki/wiki/PTFE-Temperatures)_
+
+While some hotends have a bare metal heatbreak (known as All Metal Hotends), others have a tube of PTFE lining the heatbreak. PTFE lined hotends have a few advantages: The low friction nature of PTFE can allows for smoother extrusion, and they are cheaper to manufacture well than all-metal hotends. However a PTFE lined hotend severely limits your maximum achievable temperatures.
 
 ## Heater Block
 *For additional details see: [Heater Block](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Blocks)*
@@ -37,4 +40,4 @@ The [Temperature Sensor](https://github.com/3DprinterDiscord/wiki/wiki/Temperatu
 ## Nozzle
 *For additional details see: [Nozzles](https://github.com/3DprinterDiscord/wiki/wiki/Nozzles)*
 
-The nozzle has a small (often sub millimetre) bore, and allows the molten plastic to exit the hotend.
+The nozzle has a small (often sub millimetre) bore, and allows molten plastic to exit the hotend.
