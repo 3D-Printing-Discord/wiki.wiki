@@ -33,3 +33,12 @@ A "direct drive" extruder refers to an extruder where the filament drive gear is
 A "direct" extruder is one where the filament drive mechanism is mounted in close proximity to the hotend, eliminating a long Bowden tube. The antithesis of a "direct" extruder is a "Bowden" extruder. Consequently, you cannot have a "direct Bowden" extruder, but you can have a "direct drive, direct" extruder. Additionally, and perhaps confusingly, a "direct drive Bowden" extruder is just as valid. Given the confusion between the terms and the fact that "direct drive" is so commonly used to mean "direct" nowadays, the suggested usage of terms is to simply eliminate the term "direct drive" from your vocabulary entirely.
 
 True "direct drive" extruders can be just as accurately referred to as "ungeared" extruders with much better distinction. Meanwhile, "direct" extruders should be called "direct" to avoid confusing the definition of "direct drive" in 3D printing compared with its actual definition.
+
+
+## Specific Examples
+
+### Bondtech BMG
+![](https://github.com/3DprinterDiscord/wiki/blob/master/assets/extruders/directExtruderBMG_normal.png)
+* Direct Extruder
+* Dual Drive
+* Geared Extruder (3:1)
