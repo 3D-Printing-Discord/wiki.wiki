@@ -70,7 +70,7 @@ There are a few places that compare filaments based on their colour:
 * [Filament Colour Library](https://filamentcolors.xyz/library/)
 * [GreyBeard3D](http://greybeard3d.com/)
  
-### SLS
+## SLS
  
 SLS granules are used in a wide variety of materials from stainless steel to plastics to silica sand to gypsum. The Irish company Mcor has an SLS-like machine based on shredded paper fiber. Some of these printers can lay down colored materials based on the desired surface coloring patterns described in the model. If you're buying a printer, you're almost definitely buying an FFF printer. SLS printers cost thousands of dollars, compared to FFF printers $400-$2500 range.
 
