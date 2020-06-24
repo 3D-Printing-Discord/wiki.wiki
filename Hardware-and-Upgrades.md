@@ -1,8 +1,4 @@
-This page is incomplete. You can help by expanding upon it.|
-:--:|
-If you've not contributed to this wiki before, some guidance and help can be found on this page: [How to contribute to this wiki](http://www.reddit.com/r/3DPrinting/wiki/HowToContribute).|
 
-*****
 
 * [how to install a glass bed](https://letsprint3d.net/2017/07/21/guide-how-to-install-glass-bed/)
 * [critical safety upgrades for an Anet A8](https://letsprint3d.net/2018/05/30/critical-safety-mods-upgrade-anet-a8/)
@@ -12,7 +8,7 @@ If you've not contributed to this wiki before, some guidance and help can be fou
 
 
 
-#Hotends
+# Hotends
 A great overview of hotends can be found in this [video](https://www.youtube.com/watch?v=OzRAVkXjw3I) the information therein is key to understanding how hotends get clogged, and how to prevent that happening. 
 
 A wonderfully comprehensive guide to all metal hotends can be found [here](https://letsprint3d.net/2019/08/25/all-metal-hotends-troubleshooting-guide/).
@@ -86,19 +82,19 @@ A wonderfully comprehensive guide to all metal hotends can be found [here](https
 * **Clones:** These are very hit or miss, mostly miss. There are many clones available from various sources that often do not meet the quality or reliability of original equipment.  Some hot end producers offer assistance in finding original equipment resellers, such as e3d's [Genuine Check Page](http://e3d-online.com/Genuine-Check), which allows one to check if a seller is certified by the company to be carrying their products. Otherwise, there is no real guarantee of the components working upon arrival, and support from the company will be sparse if problems arise.
 
 
-#Dampener Feet
+# Dampener Feet
 Can help reduce vibration artifacts. A good set can be found [here](https://www.thingiverse.com/thing:3496474)
 
-#Upgrades
+# Upgrades
 Upgrading your printer can be a very daunting task and can be quite difficult to navigate through the many different options you have for upgrades. I have collated the most popular upgrades from across Model Host Services such as [Thingiverse](https://www.thingiverse.com/) and the most popular and frequently recommended upgrades in the r/3DPrinting subreddit.
 This is a guide that will give you ideas as to what upgrades or modifications you may want to make to your printer. I will continually be adding to and updating this list, I would love other members of the community to contribute to this as well :).
 
-##Cooling
+## Cooling
 |Upgrades/Mods|Benefits|Suitable Machines|Resources|
 |:--|:---|:---|:---|
 |Hero Me Fan Duct|More uniform part cooling and allows you to install more or quieter print fans.|CR-10/S/Pro **,** Ender3/Pro/5|[CR-10/S Ender3/Pro/5 with Original Hotend](https://www.thingiverse.com/thing:3182917) **,** [CR-10S Pro](https://www.thingiverse.com/thing:3433619) **,** [CR-10 Ender 3/Pro/5 with E3D V6 Hotend](https://www.thingiverse.com/thing:3370065) **,** [Installing and Testing the Hero Me Fan Duct](https://www.youtube.com/watch?v=xPvLKSClShc)| 
 |Petsfang Bullseye Fan Duct|More uniform part cooling and allows you to install more or quieter print fans.|Tevo Tornado **,** CR-10/S4/S5 **,** Ender 2/3|[Thingiverse Link](https://www.thingiverse.com/thing:2759439) **,** [Installing and testing the Petsfang Bullseye Duct](https://www.youtube.com/watch?v=xmZCwJDyxYU)|
-##Cable Management and Frame mods
+## Cable Management and Frame mods
 |Upgrades/Mods|Benefits|Suitable Machines|Resources|
 |:--|:---|:---|:---|
 |Cable Chain|Reduces strain on print bed and hot end cables. Reduces chance of the cables catching on something.|Ender 3 **,** CR-10 **,** Prusa MK2/S|[Ender 3](https://www.thingiverse.com/thing:2920060) **,** [CR-10 X axis](https://www.thingiverse.com/thing:2923095) **,** [CR-10 Z axis](https://www.thingiverse.com/thing:2757810) **,** [CR-10 Y axis](https://www.thingiverse.com/thing:2757810) **,** [Prusa MK2](https://www.thingiverse.com/thing:1725591) **,** [Prusa MK2S](https://www.thingiverse.com/thing:2311596)|
@@ -106,17 +102,17 @@ This is a guide that will give you ideas as to what upgrades or modifications yo
 |Display Ribbon Cable Clip - Ender 3|Tidier routing of the display cable, eliminates possibility from getting caught on bed adjustment knobs. |Ender 3|[Thingiverse Link](https://www.thingiverse.com/thing:2880021)|
 |Bear Upgrade for Prusa i3|It is a more rigid and reliable solution compared to the stock frame, also allows more customisation. |Prusa i3 MK2(S), MK2.5(S) and MK3(S)|[Thingiverse Link](https://www.thingiverse.com/thing:2808408)|
 |Frame Braces|Increases rigidity of frame to combat vibration and shifting issues.|CR-10 **,** Tevo Tornado **,** Afinibot|[Thingiverse Link](https://www.thingiverse.com/thing:2123233)|
-##Spool Holder and Filament Guide
+## Spool Holder and Filament Guide
 |Upgrades/Mods|Benefits|Suitable Machines|Resources|
 |:--|:---|:---|:---|
 |Free-standing Spool Holder|Ease of changing filament, especially with different sized spools and having the ability to have multiple holders so that multiple spools can be ready to go. There are many options, the ones linked are the most popular. Please edit if there are better ones out there.|This should work with virtually any FFF printer as long as the filament can be fed from an external spool holder.|[PHIL - Fully Printed Spool Holder](https://www.thingiverse.com/thing:996398) **,** [The Ultimate Spool Holder (TUSH) - requires 608 bearings](https://www.thingiverse.com/thing:2047554) **,** [Adjustable Spool Holder](https://www.thingiverse.com/thing:4105234)|
 |Filament Guide|Creates a better path for the filament to go on to reduce resistance and filament binding.|Ender 3/Pro **,** Monoprice Select Mini|[Ender 3/Pro](https://www.thingiverse.com/thing:2917932) **,** [Monoprice Select Mini](https://www.thingiverse.com/thing:2163508)|
-##Printer and Electronics Enclosures
+## Printer and Electronics Enclosures
 |Upgrades/Mods|Benefits|Suitable Machines|Resources|
 |:--|:---|:---|:---|
 |Printer Enclosure ([LACK](https://www.ikea.com/au/en/catalog/products/70352937/))|Very cheap enclosure solution. Gives the ability to increase the ambient temperature around the printer to print materials such as ABS and Nylon. Discourages unwanted hands on the printer.|Ender 3 **,** Prusa MK3/S As well as possibly any printer that can fit inside the Lack Enclosure|[Ender 3](https://www.thingiverse.com/thing:3052378) **,** [Prusa MK3/S (No MMU)](https://blog.prusaprinters.org/cheap-simple-3d-printer-enclosure/) **,** [Prusa with MMU2S](https://blog.prusaprinters.org/mmu2s-printer-enclosure/)|
 |Rear Mounted Electronics Case - Ender 3|Neat way to house the standard mainboard or the MKS Gen L or SKR 1.3. Also has room for a Raspberry Pi, fan, buck converter and two relays on the other side.|Ender 3|[Thingiverse Link](https://www.thingiverse.com/thing:3688967) **,** [Installation Guide](https://youtu.be/k83M5H796U8)|
-##Recommended Modifications
+## Recommended Modifications
 |Upgrades/Mods|Benefits|Suitable Machines|Resources|
 |:--|:---|:---|:---|
 |Fan Shroud Cover - Ender 3|Stops stray bits of plastic falling into the fan and electronics case.|Only an issue on the standard Ender 3|[Thingiverse Link](https://www.thingiverse.com/thing:2935204)|
@@ -127,11 +123,11 @@ This is a guide that will give you ideas as to what upgrades or modifications yo
 |Extruder Gear Knob|Makes it easier to unload, load and purge filament.|Anycubic I3 Mega **,** Ender 3/Pro **,** CR-10|[Anycubic I3 Mega](https://www.thingiverse.com/thing:2747964) **,** [Ender 3/Pro, CR-10](https://www.thingiverse.com/thing:3176144)|
 |Bowden Coupler Pressure Fix|Fixes an issue where the PTFE tube pops out of the Bowden Coupler.|Ender 3. This should also work on any bowden style machine with the same or similar coupler.|[Thingiverse Link](https://www.thingiverse.com/thing:2994683)|
 |Z-axis Adjustment Knob|Makes it easier to move the x axis gantry up and down when stepper motors are disabled.|Ender 3 **,** CR-10 Mini **,** Hictop **,** Tevo Tornado|[Thingiverse Link](https://www.thingiverse.com/thing:2534990)|
-##Camera Mounts 
+## Camera Mounts 
 |Upgrades/Mods|Benefits|Suitable Machines|Resources|
 |:--|:---|:---|:---|
 |T-Slot, V-Slot Camera Mount|Used to mount a web or action camera for recording prints and time lapses. See Thingiverse link for currently supported cameras.|CR-10 **,** Tevo Tornado **,** Ender 3 **,** Prusa MK3/S|[Thingiverse Link](https://www.thingiverse.com/thing:2477180)|
-##Useful or Aesthetic Mods
+## Useful or Aesthetic Mods
 |Upgrades/Mods|Benefits|Suitable Machines|Resources|
 |:--|:---|:---|:---|
 |Printer Drawers/Trays|Adds storage to printers, saving space and reducing clutter.|Prusa MK3/S  **,** Ender 3|[Prusa MK3/S drawers](https://www.thingiverse.com/thing:3124672) **,** [Prusa MK3/S trays](https://www.prusaprinters.org/prints/974-prusa-mk3-sideboxes-for-some-tools) **,** [Ender 3 Tray](https://www.thingiverse.com/thing:2957317) **,** [Ender 3 Drawer](https://www.thingiverse.com/thing:2989218)|
