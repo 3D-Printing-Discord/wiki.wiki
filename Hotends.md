@@ -1,0 +1,1 @@
+The hotend is the part of a 3D printer which melts down the filament to be extruded and is intended to maintain a consistent, accurate temperature for successful prints.
