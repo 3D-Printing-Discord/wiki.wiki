@@ -23,28 +23,29 @@ PET/PETG is another good option if you are looking for a safe material, keep in 
 
 
 
-##Transparent Parts
+## Transparent Parts
 
 The easiest way to print transparent parts is with [resin printing](http://www.reddit.com/r/3DPrinting/wiki/ResinPrinting), however it's also [achievable with FDM](http://fenneclabs.net/index.php/2018/12/09/3d-printing-transparent-parts-using-fdm-fff-printer/)
 
-##Fabric Printing 
+## Fabric Printing 
 
 A guide to incorporating fabric into your prints can be found [here](https://letsprint3d.net/2019/01/26/guide-3d-printing-onto-fabric/)
 
-## Non-planar Printing 
-Layer stepping can be smoothed using [this technique](https://www.reddit.com/r/3Dprinting/comments/czephq/has_anyone_tried_nonplanar_printing/)
+## Non Planar Printing 
+Layer stepping can be smoothed using [this technique(https://www.reddit.com/r/3Dprinting/comments/czephq/has_anyone_tried_nonplanar_printing/)
+Also see [Non Planar Printing](https://github.com/3DprinterDiscord/wiki/wiki/Non-Planar-Printing)
 
 ## Reducing support material
 Can be done by altering the model to contain a [thin bridge](https://www.reddit.com/r/3Dprinting/comments/cxqjhu/very_useful_printing_technique_i_came_across_on/)
 
-##3D Printing as a business 
+## 3D Printing as a business 
 
 Spreadsheet doc /u/crua9 made [this tool](https://docs.google.com/spreadsheets/d/18JOrq52kxPv3MfG0jrhy1fCkAC4ac8jtW6kIEN65_Yw/edit?usp=sharing). The sheet is filled with junk info, but you can copy it to your own Google account. The tool will help you keep track of the filament you use, how much you have, what you're buying, and several other things. Please feel free to message /u/crua9 if you have questions about the tool.
 
-##Lithophane (3D printed pictures)
+## Lithophane (3D printed pictures)
 This method lets you make a simple 3D print of most 2D pictures. Once you shine a light through the print, you can see the picture. There are plenty of [free online tools](http://3dp.rocks/lithophane/) that you can use.
 
-##Possible way to save a print that stopped mid-way
+## Possible way to save a print that stopped mid-way
 
 This [video guide](https://youtu.be/-hC1FylcvZ0) was made by /u/crua9. Within the description of the video there is links to help you navigate your gcode. In a nutshell the guide gets into editing the gcode you're using to print from where the machine stopped printing. Note that you will still need to find what caused the problem, and you need to solve it. But at at least you don't have to start completely over with this.
 
