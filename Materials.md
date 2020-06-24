@@ -4,7 +4,7 @@ Materials Intro Needed
 
  ****Table of Contents****
 
-[Materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials#materials) 
+[Materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials) 
 * [Filaments](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filaments)  
   * [FFF/FDM](https://github.com/3DprinterDiscord/wiki/wiki/Materials#ffffdm)
     * [Filament Colours](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filament-colours)
