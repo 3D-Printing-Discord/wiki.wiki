@@ -53,6 +53,7 @@
 * [Bowden Tubing](https://github.com/3DprinterDiscord/wiki/wiki/Bowden-Tubing)
 
 ### Electronics
+* Mainboards
 
 ## Software
 * [Making Models for 3D Printing](https://github.com/3DprinterDiscord/wiki/wiki/Making-Models-for-3D-Printing)
