@@ -42,13 +42,13 @@ If you don't want to buy a printer (and you just want to have something printed)
 
 * [3D Hubs](https://www.3dhubs.com/) 
 
-For a full list of service-providers (including design and model hosting services), please see [the Services page](http://www.reddit.com/r/3DPrinting/wiki/Services).
+For a full list of service-providers (including design and model hosting services), please see [the Services page](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services).
 
 ***** 
 
 ## What printer to get
  
-If you're totally new to printing, the best place to ask for help when deciding what  printer is right for you is our stickied [monthly Purchase Advice Megathread](https://www.reddit.com/r/3Dprinting/hot/).  
+If you're totally new to printing, the best place to ask for help when deciding what  printer is right for you is our [#what-printer-should-i-buy](https://discord.gg/2u2S6Q2) channel.
  
 Generally personal printers come in two main categories;  
 
@@ -56,7 +56,7 @@ Generally personal printers come in two main categories;
 
 2. DLP (Layer Masking) printers are best suited to extremely detailed prints, and use light to cure resin in layers, masking it with an LCD screen. 
 
-There are, however, many other types of 3D printing technologies, which are [explained here](https://www.reddit.com/r/3Dprinting/wiki/printerandmovementstyles).
+There are, however, many other types of 3D printing technologies, which are [explained here](https://github.com/3DprinterDiscord/wiki/wiki/Motion-Systems).
 
 
 ***** 
@@ -80,7 +80,7 @@ If you don't want to make your own models to print, there are many sites that ho
 
 * [CGTrader](https://www.cgtrader.com/) free and paid models, not all of them made to be printed
 
-A community-curated list of model host services can also be found on [the services page](https://www.reddit.com/r/3Dprinting/wiki/services). 
+A community-curated list of model host services can also be found on [the services page](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services). 
 
 The [RepRap foundation](https://reprap.org/wiki/Printable_part_sources) also keeps a list of printable model-host services [here](https://reprap.org/wiki/Printable_part_sources).
 
@@ -105,9 +105,9 @@ The popular choices for slicing software are:
 
 * [Prusa Slicer](https://www.prusa3d.com/prusaslicer/) (Based on [Slic3r](https://slic3r.org/)),  [Beginning with Prusa Edition (old version)](https://blog.prusaprinters.org/slic3r-prusa-edition-beginners-guide/)
 
-There are, however, many other options, most of which are discussed [here](http://www.reddit.com/r/3DPrinting/wiki/Slicers)
+There are, however, many other options, most of which are discussed [here](https://github.com/3DprinterDiscord/wiki/wiki/Slicers)
 
-Be sure to check the layer preview to see if it makes sense in your slicer before printing (no unsupported overhangs, no parts missing, etc). More info on the [Slicers Page](http://www.reddit.com/r/3DPrinting/wiki/Slicers)
+Be sure to check the layer preview to see if it makes sense in your slicer before printing (no unsupported overhangs, no parts missing, etc). More info on the [Slicers Page](https://github.com/3DprinterDiscord/wiki/wiki/Slicers)
 
 ***** 
 
@@ -133,7 +133,7 @@ This [visual reference](https://www.reddit.com/r/3dprinting/comments/bb60k9/_/),
 
 **Once you have your prints sticking and printing**, these guides can help you identify and solve any other issues you're experiencing:
 
-* Our [Troubleshooting and Calibration wiki page](https://www.reddit.com/r/3Dprinting/wiki/troubleshootingandcalibration)
+* Our [Troubleshooting and Calibration wiki page](https://github.com/3DprinterDiscord/wiki/wiki/Troubleshooting-and-Calibration)
 
 * A Printa Pro [PrintaGuide](https://www.aprintapro.com/printaguide)
 
@@ -176,7 +176,7 @@ Most prints need some work after they come off the printer to turn them into a f
 
 * [How to finish 3D Prints guide](https://letsprint3d.net/2017/09/19/guide-how-to-finish-3d-prints/)
 
-More info on the [Post Processing](http://www.reddit.com/r/3DPrinting/wiki/PostProcessing) page
+More info on the [Post Processing](https://github.com/3DprinterDiscord/wiki/wiki/Post-Processing) page
 
 ***** 
 
