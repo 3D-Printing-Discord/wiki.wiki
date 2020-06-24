@@ -1,7 +1,3 @@
-**G-code** is a **file type** that tells a printer what to do. Slicing software takes 3D files and turns it into G-code. If your printer uses something proprietary instead of G-code, then it's much harder to troubleshoot and modify. You can't benefit from future improvements to the software, unless the specific company you're backing supports it. For a more useful example, take a look at BotQueue, which lets you manage a bunch of 3D printers of the web. There's also no gurantee your 3D printer will work with different types of filament or nozzle diameters unless it uses G-code, and you won't be able to use things like the Universal Paste Extruder (a 3D printable extruder that uses icing) or upgrade your printer to use multiple extruders.
-
-Marlin keeps a great index of the gcode their firmware takes [here](http://marlinfw.org/meta/gcode/).
-
 ## What is Firmware?
 
 Firmware is software which governs the behaviour of hardware devices. In contrast with drivers, firmware is used on the device itself and is part of the device, whereas drivers talk to the device to get it to do stuff. In 3D printers, the firmware often is also capable of running a print program by itself by executing a G-code file.
@@ -10,6 +6,8 @@ Firmware is software which governs the behaviour of hardware devices. In contras
 
 * [Marlin](https://marlinfw.org)
 A firmware which started out on 8-bit devices like the Arduino/RAMPS combination. It is characterised by its flexibility. The v1 releases support many 8-bit RAMPS clones and boards which evolved from that type of setup. The v2 releases offer an even more flexible firmware setup which can handle many types of CPUs, including 32-bit CPUs, a wide variety of stepper drivers and many sensing options. It runs both program control and hardware control on the same CPU. It only offers basic interface through a screen on the device combined with input buttons and/or rotary encoder or remote control via USB. A great explanation of Marlin can be found in [this video](https://youtu.be/U8_ldMckGDE). They also have a [discord server](https://discord.gg/qudwZS6)
+
+[Official Marlin G-Code Index](http://marlinfw.org/meta/gcode/).
 
 * [RepRap Firmware](https://reprap.org/wiki/RepRap_Firmware)
 A firmware for 32-bit boards like the Duet series boards. Runs both program control and hardware control on the same CPU. Offers rich web interface with extensive management options in the web interface, but also allows for control via a screen and input buttons and/or rotary encoder or remote control via USB.
