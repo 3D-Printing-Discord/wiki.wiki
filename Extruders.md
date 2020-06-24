@@ -1,6 +1,4 @@
-# Extruders
-
-****A 3D printer extruder (with [FDM](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fdmfff)) is the part of the printer that pushes [filament](https://github.com/3DprinterDiscord/wiki/wiki/Filaments#filament-is-the-material-used-in-fdm-printers-and-comes-in-a-range-of-different-materials-colours-and-sizes) through the heated nozzle. There are multiple types of extruders as well as some ambiguities to avoid:****
+A 3D printer extruder (with [FDM](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fdmfff)) is the part of the printer that pushes [filament](https://github.com/3DprinterDiscord/wiki/wiki/Filaments#filament-is-the-material-used-in-fdm-printers-and-comes-in-a-range-of-different-materials-colours-and-sizes) through the heated nozzle. There are multiple types of extruders as well as some ambiguities to avoid.
 
 ## Simple/Ungeared Extruders
 
