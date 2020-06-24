@@ -49,7 +49,7 @@ Generally personal printers come in two main categories;
 
 1. [FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff) (sometimes called FDM) printers are best suited to larger objects and functional parts and work a like a like a hot glue gun that moves around, [extruding](https://github.com/3DprinterDiscord/wiki/wiki/Extruders) plastic [filament](https://github.com/3DprinterDiscord/wiki/wiki/Filaments) and building up an object layer by layer.
 
-2. [DLP](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#dlp) (Layer Masking) printers are best suited to extremely detailed prints, and use light to cure resin in layers, masking it with an LCD screen. 
+2. [DLP](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#dlp) (Layer Masking) printers are best suited to extremely detailed prints, and use light to cure [resin](https://github.com/3DprinterDiscord/wiki/wiki/Resin) in layers, masking it with an LCD screen. 
 
 There are, however, many other types of 3D printing technologies, which are [explained here](https://github.com/3DprinterDiscord/wiki/wiki/Motion-Systems).
 
