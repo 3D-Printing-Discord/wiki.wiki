@@ -1,4 +1,7 @@
 # Welcome to the 3D Printers wiki!
+On this page you will find a categorised list along with an A-Z index of wiki pages to make it easier to browse. You can return to this homepage at any time via the page footer or sidebar.
+
+We also recommend joining our discord server if you haven't already!
 
 ## Join the 3D Printers Discord Server here:
 
@@ -20,7 +23,7 @@
   * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki#firmware)
   * [Guides](https://github.com/3DprinterDiscord/wiki/wiki#guides)
 * [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z)
-
+* [Current Number of Wiki Pages](https://github.com/3DprinterDiscord/wiki/wiki#current-number-of-pages-on-wiki)
 *****
 # Sections
 
