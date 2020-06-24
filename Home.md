@@ -15,24 +15,34 @@ We also recommend joining our discord server if you haven't already!
 * [Table of Contents](https://github.com/3DprinterDiscord/wiki/wiki#table-of-contents)
 * [Sections](https://github.com/3DprinterDiscord/wiki/wiki#sections)
   * [Contribute to the Wiki](https://github.com/3DprinterDiscord/wiki/wiki#contribute-to-the-wiki)
+    * [How to Contribute](https://github.com/3DprinterDiscord/wiki/wiki#how-to-contribute)
   * [Guides](https://github.com/3DprinterDiscord/wiki/wiki#guides)
+    * [Getting Started](https://github.com/3DprinterDiscord/wiki/wiki#getting-started)
+    * [Miscellaneous Guides](https://github.com/3DprinterDiscord/wiki/wiki#miscellaneous-guides)
+  * [Software](https://github.com/3DprinterDiscord/wiki/wiki#software)
+    * [Making Models](https://github.com/3DprinterDiscord/wiki/wiki#making-models)
+    * [Slicers](https://github.com/3DprinterDiscord/wiki/wiki#slicers)
+  * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki#firmware)
+    * [Firmware Options](https://github.com/3DprinterDiscord/wiki/wiki#firmware-options)
+    * [G Code](https://github.com/3DprinterDiscord/wiki/wiki#g-code)
   * [Hardware](https://github.com/3DprinterDiscord/wiki/wiki#hardware)
     * [Motion Systems and Printing Methods](https://github.com/3DprinterDiscord/wiki/wiki#motion-systems-and-printing-methods)
-    * [Extrusion Systems](https://github.com/3DprinterDiscord/wiki/wiki#extrusion-systems)
     * [Electronics](https://github.com/3DprinterDiscord/wiki/wiki#electronics)
-  * [Software](https://github.com/3DprinterDiscord/wiki/wiki#software)
-  * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki#firmware)
+    * [Extrusion Systems](https://github.com/3DprinterDiscord/wiki/wiki#extrusion-systems)
 * [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z)
 * [Current Number of Wiki Pages](https://github.com/3DprinterDiscord/wiki/wiki#current-number-of-pages-on-wiki)
 *****
 # Sections
 
 ## Contribute to the Wiki
+### How to Contribute
 * [How to contribute to this wiki](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki)
 
 ## Guides
-* [Creality Ender 3 new user's guide](https://github.com/3DprinterDiscord/wiki/wiki/Creality-Ender-3-new-user's-guide)
+### Getting Started
 * [Getting Started](https://github.com/3DprinterDiscord/wiki/wiki/Getting-Started)
+### Miscellaneous Guides
+* [Creality Ender 3 new user's guide](https://github.com/3DprinterDiscord/wiki/wiki/Creality-Ender-3-new-user's-guide)
 * [Post Processing](https://github.com/3DprinterDiscord/wiki/wiki/Post-Processing)
 * [Printer Setup](https://github.com/3DprinterDiscord/wiki/wiki/Printer-Setup)
 * [Printers](https://github.com/3DprinterDiscord/wiki/wiki/Printers)
@@ -40,6 +50,21 @@ We also recommend joining our discord server if you haven't already!
 * [Safety](https://github.com/3DprinterDiscord/wiki/wiki/Safety)
 * [Special Techniques and Goals](https://github.com/3DprinterDiscord/wiki/wiki/Special-Techniques-and-Goals)
 * [Troubleshooting and Calibration](https://github.com/3DprinterDiscord/wiki/wiki/Troubleshooting-and-Calibration)
+
+## Software
+### Making Models
+* [Making Models for 3D Printing](https://github.com/3DprinterDiscord/wiki/wiki/Making-Models-for-3D-Printing)
+### Slicers
+* [Slicers](https://github.com/3DprinterDiscord/wiki/wiki/Slicers)
+* [Non Planar Printing](https://github.com/3DprinterDiscord/wiki/wiki/Non-Planar-Printing)
+
+## Firmware
+### Firmware Options
+* [Firmware](https://github.com/3DprinterDiscord/wiki/wiki/Firmware)
+  * Marlin
+  * Klipper
+### G Code
+* [G Code](https://github.com/3DprinterDiscord/wiki/wiki/G-Code)
 
 ## Hardware
 
@@ -54,6 +79,9 @@ We also recommend joining our discord server if you haven't already!
   * Pulleys
 * [Types of Printing](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing)
 
+### Electronics
+* Mainboards
+
 ### Extrusion Systems
 * [Extruders](https://github.com/3DprinterDiscord/wiki/wiki/Extruders)
 * [Hotends](https://github.com/3DprinterDiscord/wiki/wiki/Hotends)
@@ -65,20 +93,6 @@ We also recommend joining our discord server if you haven't already!
   * [PTFE Temperatures](https://github.com/3DprinterDiscord/wiki/wiki/PTFE-Temperatures)
   * [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
 * [Bowden Tubing](https://github.com/3DprinterDiscord/wiki/wiki/Bowden-Tubing)
-
-### Electronics
-* Mainboards
-
-## Software
-* [Making Models for 3D Printing](https://github.com/3DprinterDiscord/wiki/wiki/Making-Models-for-3D-Printing)
-* [Non Planar Printing](https://github.com/3DprinterDiscord/wiki/wiki/Non-Planar-Printing)
-* [Slicers](https://github.com/3DprinterDiscord/wiki/wiki/Slicers)
-
-## Firmware
-* [Firmware](https://github.com/3DprinterDiscord/wiki/wiki/Firmware)
-  * Marlin
-  * Klipper
-* [G Code](https://github.com/3DprinterDiscord/wiki/wiki/G-Code)
 
 
 # Index (A-Z)
