@@ -1,9 +1,4 @@
-# Getting Started
-
-If you're new around here, welcome! We thought we'd put a few links together to springboard your foray into the fabulous (and sometimes frustrating!) world of 3D printing. :)|
-:--:|
-If you are contributing to this wiki please keep this page incredibly concise and extremely high level.
-
+If you're new around here, welcome! We thought we'd put a few links together to springboard your foray into the fabulous (and sometimes frustrating!) world of 3D printing. :)
 
 *****
 
