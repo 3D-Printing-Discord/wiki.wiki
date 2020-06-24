@@ -1,13 +1,15 @@
 # Welcome to the 3D Printers wiki!
 
-### Join the 3D Printers Discord Server here:
+## Join the 3D Printers Discord Server here:
 
 [3D Printers Discord Server](https://discord.gg/fKWjR5T)
 
 *****
-**Table Of Contents**
+## Table Of Contents
 
 [Home](https://github.com/3DprinterDiscord/wiki/wiki/Home/)
+* [Join the Server](https://github.com/3DprinterDiscord/wiki/wiki#join-the-3d-printers-discord-server-here)
+* [Table of Contents](https://github.com/3DprinterDiscord/wiki/wiki#table-of-contents)
 * [Sections](https://github.com/3DprinterDiscord/wiki/wiki#sections)
   * [Wiki](https://github.com/3DprinterDiscord/wiki/wiki#wiki)
   * [Hardware](https://github.com/3DprinterDiscord/wiki/wiki#hardware)
