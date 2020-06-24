@@ -4,10 +4,15 @@ The hotend is the part of a 3D printer which melts down the [filament](https://g
 A hotend is made up of many separate components.
 
 # Heatsink
+The Heatsink is situated at the top of the hotend (The Cold End) and helps prevent heat from working its way up the assembly. A heatsink cooling fan is usually used to increase its effectiveness. 
+
+This end of the hotend must remain cool. If heat works its way up to this area, filament will become soft and molten high up in the hotend. This is known as heat creep, and can decrease the effectiveness of retractions and cause jams or clogs.
 
 # Heatbreak
+The Heatbreak is a thin tube of metal, usually steel or titanium, which connects the Heatsink and  Heater Block. It creates a sharp transition between them, transferring as little heat as possible from the Heater Block to the Heat Sink
 
 # Heater Block
+The heater block is metal part that connects the Heatbreak and Nozzle. It also serves as a mounting point for the Heater Cartridge and Thermistor. This is where the filament is melted down. 
 
 ## Heater Cartridge
 
