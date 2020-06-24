@@ -1,1 +1,1 @@
-Bowden tubing info goes here
+The Bowden Tube is a part specific to Bowden extrusion systems. It is a tube of low friction material, usually PTFE, that connects the Extruders output to the Hotend.
