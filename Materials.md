@@ -50,18 +50,19 @@ Next, some more specialty and/or more costly materials that provide different pr
 
 * **PEEK** (Polyether ether ketone): Arguably the most difficult to print and most expensive polymer in this list. Printers able to process this material start from 6000€, while 1kg of PEEK filament sells for about 800€ (to put this in scale: 1kg of pure silver currently is roughly 550€). Technical and financial difficulties aside, it offers outstanding properties when it comes to chemical, mechanical and thermal resistance (~140-240°C) which is why it often is used as a lightweight alternative for metal parts in the automotive- and aerospace industry. When it comes to print-settings, PEEK should be thoroughly dried and printed in an enclosed chamber with a steady flow to prevent premature crystallization. Typical processing temperatures lie in the range of 400-550°C nozzle, and 120-150°C bed/chamber, but it strongly depends on the specific PEEK blend. One easier printable alternative to PEEK is PEKK which displays similar properties.
 
-* PSU/PPSU:
+* **PSU/PPSU** (Polysulfone):
 
 * **PP** (Polypropylene) is the 2nd most produced commodity plastic in the world but is still hardly known as a 3D-printing material. The reason for this most likely is it's tendency to stick only to itself which is why standard print beds don't work with it. After changing the print bed for a PP-sheet or just some PP-tape (e.g. packaging tape) it's pretty straight forward and can be processed on almost every FDM printer. Typical nozzle temps are 220-240°C, a heated bed at 70-80°C is recommended but not obligatory for small parts. Part cooling fan can be used but as it encourages warping, so it should be kept on a moderate speed. Typical properties of PP are elasticity that can compete with TPU filaments, fatigue resistance which make it a popular material for live-hinges and a good chemical resistance.
 
 * **PMMA**: There seems to be no reason for printing PMMA (aka acrylic glass or plexiglass) as it's main selling-point is transparency which can be achieved with much stronger and more temperature resistant materials like PET-G or PC. But it's susceptibility to acetone still gives it's own niche as it can be post-processed in acetone vapor like ABS to create smooth and transparent surfaces. Printing-wise it behaves similar to ABS too.
 
-* Composites: A wide range of the polymers above (most commonly: PLA) can also be found as composite materials where the polymer gets mixed with particles to achieve a specific effect to the cost of layer adhesion. Many composites tend to wear your nozzle down much faster than the pure polymer. Next you can find a list of popular fillers:
+* **Composites**: A wide range of the polymers above (most commonly: PLA) can also be found as composite materials where the polymer gets mixed with particles to achieve a specific effect to the cost of layer adhesion. Many composites tend to wear your nozzle down much faster than the pure polymer. Next you can find a list of popular fillers:
 
- * Wood: Gives a wooden look and feel
- * Metal: Makes it look like metal. Iron fillers can even give magnetic properties to your print. Some metal composites can be finished with various chemicals to give them an artificial patina.
- * Carbon fiber/Glass fiber: Enhances stiffness.
- * "Glow in the dark": Gives the part phosphorescent properties.
+  * **Wood**: Gives a wooden look and feel
+  * **Metal**: Makes it look like metal. Iron fillers can even give magnetic properties to your print. Some metal composites can be finished with various chemicals to give them an artificial patina.
+  * **Carbon fiber/Glass fiber**: Enhances stiffness. Carbon fibre can also add strength to parts.
+  * **"Glow in the dark"**: Gives the part phosphorescent properties.
+* Filaments containing filler materials such as these are usually abrasive, and require either a harder [nozzle](https://github.com/3DprinterDiscord/wiki/wiki/Nozzles) or much more frequent changing of a softer nozzle such as brass.
 
 #### Filament Colours
 
