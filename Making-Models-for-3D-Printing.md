@@ -1,4 +1,6 @@
-Can't find what you want online? Why not design and make it? Model-making software (for printing) is split into a few main categories, depending on your goal: 
+Can't find what you want online? Why not design and make it? This page covers the creation of models for 3D Printing.
+
+Model-making software (for printing) is split into a few main categories, depending on your goal: 
 
 
 ![](%%Wiki-ModelMaking-OverviewPoster%%)
