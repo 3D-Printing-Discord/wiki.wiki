@@ -1,11 +1,3 @@
-# Making 3D Models for 3D Printing
-
-This page is incomplete. You can help by expanding upon it.|
-:--:|
-If you've not contributed to this wiki before, some guidance and help can be found on this page: [How to contribute to this wiki](http://www.reddit.com/r/3DPrinting/wiki/HowToContribute).|
-
-*****
-
 Can't find what you want online? Why not design and make it? Model-making software (for printing) is split into a few main categories, depending on your goal: 
 
 
