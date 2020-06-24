@@ -6,7 +6,7 @@ Also referred to as an an "Orifice", the bore of a nozzle is a tiny, often sub m
 
 The maximum layer height reliably achievable is affected by the nozzles bore diameter (along with other factors, see Volumetric Flow). It is advisable to keep your layer height below 80% of your bore diameter.
 
-It is possible to extrude at higher lin widths than your nozzle diameter, with varying degrees of success. This relies on the nozzle geometry, nozzles with a flat lip around the bore handle this well (up to a certain width). This can often eliminate the need to change nozzles when a thicker line width is required.
+It is possible to extrude at higher line widths than your nozzle diameter, with varying degrees of success. This relies on the nozzle geometry, nozzles with a flat lip around the bore handle this well (up to a certain width). This can often eliminate the need to change nozzles when a thicker line width is required.
 
 # Materials
 
@@ -14,7 +14,7 @@ Nozzles are made from many different materials to suit a wide range of applicati
 
 The most common material is brass. It conducts heat fairly well, and brass nozzles are usually cost effective. However brass is one of the less durable materials, and can be damaged easily by abrasive materials.
 
-While inferior at heat conduction to brass, Hardened Steel nozzles are far less subject to wear than brass nozzles. They are suitable for use with abrasive material.
+While worse at conducting heat than brass, Hardened Steel nozzles are far less subject to wear than brass nozzles. They are suitable for use with abrasive material.
 
 # Compatibility
 
@@ -22,9 +22,9 @@ Not all nozzles are guaranteed to fit all hotends. Thread diameters and thread l
  
 ## Standards
 
-There a few widely used nozzle standards available.
+There are a few widely used nozzle standards available.
 
-V6, Volcano, and Supervolcano: These are a popular nozzle standard, originally designed by E3D, but now manufacturered by many others. They have M6 threads, a 7mm hex head for insertion/removal, and are directly compatible with their respective Hotend/Heater blocks.
+V6, Volcano, and Supervolcano: These are a popular nozzle standard, originally designed by E3D, but now manufactured by many others. They have M6 threads, a 7mm hex head for insertion/removal, and are directly compatible with their respective Hotend/Heater blocks.
 
 ## References
 [All3DP Nozzle Sizes Article](https://all3dp.com/2/3d-printer-nozzle-size-material-what-to-know-which-to-buy/)
