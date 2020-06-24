@@ -1,4 +1,4 @@
-# Welcome to the wiki wiki!
+# Welcome to the 3D Printers wiki!
 
 ## Join the 3DPrinters Discord Server here:
 
