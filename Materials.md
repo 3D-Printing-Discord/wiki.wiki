@@ -22,7 +22,7 @@ Materials Intro Needed
 
 [Filament map](https://filamentmap.ion.nu/)
  
-### FFF/FDM
+### [FFF/FDM](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff)
  
 * [Ultimaker Guide to Materials](https://ultimaker.com/en/resources/50296-which-material-should-i-use)
 
@@ -71,7 +71,7 @@ There are a few places that compare filaments based on their colour:
 * [Filament Colour Library](https://filamentcolors.xyz/library/)
 * [GreyBeard3D](http://greybeard3d.com/)
  
-## SLS
+## [SLS](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing/_edit#sls)
  
 SLS granules are used in a wide variety of materials from stainless steel to plastics to silica sand to gypsum. The Irish company Mcor has an SLS-like machine based on shredded paper fiber. Some of these printers can lay down colored materials based on the desired surface coloring patterns described in the model. If you're buying a printer, you're almost definitely buying an FFF printer. SLS printers cost thousands of dollars, compared to FFF printers $400-$2500 range.
 
@@ -79,12 +79,12 @@ SLS granules are used in a wide variety of materials from stainless steel to pla
 ## Other Exotic Materials 
  
 * Ceramic 
-* Resin 
+* [Resin](https://github.com/3DprinterDiscord/wiki/wiki/Resin)
 * Paste extruder
 * Glass
 * Food: 
- * Sugar: One of the first hobbyist 3D printers, back in the early days, was the evil mad scientist labs sugar printer. It was a proof of concept--a toy--and was never taken very far. If you want to print something strange like sugar, clay, icing, cement, or anything else you can turn into a paste, then retrofitting any reprap-compatable printer with a paste-extruder like the heated barracuda extruder or the unheated (and cheaper) universal paste extruder is recommended.
- * Chocolate
+  * Sugar: One of the first hobbyist 3D printers, back in the early days, was the evil mad scientist labs sugar printer. It was a proof of concept--a toy--and was never taken very far. If you want to print something strange like sugar, clay, icing, cement, or anything else you can turn into a paste, then retrofitting any reprap-compatable printer with a paste-extruder like the heated barracuda extruder or the unheated (and cheaper) universal paste extruder is recommended.
+  * Chocolate
 
 
 [Chemical Resistance Chart](https://www.plasticsintl.com/chemical-resistance-chart)
