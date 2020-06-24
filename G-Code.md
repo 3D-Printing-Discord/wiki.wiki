@@ -1,0 +1,2 @@
+##Overview
+G-code is a language in which tells computerized numerically controlled machine tools such as a 3D printer how to make or do something. The machine is instructed to move in a certain direction and at a certain speed in one or more motorized axis by the gcode commands.  It is also used to define some or all of the configuration or operating parameters through specific machine codes known as M-codes.
