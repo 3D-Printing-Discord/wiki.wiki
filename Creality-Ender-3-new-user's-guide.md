@@ -32,7 +32,9 @@ textbased flashguide: [here](https://letsprint3d.net/2018/07/22/guide-how-to-fla
 
 ## Filament
 
-Don't try print over 240C according to this thread: [https://www.reddit.com/r/3Dprinting/comments/95rydc/ender\_3\_users/](https://www.reddit.com/r/3Dprinting/comments/95rydc/ender_3_users/)
+Don't try print over 240°C according to this thread: [https://www.reddit.com/r/3Dprinting/comments/95rydc/ender\_3\_users/](https://www.reddit.com/r/3Dprinting/comments/95rydc/ender_3_users/)
+
+_For more information about acceptable PTFE temperatures see the [PTFE Temperatures](https://github.com/3DprinterDiscord/wiki/wiki/PTFE-Temperatures) page._
 
 Filament stuck or hotend won't extrude? [check out this video](https://www.youtube.com/watch?v=-vH_spN5wyw)
 
