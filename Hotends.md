@@ -21,6 +21,6 @@ The Heater Cartridge, or Heating Element is the part that creates the heat neede
 The temperature sensor is used to measure the current temperature of the Heater Cartridge. This is usually a Thermistor, but other sensors may be used, such as Thermocouples.
 
 ## Nozzle
-*For main page see: [Nozzles](https://github.com/3DprinterDiscord/wiki/wiki/Nozzles)*
+*For additional details see: [Nozzles](https://github.com/3DprinterDiscord/wiki/wiki/Nozzles)*
 
 The nozzle has a small (often sub millimetre) bore, and allows the molten plastic to exit the hotend.
