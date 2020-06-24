@@ -12,7 +12,7 @@ If you are contributing to this wiki please keep this page incredibly concise an
 
 In the home, printers can be a marvelous tool for solving practical household problems for example by repairing items, or creating new items that are fully customised for their position or use case. They also can be used for fun, and are popular for making tabletop gaming minis, and toys. 
 
-For inspiration you can browse [#showcase-gallery](https://discord.gg/kse9EVt)in the 3DPrinters Discord Server.
+For inspiration you can browse [#showcase-gallery](https://discord.gg/kse9EVt) in the 3DPrinters Discord Server.
 
 ***** 
 
