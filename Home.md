@@ -4,6 +4,14 @@
 
 [3D Printers Discord Server](https://discord.gg/fKWjR5T)
 
+*****
+**Table Of Contents**
+
+[Home](https://github.com/3DprinterDiscord/wiki/wiki/Home/)
+* [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki/Home/_edit#index-a-z)
+
+*****
+
 # Index (A-Z)
 
 * [Home](https://github.com/3DprinterDiscord/wiki/wiki)
