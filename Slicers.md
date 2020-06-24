@@ -7,7 +7,7 @@ The popular choices for slicing software are:
   * [Full Manual](https://ultimaker.com/en/resources/52340-quality)
 
 * [Prusa Slicer](https://www.prusa3d.com/prusaslicer/) (Based on [Slic3r](https://slic3r.org/)): free, open source.
-
+  * [Beginners Guide](https://blog.prusaprinters.org/slic3r-prusa-edition-beginners-guide_7527/)
 * [Simplify3D](https://www.simplify3d.com/): paid
   * [S3D Print Quality Guide](https://www.simplify3d.com/support/print-quality-troubleshooting/)
 
