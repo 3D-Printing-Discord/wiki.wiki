@@ -3,7 +3,7 @@
 
 This page is incomplete. You can help by expanding upon it.|
 :--:|
-If you've not contributed to this wiki before, some guidance and help can be found on this page: [How to contribute to this wiki](http://www.reddit.com/r/3DPrinting/wiki/HowToContribute).|
+If you've not contributed to this wiki before, some guidance and help can be found on this page: [How to contribute to this wiki](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki).|
 
 *****
 
@@ -14,7 +14,7 @@ If you've not contributed to this wiki before, some guidance and help can be fou
 At the consumer level machines are split into two main types, those that use plastic filament and those that use photo-polymer resin. 
 
 ### Filament
-The filament kind are referred to as FDM/FFM (Fused Deposition Modeling/Fused Filament Fabrication -technically FDM is trademarked by Stratasys but it's the common verbiage)and work rather like a hot glue gun that moves around, extruding plastic while moving to coordinates, usually layer by layer. 
+The filament kind are referred to as ****FDM/FFM**** (Fused Deposition Modeling/Fused Filament Fabrication -technically FDM is trademarked by Stratasys but it's the common verbiage)and work rather like a hot glue gun that moves around, extruding plastic while moving to coordinates, usually layer by layer. 
 
 Generally, these printers are better suited to functional parts, and larger objects. 
 
