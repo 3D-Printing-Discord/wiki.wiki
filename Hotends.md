@@ -19,7 +19,7 @@ The [Heatbreak](https://github.com/3DprinterDiscord/wiki/wiki/Heatbreak/) is a t
 While some hotends have a bare metal heatbreak (known as All Metal Hotends), others have a tube of PTFE lining the heatbreak. PTFE lined hotends have a few advantages: The low friction nature of PTFE can allows for smoother extrusion, and they are cheaper to manufacture well than all metal hotends. However a PTFE lined hotend severely limits your maximum achievable temperatures.
 
 ## Heater Block
-*For additional details see: [Heater Block](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Block)*
+*For additional details see: [Heater Block](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Blocks)*
 
 The [Heater Block](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Blocks) is metal part that connects the Heatbreak and Nozzle. It also serves as a mounting point for the Heater Cartridge and Thermistor. This is where the filament is melted down. 
 
