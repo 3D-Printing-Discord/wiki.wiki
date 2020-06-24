@@ -18,7 +18,7 @@ For inspiration you can browse [#showcase-gallery](https://discord.gg/kse9EVt) i
 
 ## Getting started with 3D Printing
 
-The various [types](https://en.wikipedia.org/wiki/3D_printing) of 3D printing technologies all create real-world three-dimensional objects from digital models via the addition of material. These processes are able to produce novel structures that other manufacturing techniques cannot. Usually the 3D printing process looks like this:
+The various [types](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing) of [3D printing technologies](https://en.wikipedia.org/wiki/3D_printing) all create real-world three-dimensional objects from digital models via the addition of material. These processes are able to produce novel structures that other manufacturing techniques cannot. Usually the 3D printing process looks like this:
 
 1. Get a digital 3D model (by downloading or making one)
 
