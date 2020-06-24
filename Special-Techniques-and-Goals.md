@@ -30,9 +30,6 @@ Contact a licensed gunsmith and/or your local law enforcement. 3D printers are n
 
 Note that if you are in New South Wales, Australia, it is an offense to even download and possess the STL or CAD files for a 3D-printed or milled gun under Section 51F of the Firearms Act 1996 (maximum 14 years imprisonment).
 
-TL;DR: In general, if you feel like you need to ask for help with or advice about printing a gun on the internet you probably should not be printing a gun. However, if you printed a gun, it's OK to post some pictures on the internet to show off.
-
-
 ##Transparent Parts
 
 The easiest way to print transparent parts is with [resin printing](http://www.reddit.com/r/3DPrinting/wiki/ResinPrinting), however it's also [achievable with FDM](http://fenneclabs.net/index.php/2018/12/09/3d-printing-transparent-parts-using-fdm-fff-printer/)
