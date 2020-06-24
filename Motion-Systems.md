@@ -45,15 +45,15 @@ A distinction should be made between a printer's construction style and its *kin
 As with printer styles, many other kinematic systems exist such as Polar, SCARA, and even extensions of these common systems such as Delteron or CoreXYZ. Unlike printer styles, most of these uncommon kinematic systems are novelty systems only because they require unusual construction methods, and have little practical value. 
 
 ### Resin
-The resin style machines build an object by selectively curing resin using light, and build the object (usually up in layers) in this way. 
+The [resin](https://github.com/3DprinterDiscord/wiki/wiki/Resin) style machines build an object by selectively curing resin using light, and build the object (usually up in layers) in this way. 
 
 Generally these printers are best suited to detailed, organic shapes such as tabletop minis.
 
 Some examples of printer styles in this category are: 
 
-* **DLP** (Digital Light Processing) and layer masking machines basically split up a model into a stack of cross sections and project images of these cross sections into a vat of resin. Where the light is allowed to touch he resin, it cures. This process is repeated for each layer/cross section to form the final, 3D model.  
+* **[DLP](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#dlp)** (Digital Light Processing) and layer masking machines basically split up a model into a stack of cross sections and project images of these cross sections into a vat of resin. Where the light is allowed to touch he resin, it cures. This process is repeated for each layer/cross section to form the final, 3D model.  
 
-* **SLA** [(Stereolothiography)](https://en.wikipedia.org/wiki/Stereolithography) also uses light to cure resin in layers, but uses a laser which moves around to make up the image of each layer. 
+* **[SLA](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#sla)** [(Stereolithography)](https://en.wikipedia.org/wiki/Stereolithography) also uses light to cure resin in layers, but uses a laser which moves around to make up the image of each layer. 
 
 ## Industry Style Machines
 
