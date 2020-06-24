@@ -1,4 +1,4 @@
-**To follow the pace of printer development and allow more streamlined discussion, /r/3Dprinting now stickies a post each month with up-to-date printer recommendations. Please read this month's sticky for current recommendations or to ask questions about a printer you are considering.**
+To follow the pace of printer development and allow more streamlined discussion, /r/3Dprinting now stickies a post each month with up-to-date printer recommendations. Please read this month's sticky for current recommendations or to ask questions about a printer you are considering.
 
 **When to add a printer to this chart**
 
