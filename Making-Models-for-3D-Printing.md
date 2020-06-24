@@ -1,9 +1,6 @@
 Can't find what you want online? Why not design and make it? This page covers the creation of models for 3D Printing.
 
-Model-making software (for printing) is split into a few main categories, depending on your goal: 
-
-
-![](%%Wiki-ModelMaking-OverviewPoster%%)
+****Model-making software**** (for printing) is split into a few main categories, depending on your goal: 
 
 Full-resolution, printable copy [here](https://www.reddit.com/r/3Dprinting/comments/d8n88x/made_another_infographic_for_3d_printing_this_one/)
 
