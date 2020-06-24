@@ -6,7 +6,7 @@ A hotend is made up of many separate components.
 ## Heatsink
 *For additional details see: [Heatsink](https://github.com/3DprinterDiscord/wiki/wiki/Heatsink)*
 
-The [Heatsink](https://github.com/3DprinterDiscord/wiki/wiki/Heatsink/) is situated at the top of the hotend (The Cold End) and helps prevent heat from working its way up the assembly. A heatsink cooling fan is usually used to increase its effectiveness. 
+The [Heatsink](https://github.com/3DprinterDiscord/wiki/wiki/Heatsink/) is situated at the top of the hotend (The Cold Side) and helps prevent heat from working its way up the assembly. A heatsink cooling fan is usually used to increase its effectiveness. 
 
 This end of the hotend must remain cool. If heat works its way up to this area, filament will become soft and molten high up in the hotend. This is known as heat creep, and can decrease the effectiveness of retractions and cause jams or clogs.
 
