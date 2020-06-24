@@ -1,14 +1,7 @@
-#Printing, Model-Hosting and Design Services 
-
-This page is incomplete. You can help by expandinhttps://www.reddit.com/r/3Dprinting/wiki/edit/services#g upon it.|
-:--:|
-If you've not contributed to this wiki before, some guidance and help can be found on this page: [How to contribute to this wiki](http://www.reddit.com/r/3DPrinting/wiki/HowToContribute).|
-
-*****
 On this page you will find links to places that host models, print parts, make models, or offer other services that are complementary/peripheral to 3D Printing. 
 
 
-##Model Hosts
+## Model Hosts
 
 Because of issues in the past concerning user rights, repositories potentially filing patents on user content and various other concerns many members of the community will recommend both posting and searching for 3D models in locations curated by the community.
 
@@ -30,7 +23,7 @@ Because of issues in the past concerning user rights, repositories potentially f
 |[PrusaPrinters](https://www.prusaprinters.org/)|models and gcode for download. Please note downloading gcode might seem like a quick fix, but is [extremely dangerous](https://www.youtube.com/watch?v=RKdsp2vrmag). It's highly recommended that you don't do it, but if you do it would be worthwhile running it through a checker such as [Gcode Checker](https://www.reddit.com/r/3Dprinting/comments/dkmsdu/i_created_a_program_that_checks_gcode_marlin_for/)|
 |[Autodesk Online Gallery](https://gallery.autodesk.com/)|Various 3D content such as technical/functional models, panoramas and virtual reality content. Can be useful for learning modelling techniques if the source files are available.|
 
-##Print Services
+## Print Services
 |Site|Info|Type of Operation|Country/ies Serviced|
 :--|:--|:--|:--|
 |[/r/3dprintmything](https://www.reddit.com/r/3Dprintmything/)|Subreddit for finding a person to print your parts. Also keeps a [list of reddit users](https://docs.google.com/spreadsheets/d/1FtwGUGyPRPvQ1yR0SLWi9XxDEKPjot3C8M-1Ra4rj0w/edit#gid=337255280) who will print objects for you|Crowd-Sourcing|Global|
@@ -52,7 +45,7 @@ Because of issues in the past concerning user rights, repositories potentially f
 
 
 
-##Design Services
+## Design Services
 
 |Site|Info|Type of Operation|
 :--|:--|:--|
@@ -64,7 +57,7 @@ Because of issues in the past concerning user rights, repositories potentially f
 
 
 
-##Peripheral/ Other/ Complementary Services
+## Peripheral/ Other/ Complementary Services
 
 |Name of Service (Company Name)|Hyperlink to Website|Site|Info|
 :--|:--|:--|:--|
