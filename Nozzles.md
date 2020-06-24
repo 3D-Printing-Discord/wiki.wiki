@@ -3,7 +3,7 @@ The nozzle is the part of a 3D printer ([FDM](https://github.com/3DprinterDiscor
 
 # Bore size
 
-Also reffered to as an an "Orifice", the bore of a nozzle is a tiny, often sub millimetre hole that allows plastic to exit the hotend assembly. Large bore sizes mean larger, thicker print lines, smaller ones mean smaller thinner lines. There are a wide variety of nozzle bore diameters available, however the most common size is 0.4mm.
+Also referred to as an an "Orifice", the bore of a nozzle is a tiny, often sub millimetre hole that allows plastic to exit the hotend assembly. Large bore sizes mean larger, thicker print lines, smaller ones mean smaller thinner lines. There are a wide variety of nozzle bore diameters available, however the most common size is 0.4mm.
 
 The maximum layer height reliably achievable is affected by the nozzles bore diameter (along with other factors, see Volumetric Flow). It is advisable to keep your layer height below 80% of your bore diameter.
 
