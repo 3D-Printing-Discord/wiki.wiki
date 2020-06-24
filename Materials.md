@@ -1,16 +1,16 @@
 Materials Intro Needed
 
-| Table of Contents  |
-| ------------- |
-| [Materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials#materials) |
-| > [Filaments](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filaments)  | 
-| > > [FFF/FDM](https://github.com/3DprinterDiscord/wiki/wiki/Materials#ffffdm)|
-| > > > [Filament Colours](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filament-colours)|
-| > > [SLS](https://github.com/3DprinterDiscord/wiki/wiki/Materials#sls) |
-| > [Other Exotic Materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials#other-exotic-materials)|
-| > [Safety](https://github.com/3DprinterDiscord/wiki/wiki/Materials#safety) |
-| > > [Filament Safety](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filament-safety) |
-| > [Filament Care](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filament-care) |
+ ****Table of Contents****
+
+[Materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials#materials) 
+* [Filaments](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filaments)  
+  * [FFF/FDM](https://github.com/3DprinterDiscord/wiki/wiki/Materials#ffffdm)
+    * [Filament Colours](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filament-colours)
+  * [SLS](https://github.com/3DprinterDiscord/wiki/wiki/Materials#sls) 
+* [Other Exotic Materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials#other-exotic-materials)
+* [Safety](https://github.com/3DprinterDiscord/wiki/wiki/Materials#safety) 
+  * [Filament Safety](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filament-safety) 
+* [Filament Care](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filament-care) 
 
 *****
  
