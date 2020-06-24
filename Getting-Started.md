@@ -47,9 +47,9 @@ If you're totally new to printing, the best place to ask for help when deciding 
  
 Generally personal printers come in two main categories;  
 
-1. FDM (FFM) printers are best suited to larger objects and functional parts and work a bit like a like a hot glue gun that moves around, extruding plastic filament and building up an object layer by layer.
+1. [FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff) (sometimes called FDM) printers are best suited to larger objects and functional parts and work a like a like a hot glue gun that moves around, [extruding](https://github.com/3DprinterDiscord/wiki/wiki/Extruders) plastic [filament](https://github.com/3DprinterDiscord/wiki/wiki/Filaments) and building up an object layer by layer.
 
-2. DLP (Layer Masking) printers are best suited to extremely detailed prints, and use light to cure resin in layers, masking it with an LCD screen. 
+2. [DLP](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#dlp) (Layer Masking) printers are best suited to extremely detailed prints, and use light to cure resin in layers, masking it with an LCD screen. 
 
 There are, however, many other types of 3D printing technologies, which are [explained here](https://github.com/3DprinterDiscord/wiki/wiki/Motion-Systems).
 
@@ -84,7 +84,7 @@ When selecting a model you need to ensure they are manifold, here's an [explanat
 
 ## Material Choices 
 
-When you are just starting out with FDM 3D printing PLA is the recommended choice. It's very easy to work, relatively strong, with and comes without many of the safety concerns of other materials. A deeper discussion of materials can be found [here](https://github.com/3DprinterDiscord/wiki/wiki/Materials).
+When you are just starting out with FFF 3D printing PLA is the recommended choice. It's very easy to work, relatively strong, with and comes without many of the safety concerns of other materials. A deeper discussion of materials can be found [here](https://github.com/3DprinterDiscord/wiki/wiki/Materials).
 
 If you are starting on a resin printer, check out our [Resin Info](https://github.com/3DprinterDiscord/wiki/wiki/Resin) page. 
 
