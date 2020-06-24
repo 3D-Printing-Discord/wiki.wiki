@@ -1,4 +1,4 @@
-#Materials
+# Materials
 
 This page is incomplete. You can help by expanding upon it.|
 :--:|
@@ -7,7 +7,7 @@ If you've not contributed to this wiki before, some guidance and help can be fou
 *****
  
  
-##Filaments
+## Filaments
 
  We have a filament chart [here](https://www.reddit.com/r/3Dprinting/wiki/filamentchart)
 
@@ -66,7 +66,7 @@ There are a few places that compare filaments based on their colour:
 SLS granules are used in a wide variety of materials from stainless steel to plastics to silica sand to gypsum. The Irish company Mcor has an SLS-like machine based on shredded paper fiber. Some of these printers can lay down colored materials based on the desired surface coloring patterns described in the model. If you're buying a printer, you're almost definitely buying an FFF printer. SLS printers cost thousands of dollars, compared to FFF printers $400-$2500 range.
 
 
-##Other Exotic Materials 
+## Other Exotic Materials 
  
 * Ceramic 
 * Resin 
@@ -79,7 +79,7 @@ SLS granules are used in a wide variety of materials from stainless steel to pla
 
 [Chemical Resistance Chart](https://www.plasticsintl.com/chemical-resistance-chart)
 
-##Safety 
+## Safety 
  
 ### Filament Safety
  
