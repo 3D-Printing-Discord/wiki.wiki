@@ -22,13 +22,13 @@ Materials Intro Needed
 
 [Filament map](https://filamentmap.ion.nu/)
  
-### [FFF/FDM](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff)
+### FFF/FDM
  
 * [Ultimaker Guide to Materials](https://ultimaker.com/en/resources/50296-which-material-should-i-use)
 
 * [PETG](https://letsprint3d.net/2017/08/08/how-to-print-petg)
  
-Many types of plastics are available for printing with FFF/FDM machines. The most popular and affordable (&lt;$25/kg) are PLA, ABS, and PET-G.
+Many types of plastics are available for printing with [FFF/FDM](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff) machines. The most popular and affordable (&lt;$25/kg) are PLA, ABS, and PET-G.
  
 * **PLA** (Polylactic Acid) is a bioplastic which is supposedly able to decompose in industrial composters, which makes it somewhat more environmentally friendly than others. It is known as a very easy plastic to print as it has one of the lowest levels of "thermal shrink", causing it to have less warping and curling as it cools down. It can even be printed without a heated bed. Strength-wise it does well, especially if it [is annealed](https://www.youtube.com/watch?v=CZX8eHC7fws). It is very rigid and its typical failure mode is relatively sudden breaking. PLA is also not very temperature-tolerant in its unannealed state and as such is unsuitable for prints which may be exposed to the hot interior of a car in summer, for example.
  
@@ -71,9 +71,9 @@ There are a few places that compare filaments based on their colour:
 * [Filament Colour Library](https://filamentcolors.xyz/library/)
 * [GreyBeard3D](http://greybeard3d.com/)
  
-## [SLS](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing/_edit#sls)
+## SLS
  
-SLS granules are used in a wide variety of materials from stainless steel to plastics to silica sand to gypsum. The Irish company Mcor has an SLS-like machine based on shredded paper fiber. Some of these printers can lay down colored materials based on the desired surface coloring patterns described in the model. If you're buying a printer, you're almost definitely buying an FFF printer. SLS printers cost thousands of dollars, compared to FFF printers $400-$2500 range.
+[SLS](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing/_edit#sls) granules are used in a wide variety of materials from stainless steel to plastics to silica sand to gypsum. The Irish company Mcor has an SLS-like machine based on shredded paper fiber. Some of these printers can lay down colored materials based on the desired surface coloring patterns described in the model. If you're buying a printer, you're almost definitely buying an FFF printer. SLS printers cost thousands of dollars, compared to FFF printers $400-$2500 range.
 
 
 ## Other Exotic Materials 
