@@ -16,7 +16,7 @@ Extruders that have the drive gear directly attached to motor shaft are known as
 
 ## Adjustable Tension
 
-Some extruders allow you to increase and decrease the amount of tension that is exerted on the filament. Being able to adjust this is useful for flexible filaments, as too high tension will crush or squish the the material. Flexible materials aside, it is useful to have for standard filaments, as sometimes an extruder with pre set tension is not satisfactory.
+Some extruders allow you to increase and decrease the amount of tension that is exerted on the filament. Being able to adjust this is useful for flexible filaments, as too high tension will crush or squish the the material. Flexible [materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials#materials) aside, it is useful to have for standard filaments, as sometimes an extruder with pre set tension is not satisfactory.
 
 ## Filament Paths
 
