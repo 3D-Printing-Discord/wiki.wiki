@@ -2,30 +2,30 @@ An intro is needed.
 
 ## Food Safety
 
-3d prints aren't food safe (even if the materials used to make them are), this is due to the layering process these machines use. It makes thousands of tiny grooves, which are [just perfect for growing mould in](https://www.reddit.com/r/3dprinting/comments/bogjhp/_/).
+3d prints aren't food safe (even if the [materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials) used to make them are), this is due to the layering process these machines use. It makes thousands of tiny grooves, which are [just perfect for growing mould in](https://www.reddit.com/r/3dprinting/comments/bogjhp/_/).
 
 
 There's an awful lot of science that goes into making an item food safe.  [Here](https://www.reddit.com/r/3Dprinting/comments/9ue5ew/dyeing_sla_clear_resin_enhanced_the_aesthetic/e93pv00/)'s an expert discussing the issue.
 
 Food safety is tricky. You're not getting anything FDA approved off of a 3D printer.
-Actual safety is a bit trickier. Keep in mind that anything on this wiki is conjecture and that the editors are by no means experts on the matter.
+Actual safety is a bit trickier. Keep in mind that anything on this page is conjecture and that the editors are by no means experts on the matter.
 
-ABS plastic is generally food safe, but there are lots of additives to it that aren't. There's no real way to verify that any given filament manufacturer hasn't added something dangerous, but the worst you're probably going to get would be similarly dangerous to BPA or a mild carcinogen. If you purchase from a good supplies, odds are pretty good it's pure ABS.
+[ABS](https://github.com/3DprinterDiscord/wiki/wiki/Materials#ffffdm) plastic is generally food safe, but there are lots of additives to it that aren't. There's no real way to verify that any given filament manufacturer hasn't added something dangerous, but the worst you're probably going to get would be similarly dangerous to BPA or a mild carcinogen. If you purchase from a good supplies, odds are pretty good it's pure ABS.
 
-PLA is generally food safe and much less likely to have weird additives. Sadly you can't use acetone vapour smoothing, and it's thus less tenable.
+[PLA](https://github.com/3DprinterDiscord/wiki/wiki/Materials#ffffdm) is generally food safe and much less likely to have weird additives. Sadly you can't use acetone vapour smoothing, and it's thus less tenable.
 
-The problem is that hobbyist (FFF) 3D printers create a rough semi-porous surface. Bacteria can live in those holes. If you're using an FFF printer you need to run it through an acetone vapour chamber to seal up those holes. This presumably would result in a more appropriate surface finish, but rigorous testing on this has not been performed. If nothing else, the parts could be washed more easily after this treatment.
+The problem is that hobbyist ([FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff)) 3D printers create a rough semi-porous surface. Bacteria can live in those holes. If you're using an FFF printer you need to run it through an acetone vapour chamber to seal up those holes. This presumably would result in a more appropriate surface finish, but rigorous testing on this has not been performed. If nothing else, the parts could be washed more easily after this treatment.
 
-As for services like Shapeways or i.materialise, they mostly use SLS based printers. They don't tell you what their plastic actually is, and it's unknown how safe their surface finish is.
+As for [services](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services) like Shapeways or i.materialise, they mostly use SLS based printers. They don't tell you what their plastic actually is, and it's unknown how safe their surface finish is.
 Shapeways offers glazed ceramics that they say is food safe.
 
-PET/PETG is another good option if you are looking for a safe material, keep in mind though that you will still want to seal this after you print it to avoid bacteria growth.
+[PET/PETG](https://github.com/3DprinterDiscord/wiki/wiki/Materials#ffffdm) is another good option if you are looking for a safe material, keep in mind though that you will still want to seal this after you print it to avoid bacteria growth.
 
 
 
 ## Transparent Parts
 
-The easiest way to print transparent parts is with [resin printing](http://www.reddit.com/r/3DPrinting/wiki/ResinPrinting), however it's also [achievable with FDM](http://fenneclabs.net/index.php/2018/12/09/3d-printing-transparent-parts-using-fdm-fff-printer/)
+The easiest way to print transparent parts is with [resin printing](https://github.com/3DprinterDiscord/wiki/wiki/Resin), however it's also [achievable with FFF](http://fenneclabs.net/index.php/2018/12/09/3d-printing-transparent-parts-using-fdm-fff-printer/)
 
 ## Fabric Printing 
 
@@ -33,7 +33,7 @@ A guide to incorporating fabric into your prints can be found [here](https://let
 
 ## Non Planar Printing 
 Layer stepping can be smoothed using [this technique(https://www.reddit.com/r/3Dprinting/comments/czephq/has_anyone_tried_nonplanar_printing/)
-Also see [Non Planar Printing](https://github.com/3DprinterDiscord/wiki/wiki/Non-Planar-Printing)
+Also see the [Non Planar Printing](https://github.com/3DprinterDiscord/wiki/wiki/Non-Planar-Printing) page on this wiki.
 
 ## Reducing support material
 Can be done by altering the model to contain a [thin bridge](https://www.reddit.com/r/3Dprinting/comments/cxqjhu/very_useful_printing_technique_i_came_across_on/)
