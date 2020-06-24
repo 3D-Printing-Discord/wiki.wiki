@@ -4,7 +4,7 @@
 
 ## Simple/Ungeared Extruders
 
-An example of a simpler extruder is a single drive gear extruder, such as the one used on Creality machines. The tension on the filament is also not adjustable. The spring pushes out the idler arm (printed part in the image), which in turn pushes the bearing against the filament and provides tension to keep the filament against the drive gear. When the drive gear turns it pushes the filament through either the bowden tube or the hotend depending on whether a direct extruder configuration is being used.
+An example of a simpler extruder is a single drive gear extruder, such as the one used on Creality machines. The tension on the filament is also not adjustable. The spring pushes out the idler arm, which in turn pushes the bearing against the filament and provides tension to keep the filament against the drive gear. When the drive gear turns it pushes the filament through either the bowden tube or the hotend depending on whether a direct extruder configuration is being used.
 
 ## Dual Drive
 
