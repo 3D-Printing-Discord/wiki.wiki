@@ -1,6 +1,6 @@
 This wiki page aims to provide a resource for new users of the Ender 3.
 
-## ASSEMBLY
+## Assembly
 **Be aware** this is one of the cheapest printers on the market right now and comes with typical budget printer complications, like [hard keeping bed level](https://www.reddit.com/r/3Dprinting/comments/9ehw8m/having_a_hard_time_getting_and_keeping_bed_level/), [misplaced nozzle](https://www.reddit.com/r/ender3/comments/9f2tip/received_my_ender_3_today_upon_inspecting_the/) or [issues with tempsensor](https://www.reddit.com/r/3Dprinting/comments/8tdjjh/ender_3_max_temp_error_help_please/). On late 2018 it has been reported about heat related issues with XT60 connectors on the ender 3 and pro version. [More about XT60](https://youtu.be/4yDp9frWkcg?t=110)
 
 It's always a good thing to have some similar experience before buying and know **how to read** a new user guide before posting a ton of questions. Search for answers and come to your **own** conclusion before asking is really a great way to achieve success..
@@ -11,7 +11,7 @@ It's always a good thing to have some similar experience before buying and know 
 * [Building video](https://www.youtube.com/watch?v=HGWiatfAHNI)
 
 
-## LEVELING
+## Leveling
 
 For Ender 2 but should work the same with ender 3: [https://www.thingiverse.com/thing:2874536](https://www.thingiverse.com/thing:2874536)
 
@@ -20,7 +20,7 @@ and also check [this](https://www.reddit.com/r/3Dprinting/wiki/newguideender3#wi
 
 Updated step by step bed leveling guide for BL Touch (https://www.thingiverse.com/thing:3564695)
 
-## FIRMWARE/FLASH
+## Firmware/Flash
 
 videoguide about flash/firmware: [https://www.youtube.com/watch?v=fIl5X2ffdyo](https://www.youtube.com/watch?v=fIl5X2ffdyo)
 
@@ -30,45 +30,45 @@ textbased flashguide: [here](https://letsprint3d.net/2018/07/22/guide-how-to-fla
 
 /u/fabiustus provided a [youtube video](https://www.youtube.com/watch?v=hbX8Qu-QLnI) to flash the Ender Bootloader with a Raspberry Pi. (works great)
 
-## FILAMENT
+## Filament
 
-dont try print over 240C according to this thread: [https://www.reddit.com/r/3Dprinting/comments/95rydc/ender\_3\_users/](https://www.reddit.com/r/3Dprinting/comments/95rydc/ender_3_users/)
+Don't try print over 240C according to this thread: [https://www.reddit.com/r/3Dprinting/comments/95rydc/ender\_3\_users/](https://www.reddit.com/r/3Dprinting/comments/95rydc/ender_3_users/)
 
 Filament stuck or hotend won't extrude? [check out this video](https://www.youtube.com/watch?v=-vH_spN5wyw)
 
-## PRINTING
-### ANALYZING PRINT
+## Printing
+### Analysing Print
 
 * [/u/TPJ_)](https://reddit.com/u/TPJ_) "Bookmark this and read it hourly" ([https://www.simplify3d.com/support/print-quality-troubleshooting/](https://www.simplify3d.com/support/print-quality-troubleshooting/))
-* if you are a nonreading generation, you can ask [these guys](https://www.reddit.com/r/fixmyprint) for help, they're going to want to know print speed, filament type, layer height, so they can help you find tune settings. I recommend that you should contribute something to them for their advice.
+* if you are a non-reading generation, you can ask [these guys](https://www.reddit.com/r/fixmyprint) for help, they're going to want to know print speed, filament type, layer height, so they can help you find tune settings. I recommend that you should contribute something to them for their advice.
 * If you have the perfect settings in Cura, [please share it](https://www.reddit.com/r/3Dprinting/comments/9e3ixf/share_your_cura_settings/) to [avoid this](https://www.reddit.com/r/3Dprinting/search?q=ender%203%20cura&restrict_sr=1&sort=relevance)
 
-### SETTINGS
+### Settings
 
 * sometimes the time may vary in the slicers software, 40min can be 1h [according to this](https://www.reddit.com/r/3Dprinting/comments/9bi9n6/creality_ender_3_cura_questions/)
 * [/u/Talkurt)](https://www.reddit.com/user/Talkurt) used SiePie's mini settings with 0,2nozzle, but there is a [list of settings here](https://www.3dprintedtabletop.com/resources/3d-printing-profiles/), you can check out the result [over here](https://www.reddit.com/r/3Dprinting/comments/996d75/ender_3_with_a_02_nozzle_and_siepies_mini/)
 
-### MAINTENANCE
+### Maintenance
 
 * its not wrong using acetone to clean the bed [more about it here](https://www.reddit.com/r/3Dprinting/comments/8obisp/protip_from_a_noob_dont_use_acetone_on_the_ender/)
 * check chapter building about Z carrage and also #0 and #6
 * to clean the nozzle it work ok to heat up to 200C and using a envelope to pull/push plastic to its middle and then extrude to remove.
 
-## SOME IMPORTANT MODS
+## Some Important Mods
 
 * UPGRADED COOLING FAN ([https://www.thingiverse.com/thing:2759439](https://www.thingiverse.com/thing:2759439))
 * Z-MOTOR SPACER ([https://www.thingiverse.com/thing:2925230](https://www.thingiverse.com/thing:2925230)) (also look at #1)
 * BOWDEN CLIPS ([https://www.thingiverse.com/thing:2994683](https://www.thingiverse.com/thing:2994683))
 * ANTI-SNAG ENDCAP ([https://www.thingiverse.com/thing:2940855](https://www.thingiverse.com/thing:2940855))
 
-## SOME IMPORTANT INFO
+## Some Important Information
 
 * "The hotend bowden coupler is weak and has a tendency to let the PTFE  tube slip. This can cause underextrusion because of a blob forming above  the entry to the hotend. Should be replaced with a better quality *4mm OD, 10mm thread straight through PTFE coupler" -* [/u/desrtfx](https://www.reddit.com/user/desrtfx)
    example of the issue: [video](https://g.redditmedia.com/x2MUQH8cbrmYI-HCetLAxqJFVbbmg3MDf8ilIpG1Z2Y.gif?fm=mp4&mp4-fragmented=false&s=16099641f5042522b61db34e22bb4562)
 * "Many people have reported that the X-gantry is not perpendicular to the frame. [This comment](https://www.reddit.com/r/3Dprinting/comments/8ud5o6/x_axis_not_straight/e1er9lo/) explains how to adjust this gantry and to get it perpendicular to the frame. *" -* [/u/desrtfx](https://www.reddit.com/user/desrtfx)
 *  calibration guide: "[extruder E-step and extrusion multiplier calibration](https://mattshub.com/2017/04/19/extruder-calibration/). It's the key to accurate tolerances and beautiful surfaces. " - /u/JohnEdwa 
 
-## REPLACEMENT PARTS.
+## Replacement Parts
 *This part will only show necessary replacement parts to get your printer up and running again*
 
 * ADJUSTABLE X-ENDSWITCH MOUNT: ([https://www.thingiverse.com/thing:2886996](https://www.thingiverse.com/thing:2886996))
@@ -86,7 +86,7 @@ Filament stuck or hotend won't extrude? [check out this video](https://www.youtu
 * PULLEYS AND BELTS  ([https://openbuildspartstore.com/pulleys-belts/](https://openbuildspartstore.com/pulleys-belts/))
 * STRONGER BED SPRINGS ([https://www.amazon.com/FYSETC-Motherboard-Accessories-Compression-Creality/dp/B07GXC1G2B](https://www.amazon.com/FYSETC-Motherboard-Accessories-Compression-Creality/dp/B07GXC1G2B))
 
-## SOME OTHER MODS (#2)
+## Some Other Mods (#2)
 
 * EXTENDED EXTRUDER ARM ([https://www.thingiverse.com/thing:2492903](https://www.thingiverse.com/thing:2492903))
 * EXTRUDER TOP-MOUNTING ([https://www.thingiverse.com/thing:3029012](https://www.thingiverse.com/thing:3029012))
@@ -104,13 +104,13 @@ Filament stuck or hotend won't extrude? [check out this video](https://www.youtu
 * BELT TENSIONER ([https://www.thingiverse.com/thing:2986144](https://www.thingiverse.com/thing:2986144))
 * DIRECT DRIVE ([https://www.fargo3dprinting.com/products/ender-3-direct-drive-upgrade-kit/](https://www.fargo3dprinting.com/products/ender-3-direct-drive-upgrade-kit/))
 
-## MISC MODS
+## Miscellaneous Mods
 
 * ~~MOUNTED SPOOL ROLLER ([https://www.thingiverse.com/thing:2587566](https://www.thingiverse.com/thing:2587566))~~
 * BETTER SPOOL HOLDER - FILLER ([https://www.thingiverse.com/thing:3020026](https://www.thingiverse.com/thing:3020026))
 * ABL SN04 setup ([https://www.thingiverse.com/thing:3234562](https://www.thingiverse.com/thing:3234562)) and [and more info here](https://pastebin.com/raw/1AhXLEgA)
 
-## ADVICE OTHER ADVICE
+## Other Advice
 
 \#0 [/u/Nocturnx](https://reddit.com/u/Nocturnx) recommends When building the printer, tighten the eccentric nuts underneath the bed to align the bed and prevent wobble..
 
