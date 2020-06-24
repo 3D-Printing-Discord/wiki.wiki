@@ -42,4 +42,4 @@ True "direct drive" extruders can be just as accurately referred to as "ungeared
 * Dual Drive
 * Geared Extruder (3:1)
 
-<img align="left" src="https://github.com/3DprinterDiscord/wiki/blob/master/assets/extruders/bmg/directExtruderBMG_1024.png" width="256"><img align="left" src="https://github.com/3DprinterDiscord/wiki/blob/master/assets/extruders/bmg/directExtruderBMGInternals_1024.png" width="256">
+<img align="left" src="https://github.com/3DprinterDiscord/wiki/blob/master/assets/extruders/bmg/directExtruderBMG_1024.png" height="256"><img align="left" src="https://github.com/3DprinterDiscord/wiki/blob/master/assets/extruders/bmg/directExtruderBMGInternals_1024.png" height="256">
