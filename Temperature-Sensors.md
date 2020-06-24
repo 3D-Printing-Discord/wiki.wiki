@@ -1,0 +1,1 @@
+Temp sensors info goes here
