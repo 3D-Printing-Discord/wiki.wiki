@@ -2,9 +2,9 @@
 
 According to [this](https://en.wikipedia.org/wiki/3D_printing_filament) Wikipedia Page: 
 
-3D printing filament is the thermoplastic feedstock for fused deposition modeling 3D printers. There are many types of filament available with different properties, requiring different temperatures to print. Filament is commonly available in the two standard diameters of 1.75 mm and 2.85 mm. 2.85 mm filament is sometimes erronously referred to as "3 mm", but should not be confused with the less common filament size that actually measures 3 mm in diameter.
+3D printing filament is the thermoplastic feedstock for [fused deposition modeling](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fdmfff) 3D printers. There are many types of filament available with different properties, requiring different temperatures to print. Filament is commonly available in the two standard diameters of 1.75 mm and 2.85 mm. 2.85 mm filament is sometimes erronously referred to as "3 mm", but should not be confused with the less common filament size that actually measures 3 mm in diameter.
 
-Filament size should not be confused with the nozzle size, and several different combinations of nozzle and filament sizes may be used. One of the most common nozzle sizes is 0.4 mm, while examples of other common sizes includes 0.35 mm and 0.25 mm.
+Filament size should not be confused with the [nozzle](https://github.com/3DprinterDiscord/wiki/wiki/Nozzles) size, and several different combinations of nozzle and filament sizes may be used. One of the most common nozzle sizes is 0.4 mm, while examples of other common sizes includes 0.35 mm and 0.25 mm.
 
 
 ### List of proven 3D printer filaments:
