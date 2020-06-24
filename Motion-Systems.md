@@ -1,5 +1,5 @@
 
-#Printer and Movement Styles
+# Printer and Movement Styles
 
 This page is incomplete. You can help by expanding upon it.|
 :--:|
@@ -9,11 +9,11 @@ If you've not contributed to this wiki before, some guidance and help can be fou
 
 3D printing, sometimes called Additive Manufacturing (because it adds material, as opposed to, say, milling it away) is a diverse field, spanning a broad range of technologies and capabilities. We explore the different styles, and their advantages and setbacks on this page. 
 
-##Consumer Level Machines
+## Consumer Level Machines
 
 At the consumer level machines are split into two main types, those that use plastic filament and those that use photo-polymer resin. 
 
-###Filament
+### Filament
 The filament kind are referred to as FDM/FFM (Fused Deposition Modeling/Fused Filament Fabrication -technically FDM is trademarked by Stratasys but it's the common verbiage)and work rather like a hot glue gun that moves around, extruding plastic while moving to coordinates, usually layer by layer. 
 
 Generally, these printers are better suited to functional parts, and larger objects. 
