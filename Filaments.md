@@ -1,6 +1,8 @@
+Filament is the material used in FDM printers and comes in a range of different materials, colours, and sizes. 
+
 **List of proven 3D printer filaments:**
 
-Rather see this in Google Spreadsheets? https://docs.google.com/spreadsheets/d/1RLHB9PwlyH6UT-mck1P41uPpN1xmRCnOLuhfAtZ8q0Q/edit?usp=sharing (u/starbuck93)
+Rather see this in Google Spreadsheets? https://docs.google.com/spreadsheets/d/1RLHB9PwlyH6UT-mck1P41uPpN1xmRCnOLuhfAtZ8q0Q/edit?usp=sharing 
 
 **Vendor**|**Type (Manufacturer/Distributor)**|**Geographic Location**|**Materials**|**Tolerance**|**Diameter(s)**|**Colors Available**|**Price/kg with shipping of PLA or ABS**|**Link:**|
 :--|:--|:--|:--|:--|:--|:--|:--|:--|
