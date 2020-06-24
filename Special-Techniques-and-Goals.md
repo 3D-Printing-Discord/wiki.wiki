@@ -22,18 +22,10 @@ Shapeways offers glazed ceramics that they say is food safe.
 PET/PETG is another good option if you are looking for a safe material, keep in mind though that you will still want to seal this after you print it to avoid bacteria growth.
 
 
-##CAN YOU HELP ME 3D PRINT A GUN OR OTHER WEAPON? IF NOT, CAN YOU PROVIDE ME INFORMATION ON DOING SO?
-
-No.
-
-Contact a licensed gunsmith and/or your local law enforcement. 3D printers are not good at making weaponsbut they are good at making other things. The crux of the issue regarding weapons is that the members of /r/3DPrinting are not qualified to navigate the legal maze that is international arms trade law. Also, our printers may make things a little bit differently than yours does, and the laws in our area may not be quite the same as yours. Advice that is legal for us and works safely for us could be illegal and/or dangerous for someone else, and there is no way for us to know without checking in person. As such, we recommend that you find qualified local sources of both legal and technical advice to ensure that you aren't breaking any local laws and anything you make is safe.
-
-Note that if you are in New South Wales, Australia, it is an offense to even download and possess the STL or CAD files for a 3D-printed or milled gun under Section 51F of the Firearms Act 1996 (maximum 14 years imprisonment).
 
 ##Transparent Parts
 
 The easiest way to print transparent parts is with [resin printing](http://www.reddit.com/r/3DPrinting/wiki/ResinPrinting), however it's also [achievable with FDM](http://fenneclabs.net/index.php/2018/12/09/3d-printing-transparent-parts-using-fdm-fff-printer/)
-
 
 ##Fabric Printing 
 
