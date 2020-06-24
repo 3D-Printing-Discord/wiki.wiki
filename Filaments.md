@@ -1,4 +1,4 @@
-### Filament is the material used in FDM printers and comes in a range of different materials, colours, and sizes. 
+Filament is the material used in FDM printers and comes in a range of different materials, colours, and sizes. 
 
 According to [this](https://en.wikipedia.org/wiki/3D_printing_filament) Wikipedia Page: 
 
