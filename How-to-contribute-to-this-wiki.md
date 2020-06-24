@@ -1,1 +1,1 @@
-Currently see: https://github.com/3DprinterDiscord/wiki/blob/master/README.md
+Currently see the [ReadMe](https://github.com/3DprinterDiscord/wiki/blob/master/README.md) Page: https://github.com/3DprinterDiscord/wiki/blob/master/README.md
