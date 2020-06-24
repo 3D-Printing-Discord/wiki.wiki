@@ -2,7 +2,7 @@
 
 This page is incomplete. You can help by expanding upon it.|
 :--:|
-If you've not contributed to this wiki before, some guidance and help can be found on this page: [How to contribute to this wiki](http://www.reddit.com/r/3DPrinting/wiki/HowToContribute).|
+If you've not contributed to this wiki before, some guidance and help can be found on this page: [How to contribute to this wiki](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki).|
 
 *****
 
@@ -39,32 +39,32 @@ These guides can help you identify and solve any issues you're experiencing:
 
 Full-resolution printable copy can be found [here](https://www.reddit.com/r/3dprinting/comments/cg3g6g/_/). 
 
-* **Leveling** (tramming) is by far the most common reason for prints failing. The following guides will assist you: 
- * [Infographic/Poster](https://www.reddit.com/r/3dprinting/comments/cg3g6g/_/)
- * [Visual reference](https://www.reddit.com/r/3dprinting/comments/bb60k9/_/)
- * [Video](https://www.youtube.com/watch?v=RZRY6kunAvs&feature=youtu.be)
+* **Tramming** (Levelling) is by far the most common reason for prints failing. The following guides will assist you: 
+  * [Infographic/Poster](https://www.reddit.com/r/3dprinting/comments/cg3g6g/_/)
+  * [Visual reference](https://www.reddit.com/r/3dprinting/comments/bb60k9/_/)
+  * [Video](https://www.youtube.com/watch?v=RZRY6kunAvs&feature=youtu.be)
 
 * **Clearing clogs** 
- * [Video](https://www.youtube.com/watch?v=g8uvh6kvr54&feature=youtu.be)
- * [Video](https://www.youtube.com/watch?v=c03P3UNRoFE&t=26s)
- * [Video](https://www.youtube.com/watch?v=OzRAVkXjw3I)
+  * [Video](https://www.youtube.com/watch?v=g8uvh6kvr54&feature=youtu.be)
+  * [Video](https://www.youtube.com/watch?v=c03P3UNRoFE&t=26s)
+  * [Video](https://www.youtube.com/watch?v=OzRAVkXjw3I)
 
 * **Under-extrusion** if you see this issue (described in the above image guides) check for the following: 
- * Incorrect filament diameter set in the slicer
- * Mismatched volumetric extrusion settings between printer and slicer (whether extrusions are written/read in distance (mm) or volume (mm³))
- * Printing too cold (note that optimal temperatures can vary even within brand and material)
- * Extruder hobb getting gummed up so it no longer grips the filament well
- * Incorrect tension on extruder leading to insufficient grip (can be due to a broken extruder arm)
- * Loose hobb set/grub screw (motor spins but the hobb slips)
- * Resistance on the filament, if the spool doesn't spin freely enough or something else holding the filament back
- * Coasting with too high coasting volume set in slicer
- * Partially clogged nozzle
- * E-steps needing [calibration](https://letsprint3d.net/2019/06/15/how-to-calibrate-the-extruder-steps-ender-3-5-cr-10/) (note that this can mask other causes, and most non-DIY printers (including kits) already have this correctly calibrated)
- * Stepper motor driver dying
- * Glitching stepper motor connections
- * Moisture in filament (you will likely hear popping in the hotend. maybe not technically underextrusion, but looks similar)
+  * Incorrect filament diameter set in the slicer
+  * Mismatched volumetric extrusion settings between printer and slicer (whether extrusions are written/read in distance (mm) or volume (mm³))
+  * Printing too cold (note that optimal temperatures can vary even within brand and material)
+  * Extruder hobb getting gummed up so it no longer grips the filament well
+  * Incorrect tension on extruder leading to insufficient grip (can be due to a broken extruder arm)
+  * Loose hobb set/grub screw (motor spins but the hobb slips)
+  * Resistance on the filament, if the spool doesn't spin freely enough or something else holding the filament back
+  * Coasting with too high coasting volume set in slicer
+  * Partially clogged nozzle
+  * E-steps needing [calibration](https://letsprint3d.net/2019/06/15/how-to-calibrate-the-extruder-steps-ender-3-5-cr-10/) (note that this can mask other causes, and most non-DIY printers (including kits) already have this correctly calibrated)
+  * Stepper motor driver dying
+  * Glitching stepper motor connections
+  * Moisture in filament (you will likely hear popping in the hotend. maybe not technically underextrusion, but looks similar)
 
-##Calibration
+## Calibration
 
 Once your printer is functional it's time to start calibrating! 
 
@@ -80,7 +80,7 @@ Once your printer is functional it's time to start calibrating!
 
 * Improved [Temperature Tower Script](https://www.reddit.com/r/3Dprinting/comments/cx49y8/ive_made_an_improved_temp_tower_script_for_cura/)
 
-##Seeking help
+## Seeking help
 
 If the above suggestions don't solve your issue then it's time to seek help from the community: 
 
@@ -88,20 +88,20 @@ If the above suggestions don't solve your issue then it's time to seek help from
 
 * The best places to ask for help are here on /r/3Dprinting, /r/FixMyPrint, the [3D Printers Discord](https://discord.gg/huvWHBq). When asking for help be sure to provide the following:
 
- * A highly descriptive title (even if you don't know exactly what everything is officially called, please do your best to describe the issue in plain English. This not only helps you get the help you want, but also helps the rest of the community by keeping the sub searchable, so others can benefit from the help you receive.)
+  * A highly descriptive title (even if you don't know exactly what everything is officially called, please do your best to describe the issue in plain English. This not only helps you get the help you want, but also helps the rest of the community by keeping the sub searchable, so others can benefit from the help you receive.)
 
- * [Clear photos of the issue](https://www.reddit.com/r/3dprinting/comments/fg1cw6/_/), screengrabs of the layer view in your slicer, screengrabs of the model itself.
+  * [Clear photos of the issue](https://www.reddit.com/r/3dprinting/comments/fg1cw6/_/), screengrabs of the layer view in your slicer, screengrabs of the model itself.
 
- * A description of what the machine was doing as it produced this issue. 
+  * A description of what the machine was doing as it produced this issue. 
 
- * Your basic settings such as: nozzle and bed temperature, speed, nozzle/line width and later height, the printer you're using and the material you're printing in. Or better yet, a screengrab or an export of your settings (you can upload files free without an account [here](https://www.file.io/))
+  * Your basic settings such as: nozzle and bed temperature, speed, nozzle/line width and later height, the printer you're using and the material you're printing in. Or better yet, a screengrab or an export of your settings (you can upload files free without an account [here](https://www.file.io/))
 
- * Any other information you think could be relevant such as modifications or hypotheses. 
+  * Any other information you think could be relevant such as modifications or hypotheses. 
 
 
-##Specific Printer Guides
+## Specific Printer Guides
 
-* Guide for new [Creality Ender 3](https://www.reddit.com/r/3Dprinting/wiki/newguideender3) Owners (contains advice, mods, and more)
+* Guide for new [Creality Ender 3](https://github.com/3DprinterDiscord/wiki/wiki/Creality-Ender-3-new-user's-guide) Owners (contains advice, mods, and more)
 
 * [Flashforge](https://store.flashforge.com/support-center/finder/) Resources
 
