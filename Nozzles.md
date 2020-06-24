@@ -27,6 +27,6 @@ There a few widely used nozzle standards available.
 V6, Volcano, and Supervolcano: These are a popular nozzle standard, originally designed by E3D, but now manufacturered by many others. They have M6 threads, a 7mm hex head for insertion/removal, and are directly compatible with their respective Hotend/Heater blocks.
 
 ## References
-https://all3dp.com/2/3d-printer-nozzle-size-material-what-to-know-which-to-buy/
+[All3DP Nozzle Sizes Article](https://all3dp.com/2/3d-printer-nozzle-size-material-what-to-know-which-to-buy/)
 
-https://cdn.discordapp.com/attachments/167661427862142976/705036434603507713/cheapnozzle.jpg (beware of cheap nozzles)
+[Beware of cheap nozzles](https://cdn.discordapp.com/attachments/167661427862142976/705036434603507713/cheapnozzle.jpg)
