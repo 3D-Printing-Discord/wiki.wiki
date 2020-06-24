@@ -5,7 +5,7 @@ For any other questions, [message the mods](https://www.reddit.com/message/compo
  
 *****
  
-##Editing  
+## Editing  
 To edit an existing wiki page, click the edit button on the page you want to edit. 
 The editing box supports the standard [markdown syntax](https://www.reddit.com/r/reddit.com/comments/6ewgt/reddit_markdown_primer_or_how_do_you_do_all_that/c03nik6/) used for commenting, so bolding, headings, lists, tables and so on can be used, just as they can be used in regular reddit comments. 
 Once you click Save, your edits will be committed.
@@ -13,8 +13,8 @@ Once you click Save, your edits will be committed.
  
 *****
  
-##Formatting  
-###New Lines  & Paragraphs
+## Formatting  
+### New Lines  & Paragraphs
 You can add new lines by ending a line of text with two spaces, and starting a new line.
 
 You can add a new paragraph by hitting enter twice, so there's a blank line between each block of text (hitting enter once does nothing, the text will appear on the same line as the previous sentence).  The difference is subtle:
@@ -25,14 +25,14 @@ You can add a new paragraph by hitting enter twice, so there's a blank line betw
 >Paragraph 2, Line 1  
 >Paragraph 2, Line 2
  
-###Links  
+### Links  
 Add in-text hyperlinks in the following format:  
 >The world's largest encyclopaedia is \[Wikipedia](http://en.wikipedia.org).
  
 Which appears as:  
 >The world's largest encyclopaedia is [Wikipedia](http://en.wikipedia.org).
  
-###Headers  
+### Headers  
 Headers are donated by # symbols at the start of the line. The number of # symbols donates the header level: 
 
 Code:  
@@ -111,7 +111,7 @@ After adding it, link to it on the wiki [homepage](https://www.reddit.com/r/3Dpr
 
 *****
  
-##Adding Images  
+## Adding Images  
 Images can be embedded in paged, but requires a moderator to upload them to the stylesheet of the sub. If you would like to add an image to a page, add it as a link and message the mods.
 
 Mods, remember to remove any EXIF data to protect your privacy and use following format for names:
