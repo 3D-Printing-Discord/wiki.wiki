@@ -15,9 +15,12 @@ The Heatbreak is a thin tube of metal, usually steel or titanium, which connects
 The heater block is metal part that connects the Heatbreak and Nozzle. It also serves as a mounting point for the Heater Cartridge and Thermistor. This is where the filament is melted down. 
 
 ## Heater Cartridge
+The Heater Cartridge, or Heating Element is the part that creates the heat needed to melt down the plastic filament.
 
-## Thermistor
+## Temperature Sensor
+The temperature sensor is used to measure the current temperature of the Heater Cartridge. This is usually a Thermistor, but other sensors may be used, such as Thermocouples.
 
 # Nozzle
+The nozzle has a small bore, and allows the molten plastic to exit the hotend.
 
 [Nozzles](https://github.com/3DprinterDiscord/wiki/wiki/Nozzles)
