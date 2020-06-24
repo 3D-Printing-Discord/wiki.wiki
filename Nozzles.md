@@ -19,6 +19,12 @@ While inferior at heat conduction to brass, Hardened Steel nozzles are far less 
 
 Not all nozzles are guaranteed to fit all hotends. Thread diameters and thread length should be considered when purchasing one.
  
+## Standards
+
+There a few widely used nozzle standards available.
+
+V6, Volcano, and Supervolcano: These are a popular nozzle standard, originally designed by E3D, but now manufacturered by many others. They have M6 threads, and are directly compatible with their respective Hotend/Heater blocks.
+
 ## References
 https://all3dp.com/2/3d-printer-nozzle-size-material-what-to-know-which-to-buy/
 
