@@ -4,9 +4,9 @@ Note: this page ties in with the [materials](https://github.com/3DprinterDiscord
 
 ****3D printing is a method of additive manufacturing. There are multiple types of 3D printers which use different manufacturing processes, a few of which will be explained here:****
 
-## FDM/FFF
+## FFF
 
-Fused Deposition Modelling (FDM) or Fused Filament Fabrication (FFF) is the most common type of 3D printing technology. It involves melting a solid string, called filament, of plastic by pushing it through a hotend with a nozzle. The toolhead (thus the nozzle) is continuously moved around, laying down the melted plastic in layers where they are quickly cooled and solidified. These layers are built up to form a 3-Dimensional object.
+Fused Filament Fabrication (FFF), also called Fused Deposition Modelling (FDM) is the most common type of 3D printing technology. It involves melting a solid string, called filament, of plastic by pushing it through a hotend with a nozzle. The toolhead (thus the nozzle) is continuously moved around, laying down the melted plastic in layers where they are quickly cooled and solidified. These layers are built up to form a 3-Dimensional object.
 
 ## SLA
 
