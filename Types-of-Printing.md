@@ -1,6 +1,6 @@
-# Types of Printing
-
 Note: this page ties in with the [materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials) page here.
+
+# Types of Printing
 
 ****3D printing is a method of additive manufacturing. There are multiple types of 3D printers which use different manufacturing processes, a few of which will be explained here:****
 
