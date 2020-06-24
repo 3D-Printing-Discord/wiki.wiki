@@ -10,14 +10,62 @@
 [Home](https://github.com/3DprinterDiscord/wiki/wiki/Home/)
 * [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z)
 * [Sections](https://github.com/3DprinterDiscord/wiki/wiki#sections)
-  * [Hotends](https://github.com/3DprinterDiscord/wiki/wiki#hotends)
-
+  
 *****
 # Sections
-## Hotends
 
+## Wiki
+* [How to contribute to this wiki](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki)
+
+## Hardware
+
+### Motion Systems and Printing Methods
+
+* [Hardware and Upgrades](https://github.com/3DprinterDiscord/wiki/wiki/Hardware-and-Upgrades)
+* [Materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials)
+  * [Filaments](https://github.com/3DprinterDiscord/wiki/wiki/Filaments)
+  * [Resin](https://github.com/3DprinterDiscord/wiki/wiki/Resin)
+* [Motion Systems](https://github.com/3DprinterDiscord/wiki/wiki/Motion-Systems)
+  * Belts
+  * Pulleys
+* [Types of Printing](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing)
+
+### Extrusion Systems
+* [Extruders](https://github.com/3DprinterDiscord/wiki/wiki/Extruders)
 * [Hotends](https://github.com/3DprinterDiscord/wiki/wiki/Hotends)
+  * [Heatbreak](https://github.com/3DprinterDiscord/wiki/wiki/Heatbreak)
+  * [Heater Blocks](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Blocks)
+  * [Heater Cartridges](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Cartridges)
+  * [Heatsink](https://github.com/3DprinterDiscord/wiki/wiki/Heatsink)
+  * [Nozzles](https://github.com/3DprinterDiscord/wiki/wiki/Nozzles)
+  * [PTFE Temperatures](https://github.com/3DprinterDiscord/wiki/wiki/PTFE-Temperatures)
+  * [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
+* [Bowden Tubing](https://github.com/3DprinterDiscord/wiki/wiki/Bowden-Tubing)
 
+### Electronics
+
+## Software
+* [Making Models for 3D Printing](https://github.com/3DprinterDiscord/wiki/wiki/Making-Models-for-3D-Printing)
+* [Non Planar Printing](https://github.com/3DprinterDiscord/wiki/wiki/Non-Planar-Printing)
+* [Slicers](https://github.com/3DprinterDiscord/wiki/wiki/Slicers)
+
+## Firmware
+* [Firmware](https://github.com/3DprinterDiscord/wiki/wiki/Firmware)
+  * Marlin
+  * Klipper
+* [G Code](https://github.com/3DprinterDiscord/wiki/wiki/G-Code)
+
+
+## Guides
+* [Creality Ender 3 new user's guide](https://github.com/3DprinterDiscord/wiki/wiki/Creality-Ender-3-new-user's-guide)
+* [Getting Started](https://github.com/3DprinterDiscord/wiki/wiki/Getting-Started)
+* [Post Processing](https://github.com/3DprinterDiscord/wiki/wiki/Post-Processing)
+* [Printer Setup](https://github.com/3DprinterDiscord/wiki/wiki/Printer-Setup)
+* [Printers](https://github.com/3DprinterDiscord/wiki/wiki/Printers)
+* [Printing, Model Hosting and Design Services](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services)
+* [Safety](https://github.com/3DprinterDiscord/wiki/wiki/Safety)
+* [Special Techniques and Goals](https://github.com/3DprinterDiscord/wiki/wiki/Special-Techniques-and-Goals)
+* [Troubleshooting and Calibration](https://github.com/3DprinterDiscord/wiki/wiki/Troubleshooting-and-Calibration)
 
 # Index (A-Z)
 
