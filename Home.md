@@ -20,7 +20,8 @@ We also recommend joining our discord server if you haven't already!
     * [Motion Systems and Printing Methods](https://github.com/3DprinterDiscord/wiki/wiki#motion-systems-and-printing-methods)
     * [Extrusion Systems](https://github.com/3DprinterDiscord/wiki/wiki#extrusion-systems)
     * [Electronics](https://github.com/3DprinterDiscord/wiki/wiki#electronics)
-  * [Software and Firmware](https://github.com/3DprinterDiscord/wiki/wiki#firmware-and-software)
+  * [Software](https://github.com/3DprinterDiscord/wiki/wiki#software)
+  * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki#firmware)
 * [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z)
 * [Current Number of Wiki Pages](https://github.com/3DprinterDiscord/wiki/wiki#current-number-of-pages-on-wiki)
 *****
@@ -68,14 +69,16 @@ We also recommend joining our discord server if you haven't already!
 ### Electronics
 * Mainboards
 
-## Firmware and Software
+## Software
+* [Making Models for 3D Printing](https://github.com/3DprinterDiscord/wiki/wiki/Making-Models-for-3D-Printing)
+* [Non Planar Printing](https://github.com/3DprinterDiscord/wiki/wiki/Non-Planar-Printing)
+* [Slicers](https://github.com/3DprinterDiscord/wiki/wiki/Slicers)
+
+## Firmware
 * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki/Firmware)
   * Marlin
   * Klipper
 * [G Code](https://github.com/3DprinterDiscord/wiki/wiki/G-Code)
-* [Making Models for 3D Printing](https://github.com/3DprinterDiscord/wiki/wiki/Making-Models-for-3D-Printing)
-* [Non Planar Printing](https://github.com/3DprinterDiscord/wiki/wiki/Non-Planar-Printing)
-* [Slicers](https://github.com/3DprinterDiscord/wiki/wiki/Slicers)
 
 
 # Index (A-Z)
