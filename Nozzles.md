@@ -13,6 +13,10 @@ Nozzles are made from many different materials to suit a wide range of applicati
 
 The most common material is brass. It conducts heat fairly well, and brass nozzles are usually cost effective. However brass is one of the less durable materials, and can be damaged easily by abrasive materials.
 
+# Compatibility
+
+Not all nozzles are guaranteed to fit all hotends. Thread diameters and thread length should be considered when purchasing one.
+
 While inferior at heat conduction to brass, Hardened Steel nozzles are far less subject to wear than brass nozzles. They are suitable for use with abrasive material.
  
 ## References
