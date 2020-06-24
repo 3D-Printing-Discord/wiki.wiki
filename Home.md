@@ -20,7 +20,7 @@ We also recommend joining our discord server if you haven't already!
     * [Motion Systems and Printing Methods](https://github.com/3DprinterDiscord/wiki/wiki#motion-systems-and-printing-methods)
     * [Extrusion Systems](https://github.com/3DprinterDiscord/wiki/wiki#extrusion-systems)
     * [Electronics](https://github.com/3DprinterDiscord/wiki/wiki#electronics)
-  * [Software and Firmware](https://github.com/3DprinterDiscord/wiki/wiki#software-and-firmware)
+  * [Software and Firmware](https://github.com/3DprinterDiscord/wiki/wiki#firmware-and-software)
 * [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z)
 * [Current Number of Wiki Pages](https://github.com/3DprinterDiscord/wiki/wiki#current-number-of-pages-on-wiki)
 *****
@@ -68,7 +68,7 @@ We also recommend joining our discord server if you haven't already!
 ### Electronics
 * Mainboards
 
-## Software and Firmware
+## Firmware and Software
 * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki/Firmware)
   * Marlin
   * Klipper
