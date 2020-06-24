@@ -155,7 +155,7 @@ This [visual reference](https://www.reddit.com/r/3dprinting/comments/bb60k9/_/),
 
 * This [video](https://www.youtube.com/watch?v=Y8WlB8wUHuU&feature=youtu.be) is a great overview on how to seek help with prints. 
 
-* The best places to ask for help are here on /r/3Dprinting, /r/FixMyPrint, the [3D Printers Discord](https://discord.gg/huvWHBq). When asking for help be sure to provide the following:
+* The best places to ask for help are here on the [3D Printers Discord](https://discord.gg/huvWHBq), /r/3Dprinting, /r/FixMyPrint. When asking for help be sure to provide the following:
 
  * A highly descriptive title (even if you don't know exactly what everything is officially called, please do your best to describe the issue in plain English. This not only helps you get the help you want, but also helps the rest of the community by keeping the sub searchable, so others can benefit from the help you receive.)
 
