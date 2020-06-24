@@ -38,7 +38,7 @@ True "direct drive" extruders can be just as accurately referred to as "ungeared
 ## Specific Examples
 
 ### Bondtech BMG
-![](https://github.com/3DprinterDiscord/wiki/blob/master/assets/extruders/directExtruderBMG_normal.png)
 * Direct Extruder
 * Dual Drive
 * Geared Extruder (3:1)
+![](https://github.com/3DprinterDiscord/wiki/blob/master/assets/extruders/directExtruderBMG_normal.png){:height="512px" width="512px"}
