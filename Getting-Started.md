@@ -2,7 +2,7 @@
 
 If you're new around here, welcome! We thought we'd put a few links together to springboard your foray into the fabulous (and sometimes frustrating!) world of 3D printing. :)|
 :--:|
-If you are contributing to this wiki please keep this page incredibly concise and extremely high level, keep further detail for the  [Detailed Info](http://www.reddit.com/r/3DPrinting/wiki/index) pages.|
+If you are contributing to this wiki please keep this page incredibly concise and extremely high level.
 
 
 *****
@@ -12,7 +12,7 @@ If you are contributing to this wiki please keep this page incredibly concise an
 
 In the home, printers can be a marvelous tool for solving practical household problems for example by repairing items, or creating new items that are fully customised for their position or use case. They also can be used for fun, and are popular for making tabletop gaming minis, and toys. 
 
-For inspiration browse the [top posts](https://www.reddit.com/r/3Dprinting/top/?sort=top&t=month) of this subreddit.
+For inspiration you can browse [#showcase-gallery](https://discord.gg/kse9EVt)in the 3DPrinters Discord Server.
 
 ***** 
 
