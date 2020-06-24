@@ -1,5 +1,3 @@
-# Materials
-
 Materials Intro Needed
 
 *****
