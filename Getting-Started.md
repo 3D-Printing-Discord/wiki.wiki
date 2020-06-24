@@ -89,9 +89,9 @@ When selecting a model you need to ensure they are manifold, here's an [explanat
 
 ## Material Choices 
 
-When you are just starting out with FDM 3D printing PLA is the recommended choice. It's very easy to work, relatively strong, with and comes without many of the safety concerns of other materials. A deeper discussion of materials can be found [here](http://www.reddit.com/r/3DPrinting/wiki/Materials).
+When you are just starting out with FDM 3D printing PLA is the recommended choice. It's very easy to work, relatively strong, with and comes without many of the safety concerns of other materials. A deeper discussion of materials can be found [here](https://github.com/3DprinterDiscord/wiki/wiki/Materials).
 
-If you are starting on a resin printer, check out our [Resin Info](http://www.reddit.com/r/3DPrinting/wiki/ResinInfo) page. 
+If you are starting on a resin printer, check out our [Resin Info](https://github.com/3DprinterDiscord/wiki/wiki/Resin) page. 
 
 ***** 
 
@@ -189,7 +189,7 @@ Can't find what you want online? Why not design and make it? Model-making softwa
 Full-resolution, printable copy [here](https://www.reddit.com/r/3Dprinting/comments/d8n88x/made_another_infographic_for_3d_printing_this_one/)
 
 
-These are just the top picks, model making is discussed in more depth on the [Making Models](http://www.reddit.com/r/3DPrinting/wiki/MakingModels) page
+These are just the top picks, model making is discussed in more depth on the [Making Models](https://github.com/3DprinterDiscord/wiki/wiki/Making-Models) page
 
 *****
 
