@@ -2,14 +2,14 @@
 
 This page is incomplete. You can help by expanding upon it.|
 :--:|
-If you've not contributed to this wiki before, some guidance and help can be found on this page: [How to contribute to this wiki](http://www.reddit.com/r/3DPrinting/wiki/HowToContribute).|
+If you've not contributed to this wiki before, some guidance and help can be found on this page: [How to contribute to this wiki](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki).|
  
 *****
  
  
 ## Filaments
 
- We have a filament chart [here](https://www.reddit.com/r/3Dprinting/wiki/filamentchart)
+ We have a filament chart [here](https://github.com/3DprinterDiscord/wiki/wiki/Filaments)
 
 [Filament map](https://filamentmap.ion.nu/)
  
