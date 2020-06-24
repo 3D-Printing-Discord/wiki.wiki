@@ -6,7 +6,7 @@ Polymer fume fever, or colloquially "Teflon flu", is a condition caused by overe
 
 **Summary** - do not heat your PTFE above 230°C for long periods of time, and never above 260°C.
 
-### Note on Birds
+### Birds and PTFE Temperatures
 
 Birds have more efficient metabolisms than we do. Like many other living creatures, they rely on breathing to live. This means they're also a lot more sensitive to airborne pollutants, and is why canaries were used in coal mines as an early-detection system for leaking coal seam gas. The advanced respiratory metabolism of birds make them particularly sensitive to polymer fumes, which leaves them at high risk of death in environments where such fumes are prevalent. If you have both printers and birds you should take precautions to make sure that the printers are in a separate location to the birds, that the pyrolysation temperature is not reached if using a PTFE-lined hotend. An all-metal hotend could also be a more worthwhile investment.
 
