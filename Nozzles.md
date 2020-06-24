@@ -7,7 +7,7 @@ The bore of a nozzle is a tiny, often sub millimetre hole that allows plastic to
 
 The maximum layer height reliably achievable is affected by the nozzles bore diameter (along with other factors, see Volumetric Flow). It is advisable to keep your layer height below 80% of your bore diameter.
 
-It is possible to extrude at higher lin widths than your nozzle diameter, with varying degrees of success. This relies on the nozzle geometry, nozzles with a flat lip around the bore handle this well (up to a certain width).
+It is possible to extrude at higher lin widths than your nozzle diameter, with varying degrees of success. This relies on the nozzle geometry, nozzles with a flat lip around the bore handle this well (up to a certain width). This can often eliminate the need to change nozzles when a thicker line width is required.
 
 # Materials
 
