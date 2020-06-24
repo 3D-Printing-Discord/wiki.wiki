@@ -3,10 +3,15 @@ Slicing software takes a 3d model and turns it into instructions for the 3D prin
 The popular choices for slicing software are: 
 
 * [Ultimaker Cura](https://ultimaker.com/software/ultimaker-cura): free, open source, highly customisable
- * [Getting Started](https://ultimaker.com/en/blog/33422-get-started-with-cura-a-quick-guide)
- * [Full Manual](https://ultimaker.com/en/resources/52340-quality)
+ ** [Getting Started](https://ultimaker.com/en/blog/33422-get-started-with-cura-a-quick-guide)
+ ** [Full Manual](https://ultimaker.com/en/resources/52340-quality)
 
 * [Prusa Slicer](https://www.prusa3d.com/prusaslicer/) (Based on [Slic3r](https://slic3r.org/)): free, open source.
+
+* [Simplify3D]
+(https://www.simplify3d.com/): paid
+ ** [S3D Print Quality Guide]
+(https://www.simplify3d.com/support/print-quality-troubleshooting/)
 
 There are, however, many other options, most of which are discussed below
 
