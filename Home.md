@@ -14,21 +14,32 @@ We also recommend joining our discord server if you haven't already!
 * [Join the Server](https://github.com/3DprinterDiscord/wiki/wiki#join-the-3d-printers-discord-server-here)
 * [Table of Contents](https://github.com/3DprinterDiscord/wiki/wiki#table-of-contents)
 * [Sections](https://github.com/3DprinterDiscord/wiki/wiki#sections)
-  * [Wiki](https://github.com/3DprinterDiscord/wiki/wiki#wiki)
+  * [Contribute to the Wiki](https://github.com/3DprinterDiscord/wiki/wiki#contribute-to-the-wiki)
+  * [Guides](https://github.com/3DprinterDiscord/wiki/wiki#guides)
   * [Hardware](https://github.com/3DprinterDiscord/wiki/wiki#hardware)
     * [Motion Systems and Printing Methods](https://github.com/3DprinterDiscord/wiki/wiki#motion-systems-and-printing-methods)
     * [Extrusion Systems](https://github.com/3DprinterDiscord/wiki/wiki#extrusion-systems)
     * [Electronics](https://github.com/3DprinterDiscord/wiki/wiki#electronics)
   * [Software](https://github.com/3DprinterDiscord/wiki/wiki#software)
   * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki#firmware)
-  * [Guides](https://github.com/3DprinterDiscord/wiki/wiki#guides)
 * [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z)
 * [Current Number of Wiki Pages](https://github.com/3DprinterDiscord/wiki/wiki#current-number-of-pages-on-wiki)
 *****
 # Sections
 
-## Wiki
+## Contribute to the Wiki
 * [How to contribute to this wiki](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki)
+
+## Guides
+* [Creality Ender 3 new user's guide](https://github.com/3DprinterDiscord/wiki/wiki/Creality-Ender-3-new-user's-guide)
+* [Getting Started](https://github.com/3DprinterDiscord/wiki/wiki/Getting-Started)
+* [Post Processing](https://github.com/3DprinterDiscord/wiki/wiki/Post-Processing)
+* [Printer Setup](https://github.com/3DprinterDiscord/wiki/wiki/Printer-Setup)
+* [Printers](https://github.com/3DprinterDiscord/wiki/wiki/Printers)
+* [Printing, Model Hosting and Design Services](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services)
+* [Safety](https://github.com/3DprinterDiscord/wiki/wiki/Safety)
+* [Special Techniques and Goals](https://github.com/3DprinterDiscord/wiki/wiki/Special-Techniques-and-Goals)
+* [Troubleshooting and Calibration](https://github.com/3DprinterDiscord/wiki/wiki/Troubleshooting-and-Calibration)
 
 ## Hardware
 
@@ -69,17 +80,6 @@ We also recommend joining our discord server if you haven't already!
   * Klipper
 * [G Code](https://github.com/3DprinterDiscord/wiki/wiki/G-Code)
 
-
-## Guides
-* [Creality Ender 3 new user's guide](https://github.com/3DprinterDiscord/wiki/wiki/Creality-Ender-3-new-user's-guide)
-* [Getting Started](https://github.com/3DprinterDiscord/wiki/wiki/Getting-Started)
-* [Post Processing](https://github.com/3DprinterDiscord/wiki/wiki/Post-Processing)
-* [Printer Setup](https://github.com/3DprinterDiscord/wiki/wiki/Printer-Setup)
-* [Printers](https://github.com/3DprinterDiscord/wiki/wiki/Printers)
-* [Printing, Model Hosting and Design Services](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services)
-* [Safety](https://github.com/3DprinterDiscord/wiki/wiki/Safety)
-* [Special Techniques and Goals](https://github.com/3DprinterDiscord/wiki/wiki/Special-Techniques-and-Goals)
-* [Troubleshooting and Calibration](https://github.com/3DprinterDiscord/wiki/wiki/Troubleshooting-and-Calibration)
 
 # Index (A-Z)
 
