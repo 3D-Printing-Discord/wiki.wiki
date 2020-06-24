@@ -81,4 +81,4 @@
 *****
 
 ### Current Number of Pages on Wiki
-**32**
+### 32
