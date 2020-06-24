@@ -1,8 +1,6 @@
-Tramming/Bed Leveling/Understanding Your Printer
+Setting up your printer correctly is essential in achieving high quality and dimensionally accurate prints!
 
- [Return](http://www.reddit.com/r/3DPrinting/wiki/index)
-
-**Bed Springs**
+## Bed Springs
 
 A common issue encountered after the initial setup of the printer is the distance between the nozzle and bed drifting. This is usually attributed to the bed springs being weak and most people immediately recommend replacement with a stiffer spring. While this will sometimes fix the problem, there is no need to run out and replace the springs. 
 
@@ -12,7 +10,7 @@ The safest way to accomplish the placement of the Z-Stop (for microswitches) is 
 
 The springs are now tight, and you won’t have to worry about the drift anymore. Time to begin tramming the bed. 
 
-**Tramming the Bed (Leveling)**
+## Tramming the Bed (Leveling)
 
 The reason you will see the repeated use of the word “tramming” through this guide is to instill the idea of accuracy and repeatability. The goal of this process is to ensure that the nozzle is a consistent distance from the bed along both the X and Y axis. When combined with the reasonable fixed height of the bed (because of spring stiffness), you will find that this is a calibration step that is rarely done. Also note… The distance selected when tramming is irrelevant. If you have a 10mm gauge block, or a .1mm feeler gauge, they will both work fine. 
 
