@@ -8,9 +8,17 @@
 **Table Of Contents**
 
 [Home](https://github.com/3DprinterDiscord/wiki/wiki/Home/)
-* [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z)
 * [Sections](https://github.com/3DprinterDiscord/wiki/wiki#sections)
-  
+  * [Wiki](https://github.com/3DprinterDiscord/wiki/wiki#wiki)
+  * [Hardware](https://github.com/3DprinterDiscord/wiki/wiki#hardware)
+    * [Motion Systems and Printing Methods](https://github.com/3DprinterDiscord/wiki/wiki#motion-systems-and-printing-methods)
+    * [Extrusion Systems](https://github.com/3DprinterDiscord/wiki/wiki#extrusion-systems)
+    * [Electronics](https://github.com/3DprinterDiscord/wiki/wiki#electronics)
+  * [Software](https://github.com/3DprinterDiscord/wiki/wiki#software)
+  * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki#firmware)
+  * [Guides](https://github.com/3DprinterDiscord/wiki/wiki#guides)
+* [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z)
+
 *****
 # Sections
 
