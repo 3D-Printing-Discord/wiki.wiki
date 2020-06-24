@@ -4,7 +4,7 @@ PTFE will begin to pyrolyse at **220°C**. It will begin off-gassing at signific
 
 Polymer fume fever, or colloquially "Teflon flu", is a condition caused by overexposure to fumes (over the course of 4-8 hours) caused by the decomposition of PTFE.
 
-**Summary** - do not heat your PTFE above 230 C for long periods of time, and never above 260 C.
+**Summary** - do not heat your PTFE above 230°C for long periods of time, and never above 260°C.
 
 ### Further Reading
 https://www.ewg.org/research/canaries-kitchen/teflon-offgas-studies
