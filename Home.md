@@ -8,9 +8,16 @@
 **Table Of Contents**
 
 [Home](https://github.com/3DprinterDiscord/wiki/wiki/Home/)
-* [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki/Home/_edit#index-a-z)
+* [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z)
+* [Sections](https://github.com/3DprinterDiscord/wiki/wiki#sections)
+  * [Hotends](https://github.com/3DprinterDiscord/wiki/wiki#hotends)
 
 *****
+# Sections
+## Hotends
+
+* [Hotends](https://github.com/3DprinterDiscord/wiki/wiki/Hotends)
+
 
 # Index (A-Z)
 
