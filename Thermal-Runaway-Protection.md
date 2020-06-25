@@ -1,12 +1,12 @@
-Thermal Runaway Protection is an essential safety feature usually provided by your 3d Printer firmware. It will avoid excessive heating which can lead to electrical or thermal fires, and you should test whether it works on your printer before you print for longer times.
+Thermal Runaway Protection is an essential safety feature usually provided by your 3D Printer [firmware](https://github.com/3DprinterDiscord/wiki/wiki/Firmware). It will avoid excessive heating which can lead to electrical or thermal fires, and you should test whether it works on your printer before you print for longer times.
 
 ## Why do I want thermal runaway protection?
 
 If you like a visual, check out this video of an [aluminum heat block melting](https://www.youtube.com/watch?v=qVjWg2vuWzk). That is what Thermal Runaway is, and what you want to protect again.
 
-Back to words: FFF 3d printers work by heating plastics so they turn liquid and can be squirted through a tiny nozzle. For this to happen, there is a tiny heater cartridge in the heater block which draws somewhere between 30 and 80 Watts of power, so the same energy one or two traditional light bulbs would consume. But none of the power is converted into light, it all is converted into heat.
+Back to words: [FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff) 3d printers work by heating plastics so they turn liquid and can be squirted through a tiny [nozzle](https://github.com/3DprinterDiscord/wiki/wiki/Nozzles). For this to happen, there is a tiny [heater cartridge](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Cartridges) in the [heater block](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Blocks) which draws somewhere between 30 and 80 Watts of power, so the same energy one or two traditional light bulbs would consume. But none of the power is converted into light, it all is converted into heat.
  
-The heater cartridge itself does not know what it's purpose is, it's just a resistor that gets warm. The temperature control is done via two other components of a 3d printer: The thermistor, and the power regulator feeding power to the heater cartridge.
+The heater cartridge itself does not know what it's purpose is, it's just a resistor that gets warm. The temperature control is done via two other components of a 3d printer: The [thermistor](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors), and the power regulator feeding power to the heater cartridge.
 
 For the purpose of this description, we won't go into the full detail of how this works, but the simple idea is that the printer firmware knows what temperature you want to reach, reads the output of your thermistor, and if it reads less temperature than wanted, it sends electricity to the heater cartridge. If the desired temperature is reached, power is cut. If you turn off your heater cartridge, the thermistor sees that the temperature decreases continuously.
 
