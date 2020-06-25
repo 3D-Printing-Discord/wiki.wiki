@@ -1,4 +1,4 @@
-Positioned at the end of the Hotend, the nozzle is the part of a 3D printer ([FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff)) where material is [extruded](https://github.com/3DprinterDiscord/wiki/wiki/Extruders#extruders) from. Nozzles are made of varying materials, and have different sized bore diameters to suit different applications.
+Positioned at the end of the [Hotend](https://github.com/3DprinterDiscord/wiki/wiki/Hotends), the nozzle is the part of a 3D printer ([FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff)) where material is [extruded](https://github.com/3DprinterDiscord/wiki/wiki/Extruders#extruders) from. Nozzles are made of varying materials, and have different sized bore diameters to suit different applications.
 
 # Bore size
 
