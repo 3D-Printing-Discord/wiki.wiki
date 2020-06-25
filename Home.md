@@ -84,10 +84,8 @@ We also recommend joining our discord server if you haven't already!
 
 ### Electronics
 * [Mainboards](https://github.com/3DprinterDiscord/wiki/wiki/Mainboards)
-
 * [Heater Cartridges](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Cartridges)
-
-* [Thermistors](https://github.com/3DprinterDiscord/wiki/wiki/Thermistors)
+* [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
 
 ### Extrusion Systems
 * [Extruders](https://github.com/3DprinterDiscord/wiki/wiki/Extruders)
@@ -99,7 +97,6 @@ We also recommend joining our discord server if you haven't already!
   * [Nozzles](https://github.com/3DprinterDiscord/wiki/wiki/Nozzles)
   * [PTFE Temperatures](https://github.com/3DprinterDiscord/wiki/wiki/PTFE-Temperatures)
   * [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
-  * [Thermistors](https://github.com/3DprinterDiscord/wiki/wiki/Thermistors)
 * [Bowden Tubing](https://github.com/3DprinterDiscord/wiki/wiki/Bowden-Tubing)
 
 
@@ -178,4 +175,4 @@ We also recommend joining our discord server if you haven't already!
 *****
 
 ### Current Number of Pages on Wiki
-### 35
+### 34
