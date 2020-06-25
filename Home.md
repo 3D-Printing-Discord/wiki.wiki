@@ -99,6 +99,7 @@ We also recommend joining our discord server if you haven't already!
   * [Nozzles](https://github.com/3DprinterDiscord/wiki/wiki/Nozzles)
   * [PTFE Temperatures](https://github.com/3DprinterDiscord/wiki/wiki/PTFE-Temperatures)
   * [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
+  * [Thermistors](https://github.com/3DprinterDiscord/wiki/wiki/Thermistors)
 * [Bowden Tubing](https://github.com/3DprinterDiscord/wiki/wiki/Bowden-Tubing)
 
 
