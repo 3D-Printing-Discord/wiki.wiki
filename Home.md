@@ -171,4 +171,4 @@ We also recommend joining our discord server if you haven't already!
 *****
 
 ### Current Number of Pages on Wiki
-### 32
+### 34
