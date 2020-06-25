@@ -157,6 +157,8 @@ We also recommend joining our discord server if you haven't already!
 
 * [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
 
+* [Thermal Runaway Protection](https://github.com/3DprinterDiscord/wiki/wiki/Thermal-Runaway-Protection)
+
 * [Troubleshooting and Calibration](https://github.com/3DprinterDiscord/wiki/wiki/Troubleshooting-and-Calibration)
 
 * [Types of Printing](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing)
