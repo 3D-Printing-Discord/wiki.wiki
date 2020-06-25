@@ -1,1 +1,1 @@
-Heater cartridges info goes here
+Heater Cartridges are a type of electrically powered heating element in a cartridge format. They are commonly used to heat the Hotend, although some hotends use different types of heating elements.
