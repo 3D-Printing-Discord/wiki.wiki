@@ -85,7 +85,9 @@ We also recommend joining our discord server if you haven't already!
 ### Electronics
 * [Mainboards](https://github.com/3DprinterDiscord/wiki/wiki/Mainboards)
 
-* [Thermistors](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Cartridges)
+* [Heater Cartridges](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Cartridges)
+
+* [Thermistors](https://github.com/3DprinterDiscord/wiki/wiki/Thermistors)
 
 ### Extrusion Systems
 * [Extruders](https://github.com/3DprinterDiscord/wiki/wiki/Extruders)
@@ -166,7 +168,7 @@ We also recommend joining our discord server if you haven't already!
 
 * [Thermal Runaway Protection](https://github.com/3DprinterDiscord/wiki/wiki/Thermal-Runaway-Protection)
 
-* [Thermistors](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Cartridges)
+* [Thermistors](https://github.com/3DprinterDiscord/wiki/wiki/Thermistors)
 
 * [Troubleshooting and Calibration](https://github.com/3DprinterDiscord/wiki/wiki/Troubleshooting-and-Calibration)
 
