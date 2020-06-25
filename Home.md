@@ -24,6 +24,7 @@ We also recommend joining our discord server if you haven't already!
   * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki#firmware)
     * [Firmware Options](https://github.com/3DprinterDiscord/wiki/wiki#firmware-options)
     * [G Code](https://github.com/3DprinterDiscord/wiki/wiki#g-code)
+    * [Thermal Runaway Protection](https://github.com/3DprinterDiscord/wiki/wiki/Thermal-Runaway-Protection)
   * [Hardware](https://github.com/3DprinterDiscord/wiki/wiki#hardware)
     * [Motion Systems and Printing Methods](https://github.com/3DprinterDiscord/wiki/wiki#motion-systems-and-printing-methods)
     * [Electronics](https://github.com/3DprinterDiscord/wiki/wiki#electronics)
