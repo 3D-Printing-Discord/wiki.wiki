@@ -1,8 +1,5 @@
-# Thermal runaway protection: why do I want it, what is it, how do I test for it?
-
-Author: Harald Wagener and others from the 3dPrinters discord.
-License: Creative-Commons Attribution Sharealike (CC-BY-SA)
-Please add comments for any additions, improvements, or corrections.
+Author: Harald Wagener and others from the 3dPrinters discord.  
+License: Creative-Commons Attribution Sharealike (CC-BY-SA)  
 
 ## Why do I want thermal runaway protection?
 
