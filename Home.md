@@ -30,7 +30,7 @@ We also recommend joining our discord server if you haven't already!
     * [Electronics](https://github.com/3DprinterDiscord/wiki/wiki#electronics)
     * [Extrusion Systems](https://github.com/3DprinterDiscord/wiki/wiki#extrusion-systems)
 * [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z)
-* [Current Number of Wiki Pages](https://github.com/3DprinterDiscord/wiki/wiki#current-number-of-pages-on-wiki)
+* [Current Number of Pages on Wiki](https://github.com/3DprinterDiscord/wiki/wiki#current-number-of-pages-on-wiki)
 *****
 # Sections
 
