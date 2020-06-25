@@ -12,9 +12,15 @@ It is possible to extrude at higher line widths than your nozzle diameter, with 
 
 Nozzles are made from many different materials to suit a wide range of applications.
 
-The most common material is brass. It conducts heat fairly well, and brass nozzles are usually cost effective. However brass is one of the less durable materials, and can be damaged easily by abrasive materials.
+Brass: This is the most common material. It conducts heat fairly well, and brass nozzles are usually cost effective. However brass is one of the less durable materials, and can be damaged easily by abrasive materials.
 
-While worse at conducting heat than brass, Hardened Steel nozzles are far less subject to wear than brass nozzles. They are suitable for use with abrasive material.
+Hardened Steel: While not as effective at conducting heat as brass, Hardened Steel nozzles are far less subject to wear than brass nozzles. They are suitable for use with abrasive material.
+
+Stainless Steel:
+
+Copper:
+
+Plated Copper
 
 # Compatibility
 
