@@ -83,7 +83,7 @@ We also recommend joining our discord server if you haven't already!
 * [Types of Printing](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing)
 
 ### Electronics
-* Mainboards
+* [Mainboards](https://github.com/3DprinterDiscord/wiki/wiki/Mainboards)
 
 ### Extrusion Systems
 * [Extruders](https://github.com/3DprinterDiscord/wiki/wiki/Extruders)
@@ -129,6 +129,8 @@ We also recommend joining our discord server if you haven't already!
 * [Hotends](https://github.com/3DprinterDiscord/wiki/wiki/Hotends)
 
 * [How to contribute to this wiki](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki)
+
+* [Mainboards](https://github.com/3DprinterDiscord/wiki/wiki/Mainboards)
 
 * [Making Models for 3D Printing](https://github.com/3DprinterDiscord/wiki/wiki/Making-Models-for-3D-Printing)
 
