@@ -63,6 +63,7 @@ We also recommend joining our discord server if you haven't already!
 * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki/Firmware)
   * Marlin
   * Klipper
+  * RepRap Firmware
 ### Features
 * [Thermal Runaway Protection](https://github.com/3DprinterDiscord/wiki/wiki/Thermal-Runaway-Protection)
 ### G Code
