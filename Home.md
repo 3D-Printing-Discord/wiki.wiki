@@ -57,6 +57,9 @@ We also recommend joining our discord server if you haven't already!
 ### Slicers
 * [Slicers](https://github.com/3DprinterDiscord/wiki/wiki/Slicers)
 * [Non Planar Printing](https://github.com/3DprinterDiscord/wiki/wiki/Non-Planar-Printing)
+### Print Host Software
+* Octoprint
+* Pronterface
 
 ## Firmware
 ### Firmware Options
