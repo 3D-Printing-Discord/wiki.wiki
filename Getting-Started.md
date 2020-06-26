@@ -15,13 +15,13 @@ For inspiration you can browse [#showcase-gallery](https://discord.gg/kse9EVt) i
 
 The various [types](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing) of [3D printing technologies](https://en.wikipedia.org/wiki/3D_printing) all create real-world three-dimensional objects from digital models via the addition of material. These processes are able to produce novel structures that other manufacturing techniques cannot. Usually the 3D printing process looks like this:
 
-1. Get a digital 3D model (by downloading or making one)
+1. Get a digital 3D model (by [downloading](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services) or [making](https://github.com/3DprinterDiscord/wiki/wiki/Making-Models-for-3D-Printing) one)
 
-2. Slice it (use a program to generate instructions for the printer)
+2. [Slice](https://github.com/3DprinterDiscord/wiki/wiki/Slicers) it (use a program to generate instructions for the printer)
 
 3. Print it (and troubleshoot it)
 
-4. Post-process it (remove support material, clean up areas, paint etc)
+4. [Post-process](https://github.com/3DprinterDiscord/wiki/wiki/Post-Processing) it (remove support material, clean up areas, paint etc)
 
 *****
 
@@ -37,7 +37,7 @@ If you don't want to buy a printer (and you just want to have something printed)
 
 * [3D Hubs](https://www.3dhubs.com/) 
 
-For a full list of service-providers (including design and model hosting services), please see [the Services page](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services).
+For a full list of service-providers (including design and model hosting services), please see the [Services](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services) page.
 
 ***** 
 
@@ -75,7 +75,7 @@ If you don't want to make your own models to print, there are many sites that ho
 
 * [CGTrader](https://www.cgtrader.com/) free and paid models, not all of them made to be printed
 
-A community-curated list of model host services can also be found on [the services page](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services). 
+A community-curated list of model host services can also be found on the [services](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services) page. 
 
 The [RepRap foundation](https://reprap.org/wiki/Printable_part_sources) also keeps a list of printable model-host services [here](https://reprap.org/wiki/Printable_part_sources).
 
