@@ -7,4 +7,4 @@ A thermistors electrical resistance varies depending on the temperatures it is c
 
 # Thermocouples
 
-A thermocouple outputs a temperature dependent voltage which can then be measured and used to calculate its current temperature. Thid means thermocouples are not drop in replacements for thermistors - additional electronics are required to use thermocouples with a board designed to function with a thermistor.
+A thermocouple outputs a temperature dependent voltage which can then be measured and used to calculate its current temperature. This means thermocouples are not drop in replacements for thermistors - additional electronics are required to use thermocouples with a board designed to function with a thermistor.
