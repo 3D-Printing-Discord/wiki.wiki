@@ -2,14 +2,14 @@ Can't find what you want online? Why not design and make it? This page covers th
 
 ****Model-making software**** (for printing) is split into a few main categories, depending on your goal: 
 
-Full-resolution, printable copy [here](https://www.reddit.com/r/3Dprinting/comments/d8n88x/made_another_infographic_for_3d_printing_this_one/)
+Full-resolution, printable poster/infographic [here](https://www.reddit.com/r/3Dprinting/comments/d8n88x/made_another_infographic_for_3d_printing_this_one/)
 
 
 * **CAD/ CAM/ Parametric Design** is best suited to dimensioned objects, functional objects, fitted parts. [Fusion 360](https://www.autodesk.com/products/fusion-360/students-teachers-educators) is the community favourite in this category (free for non-commercial use, startup exceptions available). Some tutorials can be found here:  [Lars Christensen](https://www.youtube.com/watch?v=A5bc9c3S12g) and [Makers Muse](https://www.youtube.com/watch?v=V8hLVILq3e4&list=PLTCCNNvHC8PC40tcEqaJcgUMb97LNkLIn)
 
 * **Sculpting** is for making organic shapes, soft-surfaces, people, animals, terrain. [Sculpt GL](https://stephaneginier.com/sculptgl/) is the easiest (and free/open source) way to get started. 
 
-* **Hard-Surface Modeling** is best for making non-functional inorganic shapes hard/ flat surfaces, controlled curves. [Tinkercad](https://www.tinkercad.com/) is the easiest way to get started in this space, and [Blender](https://www.blender.org/) is another, more advanced (free/open source) way to go about making this style of mode. [Blender Guru](https://www.youtube.com/watch?v=JYj6e-72RDs) has made a good series of tutorials. [3D Printing Professor](https://www.youtube.com/watch?v=3wy7o0XvuIM&list=PLVybj_7VBHRI75wCfsopofriY4Avh2m4y) has created a series for the absolute beginner with a focus on designing for 3D printing.
+* **Hard-Surface Modelling** is best for making non-functional inorganic shapes hard/ flat surfaces, controlled curves. [Tinkercad](https://www.tinkercad.com/) is the easiest way to get started in this space, and [Blender](https://www.blender.org/) is another, more advanced (free/open source) way to go about making this style of mode. [Blender Guru](https://www.youtube.com/watch?v=JYj6e-72RDs) has made a good series of tutorials. [3D Printing Professor](https://www.youtube.com/watch?v=3wy7o0XvuIM&list=PLVybj_7VBHRI75wCfsopofriY4Avh2m4y) has created a series for the absolute beginner with a focus on designing for 3D printing.
 
 * **Scanning** and **Photogrammetry** are also popular methods of generating a 3D model from real life objects. The easiest to get started is using [AliceVision](
 https://blog.prusaprinters.org/photogrammetry-2-3d-scanning-simpler-better-than-ever/).
@@ -55,7 +55,7 @@ CAD heavily excels with mechanical designs, where the object is defined by measu
 
 #Hard-Surface Modelling
 
-3D modeling when you think of those interesting artistic buildings or those pieces of terrain for on a game table, 3D modeling was behind the scenes, not as heavily defined process as CAD
+3D modelling when you think of those interesting artistic buildings or those pieces of terrain for on a game table, 3D modelling was behind the scenes, not as heavily defined process as CAD
 
 |Program|OS|Price|Notes/Tutorials|
 :--|:--|:--|:--|
@@ -66,7 +66,7 @@ CAD heavily excels with mechanical designs, where the object is defined by measu
 |[3D Builder](https://www.microsoft.com/en-us/p/3d-builder/9wzdncrfj3t6?activetab=pivot:overviewtab)|MS 10||Beginner/kid friendly piece of software which is also great for cutting or joining models. Great auto repair functionality and can convert images (such as [logos](https://www.reddit.com/r/3Dprinting/comments/bgu3xj/how_to_convert_a_logo_to_a_3d_model_easily_import/)) into 3D models|
 |[Sketchup](https://www.sketchup.com/)|Browser||Sometimes produces [non-manifold](https://www.instructables.com/id/Non-manifolds-Your-Worst-3D-Printing-Nightmare/) models|
 |[Makers Empire 3D](https://www.makersempire.com/tour/)|iPad/Android/Mac/Win.|Free to use with a premium option.|Touch-optimized software - usable by students as young as 4.|
-|[3DS MAX](https://www.autodesk.com.au/products/3ds-max/overview)| | | [TopHATTwaffle](https://www.youtube.com/playlist?list=PL-454Fe3dQH1WKJEL96bzelfn_2pxYjgf), [Autodesk 3ds max learning channel](https://www.youtube.com/user/3dsMaxHowTos/playlists), [Autodesk getting started in 3ds Max](https://area.autodesk.com/tutorials/series/getting-started-in-3ds-max-2018/), [Edge3Dcgi](https://youtu.be/Q_Ks3QdmfvA), [Arrimus 3d](https://www.youtube.com/playlist?list=PLxt9ZAGPLIpeB8TcHrpzxvEI4Ve3SfZBC)|
+|[3DS MAX](https://www.autodesk.com.au/products/3ds-max/overview)| | | [TopHATTwaffle](https://www.youtube.com/playlist?list=PL-454Fe3dQH1WKJEL96bzelfn_2pxYjgf), [Autodesk 3ds max learning channel](https://www.youtube.com/user/3dsMaxHowTos/playlists), [Autodesk getting started in 3DS Max](https://area.autodesk.com/tutorials/series/getting-started-in-3ds-max-2018/), [Edge3Dcgi](https://youtu.be/Q_Ks3QdmfvA), [Arrimus 3d](https://www.youtube.com/playlist?list=PLxt9ZAGPLIpeB8TcHrpzxvEI4Ve3SfZBC)|
 
 # 3D Scanning and Photogrammetry
 
@@ -83,7 +83,7 @@ CAD heavily excels with mechanical designs, where the object is defined by measu
 |[Regard3D](http://www.regard3d.org)||Mac||
 |[AAScan](https://www.reddit.com/r/3Dprinting/comments/f55gqs/ive_made_completely_3d_printed_3d_scanner_that/)| Photogrammetry |Android|[Thingiverse page](https://www.thingiverse.com/thing:4167615). App and printable files made by /u/redditNewUser2017|
 
-# Generative Design & Topology Optimization 
+# Generative Design & Topology Optimisation 
 
 Generative Design and Topology Optimisation utilise a computer to either [generate](https://en.wikipedia.org/wiki/Generative_design) or [optimise](https://en.wikipedia.org/wiki/Topology_optimization) a design based on various constraints such as load and fixing points.
 
@@ -94,14 +94,14 @@ Generative Design and Topology Optimisation utilise a computer to either [genera
 
 # The importance of manifold 
 
-When selecting a model you need to ensure they are manifold, meaning they don't have [tiny gaps or reversed faces](https://www.instructables.com/id/Non-manifolds-Your-Worst-3D-Printing-Nightmare/). [Here](https://www.shapeways.com/tutorials/fixing-non-manifold-models) and [here](https://www.sculpteo.com/blog/2017/10/18/how-to-fix-non-manifold-geometry/) are guides on fixing them. You can also try these free, automated services; [Netfab](https://service.netfabb.com/), and Microsoft's [tool](https://tools3d.azurewebsites.net/) to repair models. Or try importing it into [Sculpt GL](https://stephaneginier.com/sculptgl/) and voxel remeshing (manifold tris) under the topology category.
+When selecting a model you need to ensure they are manifold, meaning they don't have [tiny gaps or reversed faces](https://www.instructables.com/id/Non-manifolds-Your-Worst-3D-Printing-Nightmare/). [Here](https://www.shapeways.com/tutorials/fixing-non-manifold-models) and [here](https://www.sculpteo.com/blog/2017/10/18/how-to-fix-non-manifold-geometry/) are guides on fixing them. You can also try these free, automated services; [Netfabb](https://service.netfabb.com/), and Microsoft's [tool](https://tools3d.azurewebsites.net/) to repair models. Or try importing it into [Sculpt GL](https://stephaneginier.com/sculptgl/) and voxel remeshing (manifold tris) under the topology category.
 
 # Tutorials for goals
 
 * Convert raster [graphic or logo](http://i.imgur.com/NXpJYpI.mp4) like a JPG or PNG into 3d model. Non-windows users can use [this site](https://www.selva3d.com)
 * Making [Spiralised Vases](https://www.thingiverse.com/thing:3702476)
-* Make topographic maps by using the height maps generated by [jthatch](http://jthatch.com/Terrain2STL/) and then importing the image into cura.
+* Make topographic maps by using the height maps generated by [jthatch](http://jthatch.com/Terrain2STL/) and then importing the image into Cura.
 * Converting brain scans to stls. [Tutorial](https://github.com/miykael/3dprintyourbrain) and can also use [InVesalius](https://invesalius.github.io/) to convert the DICOM file
 * [Snap fit joins](https://www.3dhubs.com/knowledge-base/how-design-snap-fit-joints-3d-printing)
 * [How to render sliced models](https://www.reddit.com/r/3Dprinting/comments/cvsdw8/the_new_prusaslicer_beta_can_export_toolpath_objs/)
-* Splitting large/difficult models to make them printable and adding connectors can be done in [Meshmixer](https://www.youtube.com/watch?v=-3Qgq34OAQo&t=473s), and [Netfab](https://knowledge.autodesk.com/support/netfabb/learn-explore/caas/CloudHelp/cloudhelp/2019/ENU/NETF/files/GUID-F88D0BDE-D2AA-4147-8050-9BC1741B9D28-htm.html)
+* Splitting large/difficult models to make them printable and adding connectors can be done in [Meshmixer](https://www.youtube.com/watch?v=-3Qgq34OAQo&t=473s), and [Netfabb](https://knowledge.autodesk.com/support/netfabb/learn-explore/caas/CloudHelp/cloudhelp/2019/ENU/NETF/files/GUID-F88D0BDE-D2AA-4147-8050-9BC1741B9D28-htm.html)
