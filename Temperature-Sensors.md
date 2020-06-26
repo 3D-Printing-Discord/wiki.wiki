@@ -2,8 +2,9 @@ Temperature Sensors are used to measure the current temperature of a printers he
 
 # Thermistors
 
-The electrical resistance of a thermistor varies depending on the temperatures it is currently being exposed to. The mainboard measures this resistance, and uses the information to calculate the current temperature.
+A electrical resistance of a varies depending on the temperatures it is currently being exposed to. The mainboard measures this resistance, and uses the information to calculate the current temperature.
 
 
 
 # Thermocouples
+
