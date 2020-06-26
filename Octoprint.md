@@ -1,0 +1,1 @@
+Octoprint is an open source print host software that has a multitude of useful features. It provides an easily accessible web interface to control and monitor your printer, live video streaming,  and powerful plugins that expand functionality. 
