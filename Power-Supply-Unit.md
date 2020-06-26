@@ -1,0 +1,1 @@
+The Power Supply Unit, or PSU provides power to the printers electronic parts. The PSU takes an AC input, and provides the DC output required by the printers electronics. This is usually 12 or 24 volts. 
