@@ -1,4 +1,7 @@
-Setting up your printer correctly is essential in achieving high quality and dimensionally accurate prints!
+Setting up your printer correctly is essential in achieving high quality and dimensionally accurate prints! This page goes through some common issues you will encounter when first setting up an [FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff) 3D printer.
+
+This page is incomplete. You can help by expanding upon it. For more details on how to contribute to this wiki see the [how to contribute](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki) page.|
+:--:|
 
 ## Bed Springs
 
@@ -31,4 +34,4 @@ The process begins deciding what tool you will use to tram the bed with. For tho
 7.	Slide your gauge between the nozzle and the bed. It should have a similar resistance to step 4. If it is too tight or too loose, you may have a warped bed or moved the Z axis while tramming and will need to repeat all steps. 
 8.	If the spot check is correct, Start Printing!
 
-A large emphasis has been placed on the concept of “Squish”. While this helps in visualizing the issue, the resulting attempts to fix the issue can become very frustrating for the user. We know that the width of a line is dependent upon the distance from the bed and the volume of plastic extruded. The first value distance (Z-height), we just adjusted. If you were accurate in the setup of the Z axis, there should be no need to adjust the bed for many prints.
+A large emphasis has been placed on the concept of “Squish”. While this helps in visualising the issue, the resulting attempts to fix the issue can become very frustrating for the user. We know that the width of a line is dependent upon the distance from the bed and the volume of plastic extruded. The first value distance (Z-height), we just adjusted. If you were accurate in the setup of the Z axis, there should be no need to adjust the bed for many prints.
