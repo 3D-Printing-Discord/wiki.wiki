@@ -87,6 +87,7 @@ We also recommend joining our discord server if you haven't already!
 
 ### Electronics
 * [Mainboards](https://github.com/3DprinterDiscord/wiki/wiki/Mainboards)
+  * Stepper Drivers
 * [Heater Cartridges](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Cartridges)
 * [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
 
