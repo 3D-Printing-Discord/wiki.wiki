@@ -1,5 +1,3 @@
-## What is Firmware?
-
 Firmware is software which governs the behaviour of hardware devices. In contrast with drivers, firmware is used on the device itself and is part of the device, whereas drivers talk to the device to get it to do stuff. In 3D printers, the firmware often is also capable of running a print program by itself by executing a [G-code](https://github.com/3DprinterDiscord/wiki/wiki/G-Code) file.
 
 ### List Of Major Firmware Releases
