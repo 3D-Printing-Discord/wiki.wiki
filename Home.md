@@ -85,6 +85,7 @@ We also recommend joining our discord server if you haven't already!
     * Rods And Bearings
     * V Wheels
     * Linear Rails 
+  * Leadscrews
   * Belts
   * Pulleys
 * [Types of Printing](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing)
