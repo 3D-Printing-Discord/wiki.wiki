@@ -1,1 +1,3 @@
 Octoprint is an open source print host software that has a multitude of useful features. It provides an easily accessible web interface to control and monitor your printer, live video streaming,  and powerful plugins that expand functionality. The official octoprint website along with download links and installation guides can be found here: https://community.octoprint.org/
+
+A pretty active [Octoprint Discord](https://discord.gg/9AS8Ghu) also is available for those who swing that way.
