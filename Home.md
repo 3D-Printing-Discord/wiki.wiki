@@ -24,8 +24,8 @@ We also recommend joining our discord server if you haven't already!
     * [Print Host Software](https://github.com/3DprinterDiscord/wiki/wiki#print-host-software)
   * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki#firmware)
     * [Firmware Options](https://github.com/3DprinterDiscord/wiki/wiki#firmware-options)
-    * [G Code](https://github.com/3DprinterDiscord/wiki/wiki#g-code)
     * [Features](https://github.com/3DprinterDiscord/wiki/wiki#features)
+    * [G Code](https://github.com/3DprinterDiscord/wiki/wiki#g-code)
   * [Hardware](https://github.com/3DprinterDiscord/wiki/wiki#hardware)
     * [Motion Systems and Printing Methods](https://github.com/3DprinterDiscord/wiki/wiki#motion-systems-and-printing-methods)
     * [Electronics](https://github.com/3DprinterDiscord/wiki/wiki#electronics)
@@ -33,15 +33,20 @@ We also recommend joining our discord server if you haven't already!
 * [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z)
 * [Current Number of Pages on Wiki](https://github.com/3DprinterDiscord/wiki/wiki#current-number-of-pages-on-wiki)
 *****
+
 # Sections
 
 ## Contribute to the Wiki
+
 ### How to Contribute
 * [How to contribute to this wiki](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki)
+* Wiki Rules
 
 ## Guides
+
 ### Getting Started
 * [Getting Started](https://github.com/3DprinterDiscord/wiki/wiki/Getting-Started)
+
 ### Miscellaneous Guides
 * [Creality Ender 3 new user's guide](https://github.com/3DprinterDiscord/wiki/wiki/Creality-Ender-3-new-user's-guide)
 * [Post Processing](https://github.com/3DprinterDiscord/wiki/wiki/Post-Processing)
@@ -53,30 +58,35 @@ We also recommend joining our discord server if you haven't already!
 * [Troubleshooting and Calibration](https://github.com/3DprinterDiscord/wiki/wiki/Troubleshooting-and-Calibration)
 
 ## Software
+
 ### Making Models
 * [Making Models for 3D Printing](https://github.com/3DprinterDiscord/wiki/wiki/Making-Models-for-3D-Printing)
+
 ### Slicers
 * [Slicers](https://github.com/3DprinterDiscord/wiki/wiki/Slicers)
 * [Non Planar Printing](https://github.com/3DprinterDiscord/wiki/wiki/Non-Planar-Printing)
+
 ### Print Host Software
 * Octoprint
 * Pronterface
 
 ## Firmware
+
 ### Firmware Options
 * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki/Firmware)
   * Marlin
   * Klipper
   * RepRap Firmware
+
 ### Features
 * [Thermal Runaway Protection](https://github.com/3DprinterDiscord/wiki/wiki/Thermal-Runaway-Protection)
+
 ### G Code
 * [G Code](https://github.com/3DprinterDiscord/wiki/wiki/G-Code)
 
 ## Hardware
 
 ### Motion Systems and Printing Methods
-
 * [Hardware and Upgrades](https://github.com/3DprinterDiscord/wiki/wiki/Hardware-and-Upgrades)
 * [Materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials)
   * [Filaments](https://github.com/3DprinterDiscord/wiki/wiki/Filaments)
@@ -179,6 +189,7 @@ We also recommend joining our discord server if you haven't already!
 * [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
 
 * [Thermal Runaway Protection](https://github.com/3DprinterDiscord/wiki/wiki/Thermal-Runaway-Protection)
+
 * [Troubleshooting and Calibration](https://github.com/3DprinterDiscord/wiki/wiki/Troubleshooting-and-Calibration)
 
 * [Types of Printing](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing)
