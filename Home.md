@@ -21,6 +21,7 @@ We also recommend joining our discord server if you haven't already!
   * [Software](https://github.com/3DprinterDiscord/wiki/wiki#software)
     * [Making Models](https://github.com/3DprinterDiscord/wiki/wiki#making-models)
     * [Slicers](https://github.com/3DprinterDiscord/wiki/wiki#slicers)
+    * [Print Host Software](https://github.com/3DprinterDiscord/wiki/wiki#print-host-software)
   * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki#firmware)
     * [Firmware Options](https://github.com/3DprinterDiscord/wiki/wiki#firmware-options)
     * [G Code](https://github.com/3DprinterDiscord/wiki/wiki#g-code)
