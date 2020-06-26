@@ -82,10 +82,10 @@ We also recommend joining our discord server if you haven't already!
   * [Resin](https://github.com/3DprinterDiscord/wiki/wiki/Resin)
 * [Motion Systems](https://github.com/3DprinterDiscord/wiki/wiki/Motion-Systems)
   * Rails
-    * Rods And Bearings
+    * Rods and Bearings
     * V Wheels
     * Linear Rails 
-  * Leadscrews
+  * Leadscrews and Ballscrews
   * Belts
   * Pulleys
 * [Types of Printing](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing)
