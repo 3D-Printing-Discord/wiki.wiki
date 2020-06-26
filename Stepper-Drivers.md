@@ -1,0 +1,1 @@
+The Stepper Drivers drive the printers Stepper Motors. It does this by taking signals from the microcontroller and using them to provide higher voltage and current from the power supply to the phases of the motor. Each independantly controlled stepper motor requires its own stepper driver.
