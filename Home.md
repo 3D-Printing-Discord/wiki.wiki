@@ -67,8 +67,9 @@ We also recommend joining our discord server if you haven't already!
 * [Non Planar Printing](https://github.com/3DprinterDiscord/wiki/wiki/Non-Planar-Printing)
 
 ### Print Host Software
-* Octoprint
+* [OctoPrint](https://github.com/3DprinterDiscord/wiki/wiki/Octoprint)
 * Pronterface
+* RepetierHost
 
 ## Firmware
 
@@ -103,13 +104,12 @@ We also recommend joining our discord server if you haven't already!
 
 ### Electronics
 * [Mainboards](https://github.com/3DprinterDiscord/wiki/wiki/Mainboards)
-  * Stepper Drivers
+  * [Stepper Drivers](https://github.com/3DprinterDiscord/wiki/wiki/Stepper-Drivers)
 * [Heater Cartridges](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Cartridges)
-* Heated Beds
+* [Heated Beds](https://github.com/3DprinterDiscord/wiki/wiki/Heated-Beds)
+* [Power Supply Unit](https://github.com/3DprinterDiscord/wiki/wiki/Power-Supply-Unit)
+* [Stepper Motors](https://github.com/3DprinterDiscord/wiki/wiki/Stepper-Motors)
 * [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
-* Stepper Motors
-* Power Supply Units
-
 
 ### Extrusion Systems
 * [Extruders](https://github.com/3DprinterDiscord/wiki/wiki/Extruders)
@@ -146,6 +146,8 @@ We also recommend joining our discord server if you haven't already!
 
 * [Heatbreak](https://github.com/3DprinterDiscord/wiki/wiki/Heatbreak)
 
+* [Heated Beds](https://github.com/3DprinterDiscord/wiki/wiki/Heated-Beds)
+
 * [Heater Blocks](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Blocks)
 
 * [Heater Cartridges](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Cartridges)
@@ -168,7 +170,11 @@ We also recommend joining our discord server if you haven't already!
 
 * [Nozzles](https://github.com/3DprinterDiscord/wiki/wiki/Nozzles)
 
+* [OctoPrint](https://github.com/3DprinterDiscord/wiki/wiki/Octoprint)
+
 * [Post Processing](https://github.com/3DprinterDiscord/wiki/wiki/Post-Processing)
+
+* [Power Supply Unit](https://github.com/3DprinterDiscord/wiki/wiki/Power-Supply-Unit)
 
 * [Printer Setup](https://github.com/3DprinterDiscord/wiki/wiki/Printer-Setup)
 
@@ -186,6 +192,10 @@ We also recommend joining our discord server if you haven't already!
 
 * [Special Techniques and Goals](https://github.com/3DprinterDiscord/wiki/wiki/Special-Techniques-and-Goals)
 
+* [Stepper Drivers](https://github.com/3DprinterDiscord/wiki/wiki/Stepper-Drivers)
+
+* [Stepper Motors](https://github.com/3DprinterDiscord/wiki/wiki/Stepper-Motors)
+
 * [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
 
 * [Thermal Runaway Protection](https://github.com/3DprinterDiscord/wiki/wiki/Thermal-Runaway-Protection)
@@ -197,4 +207,4 @@ We also recommend joining our discord server if you haven't already!
 *****
 
 ### Current Number of Pages on Wiki
-### 34
+### 39
