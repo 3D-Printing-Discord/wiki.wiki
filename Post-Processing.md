@@ -1,6 +1,9 @@
 Once you have completed the print, you will probably have to do a bit of post processing to clean up the print. For FDM, post processing options and techniques can differ for each filament type. For resin printing there are also certain steps required before the print is even ready.
 
-# FDM
+This page is incomplete. You can help by expanding upon it. For more details on how to contribute to this wiki see the [how to contribute](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki) page.|
+:--:|
+
+# FFF
 
 ## Burn off 'hairs'
 Applies to: PETG, PLA, ABS
