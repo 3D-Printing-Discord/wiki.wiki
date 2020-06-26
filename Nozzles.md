@@ -1,5 +1,8 @@
 Positioned at the end of the [Hotend](https://github.com/3DprinterDiscord/wiki/wiki/Hotends), the nozzle is the part of a 3D printer ([FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff)) where material is [extruded](https://github.com/3DprinterDiscord/wiki/wiki/Extruders#extruders) from. Nozzles are made of various materials, and have different sized bore diameters to suit different applications.
 
+This page is incomplete. You can help by expanding upon it. For more details on how to contribute to this wiki see the [how to contribute](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki) page.|
+:--:|
+
 # Bore size
 
 Also referred to as an an "Orifice", the bore of a nozzle is a tiny, usually sub millimetre hole that allows plastic to exit the hotend assembly. Large bore sizes mean larger, thicker print lines, smaller ones mean smaller thinner lines. There are a wide variety of nozzle bore diameters available, however the most common size is 0.4mm.
