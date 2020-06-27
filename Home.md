@@ -13,8 +13,9 @@ We also recommend joining our discord server if you haven't already!
 * [Join the Server](https://github.com/3DprinterDiscord/wiki/wiki#join-the-3d-printers-discord-server-here)
 * [Table of Contents](https://github.com/3DprinterDiscord/wiki/wiki#table-of-contents)
 * [Sections](https://github.com/3DprinterDiscord/wiki/wiki#sections)
-  * [Contribute to the Wiki](https://github.com/3DprinterDiscord/wiki/wiki#contribute-to-the-wiki)
+  * [The Wiki](https://github.com/3DprinterDiscord/wiki/wiki#the-wiki)
     * [How to Contribute](https://github.com/3DprinterDiscord/wiki/wiki#how-to-contribute)
+    * [Licensing](https://github.com/3DprinterDiscord/wiki/wiki#licensing)
   * [Guides](https://github.com/3DprinterDiscord/wiki/wiki#guides)
     * [Getting Started](https://github.com/3DprinterDiscord/wiki/wiki#getting-started)
     * [Miscellaneous Guides](https://github.com/3DprinterDiscord/wiki/wiki#miscellaneous-guides)
@@ -36,11 +37,14 @@ We also recommend joining our discord server if you haven't already!
 
 # Sections
 
-## Contribute to the Wiki
+## The Wiki
 
 ### How to Contribute
 * [How to contribute to this wiki](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki)
 * Wiki Rules
+
+### Licensing
+* [Licensing](https://github.com/3DprinterDiscord/wiki/wiki/Licensing)
 
 ## Guides
 
@@ -207,4 +211,4 @@ We also recommend joining our discord server if you haven't already!
 *****
 
 ### Current Number of Pages on Wiki
-### 39
+### 40
