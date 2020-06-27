@@ -104,6 +104,7 @@ We also recommend joining our discord server if you haven't already!
   * Leadscrews and Ballscrews
   * Belts
   * Pulleys
+  * Lubrication
 * [Types of Printing](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing)
 
 ### Electronics
