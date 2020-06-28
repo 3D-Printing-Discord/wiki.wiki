@@ -53,6 +53,7 @@ We also recommend joining our discord server if you haven't already!
 
 ### Miscellaneous Guides
 * [Creality Ender 3 new user's guide](https://github.com/3DprinterDiscord/wiki/wiki/Creality-Ender-3-new-user's-guide)
+* [Littoral Central Exchange Rates Primarily Regarding the Conversion of Ponds to Lakes and Vice Versa](https://github.com/3DprinterDiscord/wiki/wiki/Littoral-Central-Exchange-Rates-Primarily-Regarding-the-Conversion-of-Ponds-to-Lakes-and-Vice-Versa)
 * [Post Processing](https://github.com/3DprinterDiscord/wiki/wiki/Post-Processing)
 * [Printer Setup](https://github.com/3DprinterDiscord/wiki/wiki/Printer-Setup)
 * [Printers](https://github.com/3DprinterDiscord/wiki/wiki/Printers)
@@ -162,6 +163,8 @@ We also recommend joining our discord server if you haven't already!
 * [Hotends](https://github.com/3DprinterDiscord/wiki/wiki/Hotends)
 
 * [How to contribute to this wiki](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki)
+
+* [Littoral Central Exchange Rates Primarily Regarding the Conversion of Ponds to Lakes and Vice Versa](https://github.com/3DprinterDiscord/wiki/wiki/Littoral-Central-Exchange-Rates-Primarily-Regarding-the-Conversion-of-Ponds-to-Lakes-and-Vice-Versa)
 
 * [Mainboards](https://github.com/3DprinterDiscord/wiki/wiki/Mainboards)
 
