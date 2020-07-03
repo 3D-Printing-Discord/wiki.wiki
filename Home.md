@@ -57,6 +57,7 @@ We also recommend joining our discord server if you haven't already!
 * [Printer Setup](https://github.com/3DprinterDiscord/wiki/wiki/Printer-Setup)
 * [Printers](https://github.com/3DprinterDiscord/wiki/wiki/Printers)
 * [Printing, Model Hosting and Design Services](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services)
+* [Resin Workflow](https://github.com/3DprinterDiscord/wiki/wiki/Resin-Workflow)
 * [Safety](https://github.com/3DprinterDiscord/wiki/wiki/Safety)
 * [Special Techniques and Goals](https://github.com/3DprinterDiscord/wiki/wiki/Special-Techniques-and-Goals)
 * [Troubleshooting and Calibration](https://github.com/3DprinterDiscord/wiki/wiki/Troubleshooting-and-Calibration)
@@ -191,6 +192,8 @@ We also recommend joining our discord server if you haven't already!
 
 * [Resin](https://github.com/3DprinterDiscord/wiki/wiki/Resin)
 
+* [Resin Workflow](https://github.com/3DprinterDiscord/wiki/wiki/Resin-Workflow)
+
 * [Safety](https://github.com/3DprinterDiscord/wiki/wiki/Safety)
 
 * [Slicers](https://github.com/3DprinterDiscord/wiki/wiki/Slicers)
@@ -212,4 +215,4 @@ We also recommend joining our discord server if you haven't already!
 *****
 
 ### Current Number of Pages on Wiki
-### 40
+### 41
