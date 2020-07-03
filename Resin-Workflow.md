@@ -10,7 +10,7 @@ This is a workflow inspired by the Formlabs rinse/cure workflow. Done properly, 
 
 **What you will need:**
 * Resin printer with a removeable build plate.
-* Washing station (either ultrasonic cleaner or magnetic stirrer). The size of the container must be large enough for you to submerge your entire build print, including the plate itself, without detaching the print from the build plate.
+* Washing station (either ultrasonic cleaner or magnetic stirrer). The size of the container must be large enough for you to submerge your entire print, including the plate itself, without detaching the print from the build plate.
 * A mount for the build plate to hold it submerged in the washing station. (This part may need to be custom designed or printed)
 * Curing station.
 * A plastic or metal scraper for stubborn prints.
