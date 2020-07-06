@@ -48,6 +48,12 @@ There are several popular hotends on the market.
 
 ### Slice Engineering - Mosquito
 
+
 ### Trianglelabs - V6
+|   Name   |       Dragon       |
+|:--------:|:------------------:|
+| OEM Site | www.aliexpress.com |
+| Price | 60 GBP / 75 USD |
+
 
 ### Microswiss - ?? 
