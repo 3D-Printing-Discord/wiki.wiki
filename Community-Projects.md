@@ -2,7 +2,8 @@ Here you will find a selection of projects created by members of the community t
 
 *****
  ****Table of Contents****
-* [Doot Changer](https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects#doot-changer)   
+* [Doot Changer](https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects#doot-changer)
+* [USB C Print Head Breakout Board](https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects#usb-c-print-head-breakout-board)
 *****
 
 ***
@@ -19,6 +20,6 @@ Thingiverse Link
 ***
 
 ## USB C Print Head Breakout Board
-Author:liria
+Author: Liria ^(;,;)^#0001
 
 GitHub Link
