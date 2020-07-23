@@ -1,5 +1,9 @@
 Here you will find a selection of projects created by members of the community that we think are awesome!
 
+*****
+ ****Table of Contents****
+* [Doot Changer]https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects#Doot_Changer)   
+*****
 
 ***
 
