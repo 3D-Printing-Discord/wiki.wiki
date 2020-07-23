@@ -12,11 +12,12 @@ On this page you will find a selection of projects created by members of the com
 ## Doot Changer
 **Author:** *Amy#8410*
 
-The Doot Changer is a low cost tool changer based on the Hypercube Evolution.
+The Doot changer is a budget oriented tool-changer printed based on the hypercube evolution. Its tool plate can be built for under 30 USD with off the shelf and 3D printed parts! It uses a kinematic tool plate for highly repeatable coupling and can be customised and metal parts for a high number of tool change cycles. 
 
  - [Patreon Link](https://www.patreon.com/WobblyEmily?fan_landing=true)
-
- - Thingiverse Link
+ - [Github Link](https://github.com/AmyTheCute/The-Doot-Changer)
+ - [Youtube Video](https://www.youtube.com/watch?v=DTPmybugtM0)
+ - [Hackaday Article](https://hackaday.com/2020/07/18/tool-changing-3d-printers-shouldnt-break-the-bank/)
 
 ***
 
