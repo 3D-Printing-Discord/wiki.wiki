@@ -24,7 +24,7 @@ The Doot changer is a budget oriented tool-changer printed based on the hypercub
 ## USB C Print Head Breakout Board
 **Author:** *Liria ^(;,;)^#0001*
 
-The USB C Print Head Breakout Board is a PCB that allows you to use a single USB Type C cable to connect the printer control board to the print head with support for two independently controlled fans, a heater cartridge, thermistor, a single stepper motor and a BLTouch or other Z probe. 
+The USB C Print Head Breakout Board is a PCB that allows you to use a single off the shelf USB Type C cable to connect the printer control board to the print head with support for two independently controlled fans, a heater cartridge, thermistor, a single stepper motor and a BLTouch or other Z probe. 
 
  - [GitHub Link](https://github.com/notLiria/USB-C-Breakout)
 
