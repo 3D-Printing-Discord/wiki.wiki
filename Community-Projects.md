@@ -2,7 +2,7 @@ Here you will find a selection of projects created by members of the community t
 
 *****
  ****Table of Contents****
-* [Doot Changer]https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects#Doot_Changer)   
+* [Doot Changer](https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects#doot-changer)   
 *****
 
 ***
