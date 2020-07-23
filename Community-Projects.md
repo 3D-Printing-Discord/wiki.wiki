@@ -7,17 +7,17 @@ Here you will find a selection of projects created by members of the community t
 *****
 
 ## Doot Changer
-Author: Amy#8410
+**Author:** *Amy#8410*
 
 The Doot Changer is a low cost tool changer based on the Hypercube Evolution.
 
-[Patreon Link](https://www.patreon.com/WobblyEmily?fan_landing=true)
+ - [Patreon Link](https://www.patreon.com/WobblyEmily?fan_landing=true)
 
-Thingiverse Link
+ - Thingiverse Link
 
 ***
 
 ## USB C Print Head Breakout Board
-Author: Liria ^(;,;)^#0001
+**Author:** *Liria ^(;,;)^#0001*
 
-GitHub Link
+ - GitHub Link
