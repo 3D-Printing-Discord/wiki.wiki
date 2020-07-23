@@ -1,6 +1,6 @@
 On this page you will find a selection of projects created by members of the community that we think are awesome! 
 
-This page is limited to completed projects from members of the community. If you think your project belongs on this page please contact the server mods. 
+This page is limited to **completed projects** from members of the community. If you think your project belongs on this page please contact the server mods with details of your project for consideration.
 
 *****
 
