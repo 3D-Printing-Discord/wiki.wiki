@@ -3,8 +3,6 @@ On this page you will find a selection of projects created by members of the com
 *****
 
 ****Table of Contents****
-
-[Community Projects](https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects)
 * [Doot Changer](https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects#doot-changer)
 * [USB C Print Head Breakout Board](https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects#usb-c-print-head-breakout-board)
 *****
