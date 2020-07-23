@@ -6,8 +6,6 @@ Here you will find a selection of projects created by members of the community t
 * [USB C Print Head Breakout Board](https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects#usb-c-print-head-breakout-board)
 *****
 
-***
-
 ## Doot Changer
 Author: Amy#8410
 
