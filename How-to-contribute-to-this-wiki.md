@@ -1,27 +1,17 @@
-Contribution is currently restricted to specific members of the Discord server only due to the manual nature of adding collaborators. Once the wiki is established it is intended that any regular member of the Discord server will be able to contribute.
+Contribution is currently restricted to members of the Discord server with the “Regular Contributor” role only. Once the wiki is established it is intended that any regular member of the Discord server will be able to contribute.
 
-Please note that bots only update their internal version of this wiki once every 6 hours and so changes here may take some time to trickle down to the server. 
+Please note that **bots will only update their internal version of this wiki once every 6 hours** and so changes here may take some time to trickle down to the server commands.
 
-## Making New Pages
-When a new page is created: 
-* Add it to the Homepage Index [here](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z) in it's alphabetically correct place (see the right hand sidebar) and to any other relevant sections on the [Homepage](https://github.com/3DprinterDiscord/wiki/wiki).
-
-Use ` [page title](url) `
-
-Example of markdown for this: `[Extruders](https://github.com/3DprinterDiscord/wiki/wiki/Extruders)`
-
-* Update the total number of articles on the bottom of the Homepage [here](https://github.com/3DprinterDiscord/wiki/wiki#current-number-of-pages-on-wiki) (see the top of the right hand sidebar).
-
-## Page Style
+## Page Style Guide
 To make sure the wiki is as accessible as possible (by both humans and bots!) please ensure that pages follow a standard formatting. 
 
 [GitHub Markdown Guide](https://guides.github.com/features/mastering-markdown/)
 
 ### Linking
-Associated pages should be linked inline with body text only in the first instance of their use. 
+Associated pages should be linked inline with body text only in the first instance of their use.
 
 ### Capitalisation
-Correct and consistent capitalisation is important. Page titles should be capitalised but full caps should not be used. The same applies to headings and body text.
+Correct and consistent capitalisation is important. Page titles should be capitalised but full caps should **not** be used. The same applies to headings and body text.
 
 Acceptable:
 > Extruders
@@ -67,9 +57,7 @@ These use the standard markdown table formatting, as shown above. They should be
 
 Notices like these are added to denote exactly what they say, a 'may be outdated notice' should be used when a page contains potentially outdated information which does not reflect the current situation or views, whilst a 'this page is incomplete' notice should be added to stubs or shorter pages which need clarification or which need expanding upon. 
 
-If you come a page with a note like this you may want to consider editing or additing to it. If you come across a page with a notice that you believe no longer needs it, it can be removed. Similarly, if you feel that your edits of a page mean that the notice is no longer required it can also be removed.
-
-
+If you come to a page with a note like this you may want to consider editing or adding to it. If you come across a page with a notice that you believe no longer needs it, it can be removed.
 
 ### Additional Detail Page
 When further detail is required for a topic please: 
@@ -81,9 +69,6 @@ When further detail is required for a topic please:
 [Page Title](url)*` 
 
 > (`* *` makes the text *italic*)
-
-* Follow the instructions above for Making New Pages to update the homepage
-
 
 ### Tables of Contents
 When creating a table of contents use the following format:
@@ -120,4 +105,4 @@ Github will automatically title pages for you so there is no need to include a t
 Github lets you preview you pages before you comit them to the wiki. Please use this feature to ensure the formatting looks as intended. 
 
 #### Ignoring this style guide
-If you have read this far I'm assuming that you will work within the guidance of this style guide! Please help maintain the wiki by flagging pages that are not correct within the issue tracker.
+If you have taken the time to read this far I'm assuming that you will work within the guidance of this style guide! Please help maintain the wiki by flagging pages that are not correct within the issue tracker.
