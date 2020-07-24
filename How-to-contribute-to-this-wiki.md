@@ -76,7 +76,6 @@ When creating a table of contents use the following format:
 *****
  ****Table of Contents****
 
-[Materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials) 
 * [Filaments](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filaments)  
   * [FFF/FDM](https://github.com/3DprinterDiscord/wiki/wiki/Materials#ffffdm)
     * [Filament Colours](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filament-colours)
@@ -88,8 +87,6 @@ When creating a table of contents use the following format:
 *****
 
 ***** should be used on the lines before and after the table to display it as a separate section.
-
-The top line of the table should contain a link to the page itself.
 
 Each header should be added to the table and indented using bullet points (either * or - ) according to the heading type.
 
