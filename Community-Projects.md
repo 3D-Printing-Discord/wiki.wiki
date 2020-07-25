@@ -5,9 +5,18 @@ This page is limited to **completed projects** from members of the community. If
 *****
 
 ****Table of Contents****
+* [Deltesian](https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects#Deltesian)
 * [Doot Changer](https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects#doot-changer)
-* [USB C Print Head Breakout Board](https://github.com/3DprinterDiscord/wiki/wiki/Community-Projects#usb-c-print-head-breakout-board)
 *****
+
+## Deltesian
+**Author:** *bornity#0001*
+
+Brief Description
+
+ - [Link Title](www.google.com)
+
+***
 
 ## Doot Changer
 **Author:** *Amy#8410*
@@ -18,15 +27,6 @@ The Doot changer is a budget oriented tool-changer printed based on the hypercub
  - [Youtube Video](https://www.youtube.com/watch?v=DTPmybugtM0)
  - [Github Link](https://github.com/AmyTheCute/The-Doot-Changer)
  - [Patreon Link](https://www.patreon.com/WobblyEmily?fan_landing=true)
-
-***
-
-## USB C Print Head Breakout Board
-**Author:** *Liria ^(;,;)^#0001*
-
-The USB C Print Head Breakout Board is a PCB that allows you to use a single off the shelf USB Type C cable to connect the printer control board to the print head with support for two independently controlled fans, a heater cartridge, thermistor, a single stepper motor and a BLTouch or other Z probe. 
-
- - [GitHub Link](https://github.com/notLiria/USB-C-Breakout)
 
 ***
 
