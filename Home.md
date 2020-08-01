@@ -128,5 +128,3 @@ We also recommend joining our discord server if you haven't already!
   * [PTFE Temperatures](https://github.com/3DprinterDiscord/wiki/wiki/PTFE-Temperatures)
   * [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
 * [Bowden Tubing](https://github.com/3DprinterDiscord/wiki/wiki/Bowden-Tubing)
-
-**Current Number of Pages on Wiki:** *44*
