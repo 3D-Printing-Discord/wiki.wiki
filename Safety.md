@@ -29,7 +29,7 @@ Some examples of these issues in situ:
 * CR6: [lots of smoke coming from power supply](https://twitter.com/3DPBelgian/status/1298680193259839489?s=19), appears to be due to a [loose screw rattling around inside](https://twitter.com/3DPBelgian/status/1299016187892899840)
 * CR6: [switch smoking](https://twitter.com/3DPBelgian/status/1298218799313965056)
 * [Video of one catching fire](https://www.reddit.com/r/3dprinting/comments/ciwnez/_/)
-* [Motherboard with tinned leads](https://www.reddit.com/r/ender3/comments/awo8ae/psa_check_the_screwed_in_connections_on_the), [why this is an issue](https://reprap.org/wiki/Wire_termination_for_screw_terminals)
+* [Motherboard with tinned leads](https://www.reddit.com/r/ender3/comments/awo8ae/psa_check_the_screwed_in_connections_on_the), info on [why this is an issue](https://reprap.org/wiki/Wire_termination_for_screw_terminals)
 * [Cables caught fire](https://www.reddit.com/r/3dprinting/comments/bxxjsw/_/)
 * [More cables caught fire](https://www.reddit.com/r/3Dprinting/comments/bxxjsw/creality_printers_is_having_a_fire_sale/eqaeaca?utm_source=share&utm_medium=web2x&context=3)
 * Ender 3: [fake, crimped XT60](https://www.reddit.com/r/3dprinting/comments/b01a7y/_/)
@@ -42,7 +42,7 @@ Some examples of these issues in situ:
 
 
 ### Anet 
-The Anet A8 is notorious for having started several major housefires, [examples](https://discordapp.com/channels/167661427862142976/576557087119769650/595018847552143472) and [discussion](https://www.reddit.com/r/3Dprinting/comments/8cnpad/can_we_sticky_an_anet_a8chinese_prusa_awareness/).
+The Anet A8 is notorious for having started several major housefires, [several examples](https://discordapp.com/channels/167661427862142976/576557087119769650/595018847552143472) and [discussion](https://www.reddit.com/r/3Dprinting/comments/8cnpad/can_we_sticky_an_anet_a8chinese_prusa_awareness/).
 
 
 ### Other 
