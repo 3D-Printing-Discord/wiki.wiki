@@ -7,5 +7,13 @@ Multi Material Downloads: [github repo](https://github.com/CreativeTools/3DBench
 
 [3D Benchy Website](http://www.3dbenchy.com/)
 
+## Standard Settings
+- Scale: 1:1 (unmodified in size, from bow to stern #3DBenchy.stl measures 60.00 mm).
+- Layer height: 0,2 mm
+- Infill: 10%
+- Print speed (extrusion): up to 50 mm/s
+- Print speed (travel): up to 150 mm/s
+- Print nozzle diameter: 0,4 mm
+
 ## Dimensions
 ![#3D Benchy Dimensions](https://github.com/3DprinterDiscord/wiki/raw/master/assets/models/3dbenchy/3d_benchy_dimensions.png)
