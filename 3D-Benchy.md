@@ -1,0 +1,1 @@
+![#3D Benchy Dimensions](https://github.com/3DprinterDiscord/wiki/raw/master/assets/models/3dbenchy/3d_benchy_dimensions.png)
