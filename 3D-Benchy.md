@@ -15,5 +15,8 @@ Multi Material Downloads: [github repo](https://github.com/CreativeTools/3DBench
 - Print speed (travel): up to 150 mm/s
 - Print nozzle diameter: 0,4 mm
 
+## Features
+![#3D Benchy Features Explained](https://github.com/3DprinterDiscord/wiki/raw/master/assets/models/3dbenchy/3d_benchy_features.png)
+
 ## Dimensions
 ![#3D Benchy Dimensions](https://github.com/3DprinterDiscord/wiki/raw/master/assets/models/3dbenchy/3d_benchy_dimensions.png)
