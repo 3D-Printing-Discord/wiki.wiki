@@ -21,10 +21,13 @@ Some manufacturers (such as Creality and Anet) also turn off software safety fea
 ### Creality
 Known recurring issues with creality machines include:
 * Thermal runnaway protection disabled by default
+* Dodgy volt comverter
 * Poor stress relief on cables causing wear and subsequent fires
 * Cheap, crimped fake XT60 connectors (these connectors are designed to be soldered so they release if heated. This is now more of a legacy issue (after overwhelming community outrage Creality fixed this one issue), but there is still old stock being sold).
 
 Some examples of these issues in situ:
+
+* [Fire at volt comverter](https://twitter.com/AngryWarkocki/status/1305879858342432768?s=19)
 * [Board sparked](https://imgur.com/gallery/QciNtbA)
 * CR6: [lots of smoke coming from power supply](https://twitter.com/3DPBelgian/status/1298680193259839489?s=19), appears to be due to a [loose screw rattling around inside](https://twitter.com/3DPBelgian/status/1299016187892899840)
 * CR6: [switch smoking](https://twitter.com/3DPBelgian/status/1298218799313965056)
