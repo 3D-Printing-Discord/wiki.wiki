@@ -27,6 +27,7 @@ Known recurring issues with creality machines include:
 
 Some examples of these issues in situ:
 
+* [Sparks at USB port](https://twitter.com/joeltelling/status/1307208275323092993?s=19)
 * [Fire at volt comverter](https://twitter.com/AngryWarkocki/status/1305879858342432768?s=19)
 * [Board sparked](https://imgur.com/gallery/QciNtbA)
 * CR6: [lots of smoke coming from power supply](https://twitter.com/3DPBelgian/status/1298680193259839489?s=19), appears to be due to a [loose screw rattling around inside](https://twitter.com/3DPBelgian/status/1299016187892899840)
