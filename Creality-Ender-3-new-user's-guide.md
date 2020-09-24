@@ -39,7 +39,7 @@ _For more information about acceptable PTFE temperatures see the [PTFE Temperatu
 Filament stuck or hotend won't extrude? [check out this video](https://www.youtube.com/watch?v=-vH_spN5wyw)
 
 ## Printing
-### Analysing Print
+### Analyzing Prints
 
 * [/u/TPJ_)](https://reddit.com/u/TPJ_) "Bookmark this and read it hourly" ([https://www.simplify3d.com/support/print-quality-troubleshooting/](https://www.simplify3d.com/support/print-quality-troubleshooting/))
 * if you are a non-reading generation, you can ask [these guys](https://www.reddit.com/r/fixmyprint) for help, they're going to want to know print speed, filament type, layer height, so they can help you find tune settings. I recommend that you should contribute something to them for their advice.
