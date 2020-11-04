@@ -54,7 +54,7 @@ As such, many low cost printers do not have Thermal Runaway Protection enabled b
 
 ## How do I test whether thermal runaway protection works on my printer?
 
-First of all, ask your printer manufacturer whether they support Thermal Runaway Protection out of the box. Unfortunately, some manufacturers claimed they do in the past but really did not. So for low cost printers in particular, or if you build your own firmware to ensure that this essential safety feature is enabled, you want to test whether it works correctly.
+First of all, ask your printer manufacturer whether they support Thermal Runaway Protection out of the box. Unfortunately, some manufacturers claimed they do in the past but really did not. So for low cost printers in particular, or if you build your own firmware to ensure that this essential safety feature is enabled, you want to test whether it works correctly. Before you take the pains to test yourself, a list of printers that are known to have Thermal Runaway Protection or other safety features such as Min/Max temp disabled is available here, at the Octoprint community. https://community.octoprint.org/t/printers-known-to-ship-with-broken-or-unsafe-firmware/25911
 
 The next step is to check what the firmware believes about Thermal Runaway protection.
 
