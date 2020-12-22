@@ -2,9 +2,9 @@ On this page you will find a categorised list along with an A-Z index of wiki pa
 
 We also recommend joining our discord server if you haven't already!
 
-## Join the 3D Printers Discord Server here:
+## Join the 3D Printing Discord Server here:
 
-[3D Printers Discord Server](https://discord.gg/fKWjR5T)
+[3D Printing Discord Server](https://discord.gg/fKWjR5T)
 
 *****
 ## Table Of Contents
