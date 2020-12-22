@@ -47,10 +47,10 @@ The nozzle has a small (often sub millimetre) bore, and allows molten plastic to
 ## Comparison Of Popular Hotends
 There are several popular hotends on the market.
 ### E3D - V6
-<img src="https://github.com/3DprinterDiscord/wiki/blob/master/assets/hotends/e3d/v6closeup_1024.png" width="200">
+<img src="https://github.com/3DprinterDiscord/wiki/blob/master/assets/hotends/e3d/v6closeup_1024.png" height="300">
 
 ### Slice Engineering - Mosquito
-
+<img src="https://github.com/3DprinterDiscord/wiki/blob/master/assets/hotends/slice/mosquito_1024.png" height="240">
 
 ### Trianglelabs - V6
 |   Name   |       Dragon       |
