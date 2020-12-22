@@ -58,4 +58,4 @@ There are several popular hotends on the market.
 | Price | 60 GBP / 75 USD |
 
 
-### Microswiss - ?? 
+### Microswiss - (Drop in replacements) 
