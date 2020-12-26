@@ -25,7 +25,7 @@ Known recurring issues with creality machines include:
 * Poor stress relief on cables causing wear and subsequent fires
 * Cheap, crimped fake XT60 connectors (these connectors are designed to be soldered so they release if heated. This is now more of a legacy issue (after overwhelming community outrage Creality fixed this one issue), but there is still old stock being sold).
 
-Some examples of these issues in situ:
+Some examples of these issues:
 
 * [Sparks at USB port](https://twitter.com/joeltelling/status/1307208275323092993?s=19)
 * [Fire at volt converter](https://twitter.com/AngryWarkocki/status/1305879858342432768?s=19)
@@ -38,7 +38,7 @@ Some examples of these issues in situ:
 * [More cables caught fire](https://www.reddit.com/r/3Dprinting/comments/bxxjsw/creality_printers_is_having_a_fire_sale/eqaeaca?utm_source=share&utm_medium=web2x&context=3)
 * Ender 3: [fake, crimped XT60](https://www.reddit.com/r/3dprinting/comments/b01a7y/_/)
 * Ender 3: [more fake, crimped XT60](https://www.reddit.com/r/3dprinting/comments/dqdseu/_/)
-* Ender 3: [yet more fake, crimped XT60](https://www.reddit.com/r/3dprinting/comments/cox7eu/_/)
+* Ender 3: [even more fake, crimped XT60](https://www.reddit.com/r/3dprinting/comments/cox7eu/_/)
 * Ender 3: [control box smoking](https://www.reddit.com/r/3dprinting/comments/bz4jm0/_/)
 * Ender 3: [nearly burned house down](https://www.reddit.com/r/3dprinting/comments/ciucio/_/)
 * CR10s [MOSFET fire](https://www.reddit.com/r/3dprinting/comments/e0fd1b/_/)
