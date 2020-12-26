@@ -1,5 +1,7 @@
 On this page you will find a categorised list along with an A-Z index of wiki pages to make it easier to browse. You can return to this homepage at any time via the page footer or sidebar.
 
+Please note pages without a link are pages which do not exist yet but need creating.
+
 We also recommend joining our discord server if you haven't already!
 
 ## Join the 3D Printing Discord Server here:
