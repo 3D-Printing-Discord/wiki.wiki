@@ -100,10 +100,10 @@ We also recommend joining our discord server if you haven't already!
   * [Filaments](https://github.com/3DprinterDiscord/wiki/wiki/Filaments)
   * [Resin](https://github.com/3DprinterDiscord/wiki/wiki/Resin)
 * [Motion Systems](https://github.com/3DprinterDiscord/wiki/wiki/Motion-Systems)
-  * Rails
+  * Linear Guides
     * Rods and Bearings
     * V Wheels
-    * Linear Rails 
+    * Rails 
   * Leadscrews and Ballscrews
   * Belts
   * Pulleys
