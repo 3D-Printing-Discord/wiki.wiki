@@ -22,7 +22,7 @@ These are just the top pics, more options are discussed below, please note that 
 
 # CAD /CAM/ Parametric Design
 
-CAD heavily excels with mechanical designs, where the object is defined by measurements, angles, tolerances, quicker to revision
+CAD excels most with mechanical designs, where the object is defined by measurements, angles, tolerances, quicker to revision
 
 |Program|OS|Price|Notes/Tutorials|
 :--|:--|:--|:--|
@@ -36,10 +36,12 @@ CAD heavily excels with mechanical designs, where the object is defined by measu
 |[Rhino 3D](https://www.rhino3d.com/)| Windows, Mac | Paid | Tutorials: [Basics](http://www.rhino3d.com/getting-started), [Preparing for 3D Printing](https://wiki.mcneel.com/rhino/3dprinting), [Prepare your model for 3D Printing with Rhinoceros](https://www.sculpteo.com/en/tutorial/prepare-your-model-3d-printing-rhinoceros/), [Advanced Rhino and Grasshopper recorded college classes](https://www.youtube.com/user/nsenske/playlists) |
 |[STLBuilder](https://github.com/blackcodetavern/STLBuilder)| |Open source|Generate models using mathematical formulas for the position of points in space. Then combine the model parts in a Javascript (the code blocks themselves are again model parts + recursion supported). STL download. |
 
+A note or reference could be added here about newer lidar capabilities such as the ones available on recent phones|
+:--:|
 
 # Sculpting
 
-3D sculpting, think of having a virtual ball of clay, your pinching it, smoothing it, pulling it to make something heavily organic looking such as a person, a creature, etc
+3D sculpting, think of having a virtual ball of clay, and pinching it, smoothing it, pulling it to make something heavily organic looking such as a person, a creature, etc
 
 |Program|OS|Price|Notes/Tutorials|
 :--|:--|:--|:--|
