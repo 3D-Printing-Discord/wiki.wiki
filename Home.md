@@ -75,8 +75,8 @@ We also recommend joining our discord server if you haven't already!
 
 ### Print Host Software
 * [OctoPrint](https://github.com/3DprinterDiscord/wiki/wiki/Octoprint)
-* Pronterface
-* RepetierHost
+* [Pronterface](https://www.pronterface.com/)
+* [RepetierHost](https://www.repetier.com/)
 
 ## Firmware
 
