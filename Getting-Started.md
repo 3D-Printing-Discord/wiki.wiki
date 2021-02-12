@@ -160,6 +160,6 @@ More communities:
 
 * /u/Devtholt keeps a [Multireddit](https://old.reddit.com/user/Devtholt/m/3d_printing/) of all 3d printing subreddits including some specifically for help, or tailored to certain printers or printer manufacturers. Also has some subs that are related to 3D printing peripherally, such as /r/lasercutting and /r/CNC
  
-* 3D Printers [Discord](https://discord.gg/huvWHBq) is great platform for troubleshooting and socialising. 
+* The [3D Printing Discord](https://discord.gg/huvWHBq) is great platform for troubleshooting and socialising. 
 
 * RepRap [Forums](https://reprap.org/forum/) are an older and less active community in forum format.
