@@ -1,3 +1,5 @@
+[[Materials]] > [[Filaments]]
+
 This page contains a list of specific proven 3D Printer filaments. For information about filament material types please see the [filaments](https://github.com/3DprinterDiscord/wiki/wiki/Materials#filaments) section of the [materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials) page.
 
 *****
