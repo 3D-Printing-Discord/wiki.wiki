@@ -92,41 +92,29 @@ We also recommend joining our discord server if you haven't already!
 ### G Code
 * [G Code](https://github.com/3DprinterDiscord/wiki/wiki/G-Code)
 
-## Hardware
+## Contents [Beta]
 
-### Motion Systems and Printing Methods
-* [Hardware and Upgrades](https://github.com/3DprinterDiscord/wiki/wiki/Hardware-and-Upgrades)
-* [Materials](https://github.com/3DprinterDiscord/wiki/wiki/Materials)
-  * [Filaments](https://github.com/3DprinterDiscord/wiki/wiki/Filaments)
-  * [Resin](https://github.com/3DprinterDiscord/wiki/wiki/Resin)
-* [Motion Systems](https://github.com/3DprinterDiscord/wiki/wiki/Motion-Systems)
-  * Linear Guides
-    * Rods and Bearings
-    * V Wheels
-    * Rails 
-  * Leadscrews and Ballscrews
-  * Belts
-  * Pulleys
-  * Lubrication
-* [Types of Printing](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing)
-
-### Electronics
-* [Mainboards](https://github.com/3DprinterDiscord/wiki/wiki/Mainboards)
-  * [Stepper Drivers](https://github.com/3DprinterDiscord/wiki/wiki/Stepper-Drivers)
-* [Heater Cartridges](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Cartridges)
-* [Heated Beds](https://github.com/3DprinterDiscord/wiki/wiki/Heated-Beds)
-* [Power Supply Unit](https://github.com/3DprinterDiscord/wiki/wiki/Power-Supply-Unit)
-* [Stepper Motors](https://github.com/3DprinterDiscord/wiki/wiki/Stepper-Motors)
-* [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
-
-### Extrusion Systems
-* [Extruders](https://github.com/3DprinterDiscord/wiki/wiki/Extruders)
-* [Hotends](https://github.com/3DprinterDiscord/wiki/wiki/Hotends)
-  * [Heatbreak](https://github.com/3DprinterDiscord/wiki/wiki/Heatbreak)
-  * [Heater Blocks](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Blocks)
-  * [Heater Cartridges](https://github.com/3DprinterDiscord/wiki/wiki/Heater-Cartridges)
-  * [Heatsink](https://github.com/3DprinterDiscord/wiki/wiki/Heatsink)
-  * [Nozzles](https://github.com/3DprinterDiscord/wiki/wiki/Nozzles)
-  * [PTFE Temperatures](https://github.com/3DprinterDiscord/wiki/wiki/PTFE-Temperatures)
-  * [Temperature Sensors](https://github.com/3DprinterDiscord/wiki/wiki/Temperature-Sensors)
-* [Bowden Tubing](https://github.com/3DprinterDiscord/wiki/wiki/Bowden-Tubing)
+- [[Home]]
+    - [[Extrusion Systems]]
+        - [[Extruders]]
+        - [[Hotends]]
+            - [[Nozzles]]
+            - [[PTFE Temperatures]]
+            - [[Heatsink]]
+            - [[Heater Blocks]]
+            - [[Heatbreak]]
+        - [[Bowden Tubing]]
+    - [[Electronics]]
+        - [[Temperature Sensors]]
+        - [[Stepper Motors]]
+        - [[Power Supply Unit]]
+        - [[Mainboards]]
+            - [[Stepper Drivers]]
+        - [[Heated Beds]]
+        - [[Heater Cartridges]]
+    - [[Motion Systems]]
+    - [[Hardware and Upgrades]]
+    - [[Materials]]
+        - [[Resin]]
+        - [[Filaments]]
+    - [[Types Of Printing]]
