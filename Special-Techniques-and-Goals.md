@@ -1,3 +1,5 @@
+[[Home]] > [[Guides]] > [[Special Techniques and Goals]]
+
 An intro is needed.
 
 ## Food Safety
