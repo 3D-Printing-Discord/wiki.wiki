@@ -1,3 +1,5 @@
+[[Home]] > [[Guides]] > [[Resin Workflow]]
+
 Resin printing is usually regarded as messy and even risky due to exposure to uncured resin, but it doesn't have to be that way. Designing a good workflow for your resin printing setup can nearly eliminate risk, resin exposure, and even cleanup.
 
 One example workflow is given below:
