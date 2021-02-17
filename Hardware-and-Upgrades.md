@@ -1,3 +1,5 @@
+[[Home]] > [[Hardware and Upgrades]]
+
 Printers can be customised (or modded) to improve performance or fix defects.
 
 * [how to install a glass bed](https://letsprint3d.net/2017/07/21/guide-how-to-install-glass-bed/)
