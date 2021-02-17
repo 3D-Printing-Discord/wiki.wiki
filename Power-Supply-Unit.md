@@ -1,4 +1,4 @@
-[[Home]] > [[Electroincs]] > [[Power Supply Unit]]
+[[Home]] > [[Electronics]] > [[Power Supply Unit]]
 
 The Power Supply Unit, or PSU provides power to the printers electronic parts. The PSU takes an AC input, and provides the DC output required by the printer's electronics. 
 
