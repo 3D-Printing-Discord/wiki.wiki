@@ -1,3 +1,5 @@
+[[Home]] > [[Guides]] > [[Printers]]
+
 To follow the pace of printer development and allow more streamlined discussion, /r/3Dprinting now stickies a post each month with up-to-date printer recommendations. Please read this month's sticky for current recommendations or to ask questions about a printer you are considering.
 
 This page may be outdated. You can help by expanding upon it or editing it to reflect current changes. For more details on how to contribute to this wiki see the [how to contribute](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki) page.|
