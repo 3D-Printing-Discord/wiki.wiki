@@ -48,22 +48,6 @@ We also recommend joining our discord server if you haven't already!
 ### Licensing
 * [Licensing](https://github.com/3DprinterDiscord/wiki/wiki/Licensing)
 
-## Guides
-
-### Getting Started
-* [Getting Started](https://github.com/3DprinterDiscord/wiki/wiki/Getting-Started)
-
-### Miscellaneous Guides
-* [Creality Ender 3 new user's guide](https://github.com/3DprinterDiscord/wiki/wiki/Creality-Ender-3-new-user's-guide)
-* [Post Processing](https://github.com/3DprinterDiscord/wiki/wiki/Post-Processing)
-* [Printer Setup](https://github.com/3DprinterDiscord/wiki/wiki/Printer-Setup)
-* [Printers](https://github.com/3DprinterDiscord/wiki/wiki/Printers)
-* [Printing, Model Hosting and Design Services](https://github.com/3DprinterDiscord/wiki/wiki/Printing,-Model-Hosting-and-Design-Services)
-* [Resin Workflow](https://github.com/3DprinterDiscord/wiki/wiki/Resin-Workflow)
-* [Safety](https://github.com/3DprinterDiscord/wiki/wiki/Safety)
-* [Special Techniques and Goals](https://github.com/3DprinterDiscord/wiki/wiki/Special-Techniques-and-Goals)
-* [Troubleshooting and Calibration](https://github.com/3DprinterDiscord/wiki/wiki/Troubleshooting-and-Calibration)
-
 ## Contents [Beta]
 This content list is auto-generated. Do not manually edit - your edits will be overwritten.
 
@@ -77,6 +61,17 @@ This content list is auto-generated. Do not manually edit - your edits will be o
             - [[Heater Blocks]]
             - [[Heatbreak]]
         - [[Bowden Tubing]]
+    - [[Guides]]
+        - [[Printer Setup]]
+        - [[Post Processing]]
+        - [[Resin Workflow]]
+        - [[Printers]]
+        - [[Special Techniques and Goals]]
+        - [[Printing, Model Hosting and Design Services]]
+        - [[Creality Ender 3 new user's guide]]
+        - [[Troubleshooting and Calibration]]
+        - [[Getting Started]]
+        - [[Safety]]
     - [[Electronics]]
         - [[Temperature Sensors]]
         - [[Stepper Motors]]
