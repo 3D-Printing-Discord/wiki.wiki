@@ -1,3 +1,5 @@
+[[Home]] > [[Software]] > [[Slicers]]
+
 Slicing software takes a 3d model and turns it into instructions for the 3D printer. The instructions are generally exported in GCode which essentially is a list of locations to move to, amount of filament to extrude, etc. 
 
 This page may be outdated. You can help by expanding upon it or editing it to reflect current changes. For more details on how to contribute to this wiki see the [how to contribute](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki) page.|
