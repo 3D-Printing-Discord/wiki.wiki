@@ -1,3 +1,5 @@
+[[Home]] > [[Extrusion Systems]] > [[Extruders]]
+
 A 3D printer extruder (with [FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff)) is the part of the printer that pushes [filament](https://github.com/3DprinterDiscord/wiki/wiki/Filaments#filament-is-the-material-used-in-fdm-printers-and-comes-in-a-range-of-different-materials-colours-and-sizes) through the [heated nozzle](https://github.com/3DprinterDiscord/wiki/wiki/Hotends). There are multiple types of extruders as well as some ambiguities to avoid.
 
 ## Simple/Ungeared Extruders
@@ -6,7 +8,7 @@ An example of a simpler extruder is a single drive gear extruder, such as the on
 
 ## Dual Drive
 
-Dual Drive extruders have two gears on either side of the filament, as opposed to a single gear and bearing. This allows the extruder to grip on the the filament more reliably, making it less likely to slip.
+Dual Drive extruders have two gears on either side of the filament, as opposed to a single gear and bearing. This allows the extruder to grip on the filament more reliably, making it less likely to slip.
 
 ## Gearing
 
