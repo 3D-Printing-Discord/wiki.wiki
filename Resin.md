@@ -1,3 +1,5 @@
+[[Home]] > [[Materials]] > [[Resin]]
+
 Resin printing involves curing a liquid resin by exposing it to an energy source which will trigger a hardening process. Usually this energy is a UV light source, though some resin printers use visible light as well.
 
 When compared to FDM printing, resin printers often allow for much finer details because the process doesn't depend on heavy moving parts to deposit the plastic, and because resin solidification can be controlled to a much finer degree. In the case of SLA printing the only moving part used for the imaging is the actuator for the mirror. For DLP, there are no moving parts for the imaging process. Both types of resin printing use a motor for the Z axis.
