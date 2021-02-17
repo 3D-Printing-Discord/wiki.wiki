@@ -64,35 +64,8 @@ We also recommend joining our discord server if you haven't already!
 * [Special Techniques and Goals](https://github.com/3DprinterDiscord/wiki/wiki/Special-Techniques-and-Goals)
 * [Troubleshooting and Calibration](https://github.com/3DprinterDiscord/wiki/wiki/Troubleshooting-and-Calibration)
 
-## Software
-
-### Making Models
-* [Making Models for 3D Printing](https://github.com/3DprinterDiscord/wiki/wiki/Making-Models-for-3D-Printing)
-
-### Slicers
-* [Slicers](https://github.com/3DprinterDiscord/wiki/wiki/Slicers)
-* [Non Planar Printing](https://github.com/3DprinterDiscord/wiki/wiki/Non-Planar-Printing)
-
-### Print Host Software
-* [OctoPrint](https://github.com/3DprinterDiscord/wiki/wiki/Octoprint)
-* [Pronterface](https://www.pronterface.com/)
-* [RepetierHost](https://www.repetier.com/)
-
-## Firmware
-
-### Firmware Options
-* [Firmware](https://github.com/3DprinterDiscord/wiki/wiki/Firmware)
-  * Marlin
-  * Klipper
-  * RepRap Firmware
-
-### Features
-* [Thermal Runaway Protection](https://github.com/3DprinterDiscord/wiki/wiki/Thermal-Runaway-Protection)
-
-### G Code
-* [G Code](https://github.com/3DprinterDiscord/wiki/wiki/G-Code)
-
 ## Contents [Beta]
+This content list is auto-generated. Do not manually edit - your edits will be overwritten.
 
 - [[Home]]
     - [[Extrusion Systems]]
@@ -112,9 +85,17 @@ We also recommend joining our discord server if you haven't already!
             - [[Stepper Drivers]]
         - [[Heated Beds]]
         - [[Heater Cartridges]]
+    - [[GCode]]
     - [[Motion Systems]]
+    - [[Software]]
+        - [[Making Models for 3D Printing]]
+        - [[Slicers]]
+        - [[Non Planar Printing]]
+        - [[OctoPrint]]
     - [[Hardware and Upgrades]]
     - [[Materials]]
         - [[Resin]]
         - [[Filaments]]
+    - [[Firmware]]
+        - [[Thermal Runaway Protection]]
     - [[Types Of Printing]]
