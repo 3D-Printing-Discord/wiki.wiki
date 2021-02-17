@@ -1,3 +1,5 @@
+[[Home]] > [[Firmware]]
+
 Firmware is software which governs the behaviour of hardware devices. In contrast with drivers, firmware is used on the device itself and is part of the device, whereas drivers talk to the device to get it to do stuff. In 3D printers, the firmware often is also capable of running a print program by itself by executing a [G-code](https://github.com/3DprinterDiscord/wiki/wiki/G-Code) file.
 
 This page is incomplete. You can help by expanding upon it. For more details on how to contribute to this wiki see the [how to contribute](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki) page.|
