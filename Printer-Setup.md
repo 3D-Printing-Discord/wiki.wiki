@@ -1,3 +1,5 @@
+[[Home]] > [[Guides]] > [[Printer Setup]]
+
 Setting up your printer correctly is essential in achieving high quality and dimensionally accurate prints! This page goes through some common issues you will encounter when first setting up an [FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff) 3D printer.
 
 This page is incomplete. You can help by expanding upon it. For more details on how to contribute to this wiki see the [how to contribute](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki) page.|
