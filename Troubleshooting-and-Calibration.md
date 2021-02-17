@@ -1,3 +1,5 @@
+[[Home]] > [[Guides]] > [[Troubleshooting and Calibration]]
+
 This page is about printer troubleshooting and calibration. A more in-depth introduction is needed.
 
 This page is incomplete. You can help by expanding upon it. For more details on how to contribute to this wiki see the [how to contribute](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki) page.|
