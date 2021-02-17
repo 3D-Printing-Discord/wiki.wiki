@@ -1,4 +1,4 @@
-[[Home]] > [[Electronincs]] > [[Temperature Sensors]]
+[[Home]] > [[Electronics]] > [[Temperature Sensors]]
 
 Temperature Sensors are used to measure the current temperature of a printers heated parts, such as Hotends, Heated Beds, and Enclosures. This sensor is typically a Thermistor, however, RTDs are also used. 
 
