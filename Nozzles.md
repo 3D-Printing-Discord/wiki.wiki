@@ -1,6 +1,8 @@
-<img align="right" src="https://github.com/3DprinterDiscord/wiki/blob/master/assets/hotends/slice/vanadium_1024.png" height="300">
+[[Home]] > [[Extrusion Systems]] > [[Hotends]] > [[Nozzles]]
 
 Positioned at the end of the [Hotend](https://github.com/3DprinterDiscord/wiki/wiki/Hotends), the nozzle is the part of a 3D printer ([FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff)) where material is [extruded](https://github.com/3DprinterDiscord/wiki/wiki/Extruders#extruders) from. Nozzles are made of various materials, and have different sized bore diameters to suit different applications.
+
+<img align="right" src="https://github.com/3DprinterDiscord/wiki/blob/master/assets/hotends/slice/vanadium_1024.png" height="300">
 
 This page is incomplete. You can help by expanding upon it. For more details on how to contribute to this wiki see the [how to contribute](https://github.com/3DprinterDiscord/wiki/wiki/How-to-contribute-to-this-wiki) page.|
 :--:|
