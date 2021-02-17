@@ -9,33 +9,6 @@ We also recommend joining our discord server if you haven't already!
 [3D Printing Discord Server](https://discord.gg/fKWjR5T)
 
 *****
-## Table Of Contents
-
-[Home](https://github.com/3DprinterDiscord/wiki/wiki/Home/)
-* [Join the Server](https://github.com/3DprinterDiscord/wiki/wiki#join-the-3d-printers-discord-server-here)
-* [Table of Contents](https://github.com/3DprinterDiscord/wiki/wiki#table-of-contents)
-* [Sections](https://github.com/3DprinterDiscord/wiki/wiki#sections)
-  * [The Wiki](https://github.com/3DprinterDiscord/wiki/wiki#the-wiki)
-    * [How to Contribute](https://github.com/3DprinterDiscord/wiki/wiki#how-to-contribute)
-    * [Licensing](https://github.com/3DprinterDiscord/wiki/wiki#licensing)
-  * [Guides](https://github.com/3DprinterDiscord/wiki/wiki#guides)
-    * [Getting Started](https://github.com/3DprinterDiscord/wiki/wiki#getting-started)
-    * [Miscellaneous Guides](https://github.com/3DprinterDiscord/wiki/wiki#miscellaneous-guides)
-  * [Software](https://github.com/3DprinterDiscord/wiki/wiki#software)
-    * [Making Models](https://github.com/3DprinterDiscord/wiki/wiki#making-models)
-    * [Slicers](https://github.com/3DprinterDiscord/wiki/wiki#slicers)
-    * [Print Host Software](https://github.com/3DprinterDiscord/wiki/wiki#print-host-software)
-  * [Firmware](https://github.com/3DprinterDiscord/wiki/wiki#firmware)
-    * [Firmware Options](https://github.com/3DprinterDiscord/wiki/wiki#firmware-options)
-    * [Features](https://github.com/3DprinterDiscord/wiki/wiki#features)
-    * [G Code](https://github.com/3DprinterDiscord/wiki/wiki#g-code)
-  * [Hardware](https://github.com/3DprinterDiscord/wiki/wiki#hardware)
-    * [Motion Systems and Printing Methods](https://github.com/3DprinterDiscord/wiki/wiki#motion-systems-and-printing-methods)
-    * [Electronics](https://github.com/3DprinterDiscord/wiki/wiki#electronics)
-    * [Extrusion Systems](https://github.com/3DprinterDiscord/wiki/wiki#extrusion-systems)
-* [Index (A-Z)](https://github.com/3DprinterDiscord/wiki/wiki#index-a-z)
-* [Current Number of Pages on Wiki](https://github.com/3DprinterDiscord/wiki/wiki#current-number-of-pages-on-wiki)
-*****
 
 # Sections
 
