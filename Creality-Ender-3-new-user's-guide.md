@@ -1,3 +1,5 @@
+[[Home]] > [[Guides]] > [[Creality Ender 3 new user's guide]]
+
 This wiki page aims to provide a resource for new users of the Ender 3.
 
 ## Assembly
