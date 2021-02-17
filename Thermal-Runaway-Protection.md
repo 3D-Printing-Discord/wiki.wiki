@@ -1,3 +1,5 @@
+[[Home]] > [[Firmware]] > [[Thermal Runaway Protection]]
+
 Thermal Runaway Protection is an essential safety feature usually provided by your 3D Printer [firmware](https://github.com/3DprinterDiscord/wiki/wiki/Firmware). It will avoid excessive heating which can lead to electrical or thermal fires, and you should test whether it works on your printer before you print for longer times.
 
 ## Why do I want thermal runaway protection?
