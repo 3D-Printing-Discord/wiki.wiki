@@ -1,3 +1,5 @@
+[[Home]] > [[Extrusion Systems]] > [[Hotends]]
+
 The hotend is the part of an [FFF](https://github.com/3DprinterDiscord/wiki/wiki/Types-of-Printing#fff) 3D printer which melts down the [filament](https://github.com/3DprinterDiscord/wiki/wiki/Filaments#filament-is-the-material-used-in-fdm-printers-and-comes-in-a-range-of-different-materials-colours-and-sizes) to be [extruded](https://github.com/3DprinterDiscord/wiki/wiki/Extruders) and is intended to maintain a consistent, accurate temperature for successful prints.
 
 <img align="right" src="https://github.com/3DprinterDiscord/wiki/blob/master/assets/hotends/e3d/e3dv6_1024.png" height="300">
