@@ -1,4 +1,4 @@
-[[Home]] > [[Guides]] > [[Resin Workflow]]
+[[Home]] > [[Guides]] > [[Safety]]
 
 This page is incomplete and needs an introduction.
 
