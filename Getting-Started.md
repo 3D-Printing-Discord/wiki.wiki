@@ -1,3 +1,5 @@
+[[Home]] > [[Guides]] > [[Getting Started]]
+
 If you're new around here, welcome! We thought we'd put a few links together to springboard your foray into the fabulous (and sometimes frustrating!) world of 3D printing. :)
 
 ## Why 3D Printing?  
