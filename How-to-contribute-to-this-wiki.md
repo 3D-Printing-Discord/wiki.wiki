@@ -1,3 +1,5 @@
+[[Wiki Specific]] > [[How to contribute to this wiki]]
+
 Contribution is currently restricted to members of the Discord server with the “Regular Contributor” role only. Once the wiki is established it is intended that any regular member of the Discord server will be able to contribute.
 
 Please note that **bots will only update their internal version of this wiki once every 6 hours** and so changes here may take some time to trickle down to the server commands.
