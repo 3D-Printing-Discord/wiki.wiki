@@ -1,5 +1,3 @@
-[[Home]] > [[Wiki Specific]] > [[Home]]
-
 On this page you will find a categorised list along with an A-Z index of wiki pages to make it easier to browse. You can return to this homepage at any time via the page footer or sidebar.
 
 Pages without a link are pages which do not exist yet but need creating.
