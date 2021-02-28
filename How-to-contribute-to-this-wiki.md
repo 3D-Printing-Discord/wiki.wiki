@@ -1,4 +1,4 @@
-[[Wiki Specific]] > [[How to contribute to this wiki]]
+[[Home]] > [[Wiki Specific]] > [[How to contribute to this wiki]]
 
 Contribution is currently restricted to members of the Discord server with the “Regular Contributor” role only. Once the wiki is established it is intended that any regular member of the Discord server will be able to contribute.
 
