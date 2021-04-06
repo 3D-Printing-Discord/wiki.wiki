@@ -37,6 +37,8 @@ CAD excels most with mechanical designs, where the object is defined by measurem
 |[Autodesk Inventor](https://www.autodesk.com/products/inventor/overview)| | |Natively supports STL's, but most often used for subtractive manufacturing methods|
 |[Rhino 3D](https://www.rhino3d.com/)| Windows, Mac | Paid | Tutorials: [Basics](http://www.rhino3d.com/getting-started), [Preparing for 3D Printing](https://wiki.mcneel.com/rhino/3dprinting), [Prepare your model for 3D Printing with Rhinoceros](https://www.sculpteo.com/en/tutorial/prepare-your-model-3d-printing-rhinoceros/), [Advanced Rhino and Grasshopper recorded college classes](https://www.youtube.com/user/nsenske/playlists) |
 |[STLBuilder](https://github.com/blackcodetavern/STLBuilder)| |Open source|Generate models using mathematical formulas for the position of points in space. Then combine the model parts in a Javascript (the code blocks themselves are again model parts + recursion supported). STL download. |
+|[Mandelbulb](https://www.mandelbulb.com/3d-fractal-art-mandelmorphs/)| |Open source|Generate 3D fractals |
+
 
 A note or reference could be added here about newer lidar capabilities such as the ones available on recent phones|
 :--:|
@@ -57,7 +59,7 @@ A note or reference could be added here about newer lidar capabilities such as t
 |Various Programs | | | [Gnomon workshop (Paid)](https://www.thegnomonworkshop.com/) |
 |[Sculptura](https://sculptura.app/)| Mac, IOS | Paid (low cost) | robust clay sculpting. Particularly recommended with iPad pro+ apple pen|
 
-#Hard-Surface Modelling
+# Hard-Surface Modelling
 
 3D modelling when you think of those interesting artistic buildings or those pieces of terrain for on a game table, 3D modelling was behind the scenes, not as heavily defined process as CAD
 
