@@ -17,7 +17,7 @@ This guide was written in January 2023. Feel free to suggest additions and impro
 
 ## Which version to use
 
-A lot of printer manufacturers provide a skinned version of Cura with the printers they ship. This is fine and allowed under the open source license, but unfortunately these versions are often outdated and lack the latest features. These versions may be the only source of printer profiles for a given machine, but often community provided profiles in the upstream release match or exceed the quality of these profiles. See "Creating printer profiles" below.
+A lot of printer manufacturers provide a skinned version of Cura with the printers they ship. This is fine and allowed under the open source license, but unfortunately these versions are often outdated and lack the latest features. These versions may be the only source of printer profiles for a given machine, but often community provided profiles in the upstream release match or exceed the quality of these profiles. See [Creating printer profiles](#creating-printer-profiles) below.
 
 My general recommendation is to use the latest stable version of Cura, downloading from the [Cura GitHub releases](https://github.com/UltiMaker/Cura/releases) page for a new install. Cura will prompt you when updates are available. If you are adventurous, you can try out beta and the occassional alpha release -- but only if you know what you are getting yourself into. Some people report that updating Cura can delete your settings, but I have not had that happen to me. See "Backups" below!
 
@@ -38,8 +38,8 @@ If you want to modify an existing profile, it may help to use the Import Export 
 
 ## Settings
 
- * Firmware retraction is set to 6.5mm. This is fine for printers with a bowden style extrusion system. For direct extrusion you want to reduce this. If you want to use firmware retraction, install the Printer Settings plugin (see below).
- * Support Z distance may need adustment if you find supports too hard to remove. They are set for soluble supports, where the support Z distance can be quite low.
+ * Firmware retraction is set to 6.5mm. This is fine for printers with a Bowden style extrusion system. For direct extrusion you want to reduce this. If you want to use firmware retraction, install the Printer Settings plugin (see below).
+ * Support Z distance may need adjustment if you find supports too hard to remove. They are set for soluble supports, where the support Z distance can be quite low.
  * Acceleration control assumes acceleration set to be in mm/s^2. RepRapFirmware (RRF) uses mm/min^2 for acceleration so values will be too low when using RRF based printers.
 
 ## Plugins
@@ -78,7 +78,7 @@ These are some plugins I have found useful in the past. You may >not need any or
 
 ### Direct Upload
 
-For different firmware/GCode Senders, you can install plugins to interface directly with the printer over the network. Please note that if you have multiple printers requiring different of these plugins, it may cause weirdness in the UI when picking an uploader. The plugins also add the ability to control a printer remotely using the builtin remote control features of Octoprint/RepRapFirmware/Klipper
+For different network printer controllers/GCode Senders, you can install plugins to interface directly with the printer over the network. Please note that if you have multiple printers requiring different of these plugins, it may cause weirdness in the UI when picking an uploader. The plugins also add the ability to control a printer remotely using the builtin remote control features of Octoprint/RepRapFirmware/Klipper
 
  * [OctoPrint Plugin](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/OctoPrintPlugin) for use with [OctoPrint](https://www.octoprint.org)
  * [RepRapFirmware Plugin](https://marketplace.ultimaker.com/app/cura/plugins/thomas_kriechbaumer/DuetRRFPlugin) for use with [RepRapFirmware's DWC](https://docs.duet3d.com)
