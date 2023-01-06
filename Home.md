@@ -50,6 +50,7 @@ This content list is auto-generated. Do not manually edit - your edits will be o
         - [[Creality Ender 3 new user's guide]]
         - [[Getting Started]]
         - [[Info and Troubleshooting]]
+        - [[Oliofs Cura Setup Guide]]
         - [[Post Processing]]
         - [[Printer Setup]]
         - [[Printers]]
