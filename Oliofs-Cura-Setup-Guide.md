@@ -19,11 +19,11 @@ This guide was written in January 2023. Feel free to suggest additions and impro
 
 A lot of printer manufacturers provide a skinned version of Cura with the printers they ship. This is fine and allowed under the open source license, but unfortunately these versions are often outdated and lack the latest features. These versions may be the only source of printer profiles for a given machine, but often community provided profiles in the upstream release match or exceed the quality of these profiles. See [Creating printer profiles](#creating-printer-profiles) below.
 
-My general recommendation is to use the latest stable version of Cura, downloading from the [Cura GitHub releases](https://github.com/UltiMaker/Cura/releases) page for a new install. Cura will prompt you when updates are available. If you are adventurous, you can try out beta and the occassional alpha release -- but only if you know what you are getting yourself into. Some people report that updating Cura can delete your settings, but I have not had that happen to me. See   * [Backups](#backups) below!
+My general recommendation is to use the latest stable version of Cura, downloading from the [Cura GitHub releases](https://github.com/UltiMaker/Cura/releases) page for a new install. Cura will prompt you when updates are available. If you are adventurous, you can try out beta and the occassional alpha release -- but only if you know what you are getting yourself into. Some people report that updating Cura can delete your settings, but I have not had that happen to me. See [Backups](#backups) below!
 
 ## Saving and re-using settings
 
-Cura does not only have the concept of print files and printer settings, but also _projects_ -- you store a print plate with object(s) and the associated settings in a 3mf file. This allows you to save print specific settings without having to deal with a plethora of slightly different default profiles. I strongly recommend using projects to store tweaked/tuned setups for a given print, it makes life much easier.
+Cura does not only have the concept of print files and printer settings, but also *projects* -- you store a print plate with object(s) and the associated settings in a 3mf file. This allows you to save print specific settings without having to deal with a plethora of slightly different default profiles. I strongly recommend using projects to store tweaked/tuned setups for a given print, it makes life much easier.
 
 ## Backups
 
