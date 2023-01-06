@@ -72,7 +72,7 @@ These are some plugins I have found useful in the past. You may >not need any or
    * [Import Export CSV Profiles](https://marketplace.ultimaker.com/app/cura/plugins/5axes/ImportExportProfiles) for moving profiles around and modifying them a bit more easily. Alternative to the cloud based backups, but requires more manual setup.
  * Tuning Prints
    * [Mesh Tools](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/MeshTools) for simple STL mesh adjustments
-   * [Auto-Orientation](https://marketplace.ultimaker.com/app/cura/plugins/nallath/OrientationPlugin) helps find the orientation with the least amount of supports. May not give you best strength, so use with caution. *
+   * [Auto-Orientation](https://marketplace.ultimaker.com/app/cura/plugins/nallath/OrientationPlugin) helps find the orientation with the least amount of supports. May not give you best strength, so use with caution.
    * [Cylindric Custom Support](https://marketplace.ultimaker.com/app/cura/plugins/5axes/CustomSupportCylinder) if automatic support generation is not providing satisfactory results, this allows you to make your own.
  * Debugging
    * [Extensive Support Logging](https://marketplace.ultimaker.com/app/cura/plugins/UltimakerPackages/ExtensiveSupportLogging) if you want to provide logs when reporting bugs.
