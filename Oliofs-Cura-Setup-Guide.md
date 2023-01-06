@@ -1,4 +1,4 @@
-First of all, take it easy and simple. It's compelling to tweak all the knobs and levers that Cura provides.
+First of all, take it easy and simple. It's compelling to tweak all the knobs and levers that Cura provides. Giving yourself some time to learn what's what will likely lead to easier success.
 Cura's defaults are conservative and somewhat geared to the UltiMaker printer line-up. Some of the defaults are not ideal for other printers.
 
 This guide was written in January 2023. Feel free to suggest additions and improvements! You can find me on the 3d Printing Discord, I am oliof#1720
