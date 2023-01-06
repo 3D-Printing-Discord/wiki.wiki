@@ -12,7 +12,7 @@ This guide was written in January 2023. Feel free to suggest additions and impro
   * [Backups](#backups)
   * [Creating printer profiles](#creating-printer-profiles)
   * [Settings](#settings)
-  * [Plug-ins](#plug-ins)
+  * [Plugins](#plugins)
     + [Disabling built-in plugins](#disabling-built-in-plugins)
     + [Useful extra plugins](#useful-extra-plugins)
     + [Direct Upload](#direct-upload)
@@ -44,7 +44,7 @@ If you want to modify an existing profile, it may help to use the Import Export 
  * Support Z distance may need adustment if you find supports too hard to remove. They are set for soluble supports, where the support Z distance can be quite low.
  * Acceleration control assumes acceleration set to be in mm/s^2. RepRapFirmware (RRF) uses mm/min^2 for acceleration so values will be too low when using RRF based printers.
 
-## Plug-ins
+## Plugins
 
 All the plugins mentioned are available via Cura Marketplace (top right corner of the main Cura window). Please acquaint yourself with the documentation for each plugin for details.
 
