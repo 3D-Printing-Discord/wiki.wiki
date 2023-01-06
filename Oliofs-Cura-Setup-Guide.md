@@ -38,7 +38,7 @@ If you want to modify an existing profile, it may help to use the Import Export 
 
 ## Settings
 
- * Firmware retraction is set to 6.5mm. This is fine for printers with a Bowden style extrusion system. For direct extrusion you want to reduce this. If you want to use firmware retraction, install the Printer Settings plugin (see below).
+ * Filament retraction is set to 6.5mm. This is fine for printers with a Bowden style extrusion system. For direct extrusion you want to reduce this. If you want to use firmware retraction, install the Printer Settings plugin (see below).
  * Support Z distance may need adjustment if you find supports too hard to remove. They are set for soluble supports, where the support Z distance can be quite low.
  * Acceleration control assumes acceleration set to be in mm/s^2. RepRapFirmware (RRF) uses mm/min^2 for acceleration so values will be too low when using RRF based printers.
 
