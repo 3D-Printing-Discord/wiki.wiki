@@ -68,12 +68,13 @@ These are some plugins I have found useful in the past. You may >not need any or
    * [Settings Guide](https://marketplace.ultimaker.com/app/cura/plugins/Ghostkeeper/SettingsGuide2) provides extensive tool tip documentation for virtually all settings of Cura. Plugin settings may not be covered.
    * [Printer Settings](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/PrinterSettingsPlugin ) allow you to use Firmware retract and input acceleration values without using acceleration control, which will massively improve Curas print time prediction.
    * [Import Export CSV Profiles](https://marketplace.ultimaker.com/app/cura/plugins/5axes/ImportExportProfiles) for moving profiles around and modifying them a bit more easily. Alternative to the cloud based backups, but requires more manual setup.
- * Tuning Prints
+ * Tuning Prints (optional but useful)
    * [Mesh Tools](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/MeshTools) for simple STL mesh adjustments
    * [Auto-Orientation](https://marketplace.ultimaker.com/app/cura/plugins/nallath/OrientationPlugin) helps find the orientation with the least amount of supports. May not give you best strength, so use with caution.
    * [Cylindric Custom Support](https://marketplace.ultimaker.com/app/cura/plugins/5axes/CustomSupportCylinder) if automatic support generation is not providing satisfactory results, this allows you to make your own.
    * [Tab+ Antiwarping](https://marketplace.ultimaker.com/app/cura/plugins/5axes/TabPlus) adds corner tabs as a way to reduce warping without having to resort to full-sized brims
- * Debugging
+   * [Z Offset Settings](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/ZOffsetPlugin) allows to set z-offset which can help with print adhesion when you can't zero out your printer or specific filaments require more or less squish than at perfect zero.
+ * Debugging (optional but useful)
    * [Extensive Support Logging](https://marketplace.ultimaker.com/app/cura/plugins/UltimakerPackages/ExtensiveSupportLogging) if you want to provide logs when reporting bugs.
 
 
