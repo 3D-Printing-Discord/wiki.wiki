@@ -1,5 +1,3 @@
-# Oliof's Cura Setup Guide
-
 First of all, take it easy and simple. It's compelling to tweak all the knobs and levers that Cura provides.
 Cura's defaults are conservative and somewhat geared to the UltiMaker printer line-up. Some of the defaults are not ideal for other printers.
 
