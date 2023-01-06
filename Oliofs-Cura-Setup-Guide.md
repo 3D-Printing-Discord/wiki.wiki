@@ -5,6 +5,18 @@ Cura's defaults are conservative and somewhat geared to the UltiMaker printer li
 
 This guide was written in January 2023. Feel free to suggest additions and improvements! You can find me on the 3d Printing Discord, I am oliof#1720
 
+### Table of Contents
+
+  * [Which version to use](#which-version-to-use)
+  * [Saving and re-using settings](#saving-and-re-using-settings)
+  * [Backups](#backups)
+  * [Creating printer profiles](#creating-printer-profiles)
+  * [Settings](#settings)
+  * [Plug-ins](#plug-ins)
+    + [Disabling built-in plugins](#disabling-built-in-plugins)
+    + [Useful extra plugins](#useful-extra-plugins)
+    + [Direct Upload](#direct-upload)
+
 ## Which version to use
 
 A lot of printer manufacturers provide a skinned version of Cura with the printers they ship. This is fine and allowed under the open source license, but unfortunately these versions are often outdated and lack the latest features. These versions may be the only source of printer profiles for a given machine, but often community provided profiles in the upstream release match or exceed the quality of these profiles. See "Creating printer profiles" below.
