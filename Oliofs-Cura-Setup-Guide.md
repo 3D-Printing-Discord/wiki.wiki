@@ -36,6 +36,11 @@ As such, you may find yourself in a position where you want to create your own p
 
 If you want to modify an existing profile, it may help to use the Import Export CSV Profiles plugin (see below), which may provide an easier way to edit values and reimport them as a new profile.
 
+**Two Caveats**
+
+ 1. Cura defaults to a retraction length of 6.5mm. While this is fine for Bowden style printers, make sure to adjust this when using an allmetal hotend and/or direct extruder
+ 2. When creating a custom printer profile, make sure to set filament diameter. Most current printers use 1.75mm, UltiMakers machines use 2.85mm so that's in their presets.
+
 ## Settings
 
  * Filament retraction is set to 6.5mm. This is fine for printers with a Bowden style extrusion system. For direct extrusion you want to reduce this. If you want to use firmware retraction, install the Printer Settings plugin (see below).
