@@ -69,7 +69,7 @@ To disable these plugins, hit the cogwheel icon on the top right of the marketpl
 
 These are some plugins I have found useful in the past. You may >not need any or all of them. At the minimum I would recommend the first three.
  * Startup and Settings
-   * [Startup Optimiser](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/StartOptimiser) disables loading of unused profiles. Can speed up startup time considerably.
+   * [Startup Optimiser](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/StartOptimiser) disables loading of unused profiles. Can speed up startup time considerably. Can cause issues when setting up new printers. Use at your discretion.
    * [Settings Guide](https://marketplace.ultimaker.com/app/cura/plugins/Ghostkeeper/SettingsGuide2) provides extensive tool tip documentation for virtually all settings of Cura. Plugin settings may not be covered.
    * [Printer Settings](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/PrinterSettingsPlugin ) allow you to use Firmware retract and input acceleration values without using acceleration control, which will massively improve Curas print time prediction.
    * [Import Export CSV Profiles](https://marketplace.ultimaker.com/app/cura/plugins/5axes/ImportExportProfiles) for moving profiles around and modifying them a bit more easily. Alternative to the cloud based backups, but requires more manual setup.
@@ -77,10 +77,14 @@ These are some plugins I have found useful in the past. You may >not need any or
    * [Mesh Tools](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/MeshTools) for simple STL mesh adjustments
    * [Auto-Orientation](https://marketplace.ultimaker.com/app/cura/plugins/nallath/OrientationPlugin) helps find the orientation with the least amount of supports. May not give you best strength, so use with caution.
    * [Cylindric Custom Support](https://marketplace.ultimaker.com/app/cura/plugins/5axes/CustomSupportCylinder) if automatic support generation is not providing satisfactory results, this allows you to make your own.
-   * [Tab+ Antiwarping](https://marketplace.ultimaker.com/app/cura/plugins/5axes/TabPlus) adds corner tabs as a way to reduce warping without having to resort to full-sized brims
+   * [Tab+ Antiwarping](https://marketplace.ultimaker.com/app/cura/plugins/5axes/TabPlus) adds corner tabs as a way to reduce warping without having to resort to full-sized brims. Alternately, check out [Spoon Antiwarping](https://marketplace.ultimaker.com/app/cura/plugins/5axes/SpoonAntiWarping)
    * [Z Offset Settings](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/ZOffsetPlugin) allows to set z-offset which can help with print adhesion when you can't zero out your printer or specific filaments require more or less squish than at perfect zero.
  * Debugging (optional but useful)
    * [Extensive Support Logging](https://marketplace.ultimaker.com/app/cura/plugins/UltimakerPackages/ExtensiveSupportLogging) if you want to provide logs when reporting bugs.
+ * UI mods
+   * [Sidebar GUI](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/SidebarGUIPlugin) recreates the older sidebar GUI which is preferred by some.
+   * [Tabbed Settings](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/TabbedSettingsPlugin) organizes settings in Tabs. Can be combined with Sidebar GUI. The "Changed settings" tabs often comes handy when searching for settings different from default.
+
 
 
 ### Direct Upload
@@ -89,6 +93,6 @@ For different network printer controllers/GCode Senders, you can install plugins
 
  * [OctoPrint Plugin](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/OctoPrintPlugin) for use with [OctoPrint](https://www.octoprint.org)
  * [RepRapFirmware Plugin](https://marketplace.ultimaker.com/app/cura/plugins/thomas_kriechbaumer/DuetRRFPlugin) for use with [RepRapFirmware's DWC](https://docs.duet3d.com)
- * [Moonraker Plugin](https://marketplace.ultimaker.com/app/cura/plugins/emtrax/MoonrakerConnection) for use with [Klipper](https://www.klipper3d.org/)
+ * [Moonraker Plugin](https://marketplace.ultimaker.com/app/cura/plugins/emtrax/MoonrakerConnection) for use with [Klipper](https://www.klipper3d.org/). For Klipper specific settings, use [Klipper Settings plugin](https://marketplace.ultimaker.com/app/cura/plugins/JJGraphiX/KlipperSettingsPlugin).
 
 Yes, you can use Octoprint with klipper. In that case, I would recommend to use the Octoprint Plugin.
