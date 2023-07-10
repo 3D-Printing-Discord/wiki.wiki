@@ -56,11 +56,11 @@ All the plugins mentioned are available via Cura Marketplace (top right corner o
 
 Some UltiMaker printer specific plug-ins can slow down startup and can be disabled without issue if you use other printers:
 
- *  Firmware Update Checker -- only supports UltiMaker printers
- *  Firmware Updater -- only supports UltiMaker printers
- *  Ultimaker Digital Library -- only useful for people using UltiMaker printers with the digital library
- *  UM3 Network Printing -- stops Cura from scanning the network to find UltiMaker printers
- *  USB Printing -- stops Cura from hogging the USB serial port. This is not UltiMaker specific and if you want to print direct from Cura, keep this enabled.
+ *  **Firmware Update Checker**:Only supports UltiMaker printers
+ *  **Firmware Updater**: Only supports UltiMaker printers
+ *  **Ultimaker Digital Library**: Only useful for people using UltiMaker printers with the digital library
+ *  **UM3 Network Printing**: Disabling this stops Cura from scanning the network to find UltiMaker printers
+ *  **USB Printing**: Disabling this stops Cura from hogging the USB serial port. This is not UltiMaker specific. If you want to print direct from Cura, keep this enabled. I suggest to check out the [Direct Upload](#direct-upload) options below.
 
 To disable these plugins, hit the cogwheel icon on the top right of the marketplace window, search the list, and select "Disable"
 
