@@ -100,4 +100,4 @@ Yes, you can use Octoprint with klipper. In that case, I would recommend to use 
 
 ## God-Mode
 
-This is for people who really want to look inside the sausage factory. If you debug a profile and want to know where a setting actually is derived from, the [Godmode plugin](https://github.com/sedwards2009/cura-god-mode-plugin) is for you.
+This is for people who really want to look inside the sausage factory. If you debug a profile and want to know where a setting actually is derived from, the [God-Mode plugin](https://github.com/sedwards2009/cura-god-mode-plugin) is for you.
