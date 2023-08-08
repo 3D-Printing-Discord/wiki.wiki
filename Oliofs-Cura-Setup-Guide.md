@@ -14,6 +14,7 @@ This guide was wrevised in July 2023. Feel free to suggest additions and improve
     + [Disabling built-in plugins](#disabling-built-in-plugins)
     + [Useful extra plugins](#useful-extra-plugins)
     + [Direct Upload](#direct-upload)
+  * [God Mode](#god-mode)
 
 ## Which version to use
 
@@ -93,6 +94,10 @@ For different network printer controllers/GCode Senders, you can install plugins
 
  * [OctoPrint Plugin](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/OctoPrintPlugin) for use with [OctoPrint](https://www.octoprint.org)
  * [RepRapFirmware Plugin](https://marketplace.ultimaker.com/app/cura/plugins/thomas_kriechbaumer/DuetRRFPlugin) for use with [RepRapFirmware's DWC](https://docs.duet3d.com)
- * [Moonraker Plugin](https://marketplace.ultimaker.com/app/cura/plugins/emtrax/MoonrakerConnection) for use with [Klipper](https://www.klipper3d.org/). For Klipper specific settings, use [Klipper Settings plugin](https://marketplace.ultimaker.com/app/cura/plugins/JJGraphiX/KlipperSettingsPlugin).
+ * [Moonraker Plugin](https://marketplace.ultimaker.com/app/cura/plugins/emtrax/MoonrakerConnection) for use with [Klipper](https://www.klipper3d.org/). For Klipper specific settings, use [Klipper Settings plugin](https://marketplace.ultimaker.com/app/cura/plugins/JJGraphiX/KlipperSettingsPlugin). **NOTE:** If you enable the Klipper Settings plugin, klipper specific plugins will be applied to ALL your printers. This means that for people with different firmwares on different printers this can have unexpected results since things like firmware retract, acceleration and jerk control, and other settings may be applied in klipper dialect and not work for these printers. **Only use if you exclusively use Klipper printers**.
 
 Yes, you can use Octoprint with klipper. In that case, I would recommend to use the Octoprint Plugin.
+
+## God-Mode
+
+This is for people who really want to look inside the sausage factory. If you debug a profile and want to know where a setting actually is derived from, the [Godmode plugin](https://github.com/sedwards2009/cura-god-mode-plugin) is for you.
