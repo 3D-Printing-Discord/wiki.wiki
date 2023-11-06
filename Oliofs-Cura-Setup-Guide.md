@@ -1,7 +1,7 @@
 First of all, take it easy and simple. It's compelling to tweak all the knobs and levers that Cura provides. Giving yourself some time to learn what's what will likely lead to easier success.
 Cura's defaults are conservative and somewhat geared to the UltiMaker printer line-up. Some of the defaults are not ideal for other printers.
 
-This guide was wrevised in July 2023. Feel free to suggest additions and improvements! You can find me on the 3d Printing Discord, I am oliof#1720
+This guide was revised in November 2023. Feel free to suggest additions and improvements! You can find me on the 3d Printing Discord, I am oliof#1720
 
 ### Table of Contents
 
@@ -15,6 +15,7 @@ This guide was wrevised in July 2023. Feel free to suggest additions and improve
     + [Useful extra plugins](#useful-extra-plugins)
     + [Direct Upload](#direct-upload)
   * [God Mode](#god-mode)
+  * [Enterprise Mode](#enterprise-mode)
 
 ## Which version to use
 
@@ -28,7 +29,7 @@ Cura does not only have the concept of print files and printer settings, but als
 
 ## Backups
 
-Apart from projects, it's good practice to have backups of your Cura configurations somewhere other than your primary machine to avoid losing tuned profiles and custom settings. Cura has a Cura Backups plugin bundled that backs up your settings to the UltiMaker cloud, which requires registration and login. The backup feature is available free-of-charge as of January 2023. These Cloud backups can also be restored to other machines to sync settings and profiles.
+Apart from projects, it's good practice to have backups of your Cura configurations somewhere other than your primary machine to avoid losing tuned profiles and custom settings. Cura has a Cura Backups plugin bundled that backs up your settings to the UltiMaker cloud, which requires registration and login. The backup feature is available free-of-charge as of November 2023. These Cloud backups can also be restored to other machines to sync settings and profiles. Note that while you can only access five backups on the free plan, more are stored. You need to remove more recent backups to access older ones.
 
 ## Creating printer profiles
 
@@ -68,7 +69,7 @@ To disable these plugins, hit the cogwheel icon on the top right of the marketpl
 
 ### Useful extra plugins
 
-These are some plugins I have found useful in the past. You may >not need any or all of them. At the minimum I would recommend the first three.
+These are some plugins I have found useful in the past. You may not need any or all of them. At the minimum I would recommend the first three.
  * Startup and Settings
    * [Startup Optimiser](https://marketplace.ultimaker.com/app/cura/plugins/fieldofview/StartOptimiser) disables loading of unused profiles. Can speed up startup time considerably. Can cause issues when setting up new printers. Use at your discretion.
    * [Settings Guide](https://marketplace.ultimaker.com/app/cura/plugins/Ghostkeeper/SettingsGuide2) provides extensive tool tip documentation for virtually all settings of Cura. Plugin settings may not be covered.
@@ -101,3 +102,7 @@ Yes, you can use Octoprint with klipper. In that case, I would recommend to use 
 ## God-Mode
 
 This is for people who really want to look inside the sausage factory. If you debug a profile and want to know where a setting actually is derived from, the [God-Mode plugin](https://github.com/sedwards2009/cura-god-mode-plugin) is for you.
+
+## Enterprise Mode
+
+Enterprises can register with Cura as organisations and do all kinds of things that are beyond the scope of consumer use of printers. Be aware that accounts that are assigned to an organisation may not see all plugins on the Marketplace. 
